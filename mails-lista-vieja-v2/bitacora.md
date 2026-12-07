@@ -37,3 +37,4 @@
 - **2026-12-07:** visión aprobada: Dani maneja solo cómo DEB Salón vuelve a traer a sus clientes por mail, con varias campañas a la vez y grupos que elige, sabiendo qué funciona y cuánto cuesta. Solo mail, por Resend con plan pago (los envíos dejan de ser $ 0: le pega a R4 y a "se paga sola"). Próximo paso: pilares.
 - **2026-12-07:** pilares aprobados: 1) sabe quién volvió y cuánto dejó · 2) grupos de la lista vieja con datos propios (la lista vieja es el público principal; clientes del sistema nuevo más adelante) · 3) costo y beneficio bajo control. Próximo paso: boundaries.
 - **2026-12-07:** boundaries aprobados (seis): no multicanal, no clientes actuales por ahora, no editor de diseño, no CRM, no arregla la reserva, no se pasa del tope. Próximo paso: North Star.
+- **2026-12-07:** North Star aprobada: campañas por mes que Dani lanza solo y que terminan con su resultado medido (hoy 0). Próximo paso: inputs.
