@@ -12,10 +12,10 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** [Pedido = solución](M2-Problema/01-pedido-solucion.md), el comienzo del M2.
+**Próximo paso:** [5 porqués](M2-Problema/02-5-porques.md) (M2).
 
 <!-- indice:inicio -->
-**15 % definido** · mapa: `mapa.html`
+**16 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -27,12 +27,12 @@ artifact_url: ""
 | [Poder × interés](M1-Actores/03-poder-interes.md) | ✅ definido | Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales. |
 | [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✅ definido | Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena. |
 
-### M2 · Problema · 0 % · **acá estamos**
+### M2 · Problema · 14 % · **acá estamos**
 ¿Qué problema vale resolver? → entrega: Problema raíz
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Pedido = solución](M2-Problema/01-pedido-solucion.md) | ⬜ falta |  |
+| [Pedido = solución](M2-Problema/01-pedido-solucion.md) | ✅ definido | Pedido explícito (filtrar por género, otro beneficio, reusable) + señales implícitas (Dani escribe para cambiar textos y filtros) → Juan dedujo una sección autogestionada. Todo es solución. |
 | [5 porqués](M2-Problema/02-5-porques.md) | ⬜ falta |  |
 | [Problema raíz](M2-Problema/03-problema-raiz.md) | ⬜ falta |  |
 | [JTBD](M2-Problema/04-jtbd.md) | ⬜ falta |  |
