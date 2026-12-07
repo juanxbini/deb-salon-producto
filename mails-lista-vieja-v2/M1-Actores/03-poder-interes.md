@@ -1,7 +1,7 @@
 ---
 concepto: mendelow
 modulo: M1
-estado: borrador
+estado: ok
 resumen: "Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales."
 actualizado: 2026-12-07
 ---
@@ -27,6 +27,10 @@ Lo que sorprende: los clientes tienen poder alto aunque no decidan nada; con sus
 
 ## Decisión
 
+Aprobada por Juan el 7 dic 2026, con los clientes en poder alto.
+
 ## Evidencia
+
+- Sale de los [actores](02-actores.md) aprobados.
 
 ## Preguntas abiertas

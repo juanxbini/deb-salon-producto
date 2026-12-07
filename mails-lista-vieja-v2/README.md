@@ -12,19 +12,19 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** [Poder × interés](M1-Actores/03-poder-interes.md) (M1).
+**Próximo paso:** [Riesgos de entrada](M1-Actores/04-riesgos.md) (M1).
 
 <!-- indice:inicio -->
-**10 % definido** · mapa: `mapa.html`
+**12 % definido** · mapa: `mapa.html`
 
-### M1 · Actores · 63 % · **acá estamos**
+### M1 · Actores · 75 % · **acá estamos**
 ¿Quiénes están en juego? → entrega: Actores y riesgos
 
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ✅ definido | Sección de campañas de mails en DEB Salón: Dani arma, manda y mide sus campañas a cualquier grupo, solo y con el costo bajo control. |
 | [Actores](M1-Actores/02-actores.md) | ✅ definido | Dani usa, decide y paga (único usuario) · los clientes reciben · profesionales atienden · Juan construye y hoy opera · Resend manda (tercero con cupo). |
-| [Poder × interés](M1-Actores/03-poder-interes.md) | ✏️ borrador | Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales. |
+| [Poder × interés](M1-Actores/03-poder-interes.md) | ✅ definido | Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales. |
 | [Riesgos de entrada](M1-Actores/04-riesgos.md) | ⬜ falta |  |
 
 ### M2 · Problema · 0 %
