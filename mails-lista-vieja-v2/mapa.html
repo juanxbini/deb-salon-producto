@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa del producto · Mails a la lista vieja (v2)</title>
+<style>
+:root{--t:#1f2328;--s:#57606a;--m:#8c959f;--b:#d8dee4;--bg:#fff;--soft:#f6f8fa;--ac:#6639ba;
+--ok:#1a7f37;--okb:#dafbe1;--bo:#9a6700;--bob:#fff8c5;--ri:#bc4c00;--rib:#fff1e5;--fa:#8c959f;--fab:#f6f8fa}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--t);background:var(--bg);line-height:1.5}
+main{max-width:1060px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:24px;font-weight:600;margin:0}h2{font-size:18px;font-weight:600;margin:0}
+.sub{color:var(--s);margin:4px 0 16px}
+.total{display:flex;align-items:center;gap:12px;margin:8px 0 20px}.total .bar{flex:1;height:10px}
+.mods{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:760px){.mods{grid-template-columns:repeat(2,1fr)}}
+.mod{display:block;border:1px solid var(--b);border-radius:12px;padding:10px 12px;color:inherit;text-decoration:none;background:var(--bg)}
+.mod:hover{border-color:var(--m)}.mod.actual,section.actual{border-color:var(--ac);box-shadow:0 0 0 1px var(--ac)}
+.modtop{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.q{color:var(--s);font-size:13px}.pct{font-size:13px;color:var(--s);margin-top:2px}
+.bar{height:6px;background:var(--soft);border-radius:6px;overflow:hidden;margin-top:6px;border:1px solid var(--b)}
+.bar i{display:block;height:100%;background:var(--ac)}
+.leer{font-size:11px;background:#fff8c5;color:#7d4e00;border-radius:6px;padding:1px 6px;font-weight:500}
+.cadena{color:var(--s);font-size:13px;margin:14px 0 6px}
+.leyenda{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;margin:0 0 24px}
+section{border:1px solid var(--b);border-radius:12px;padding:16px;margin:16px 0;scroll-margin-top:12px}
+.shead{display:flex;justify-content:space-between;align-items:baseline}
+.nivel{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:12px}
+.flecha{text-align:center;color:var(--m);margin-top:6px}
+.c{flex:1 1 220px;max-width:330px;border:1px solid var(--b);border-radius:10px;padding:8px 10px;background:var(--bg)}
+.c.ok{border-color:#4ac26b;background:var(--okb)}.c.bo{border-color:#d4a72c;background:var(--bob)}
+.c.ri{border-color:#fb8f44;background:var(--rib)}.c.fa{border-style:dashed}
+.ctop{display:flex;justify-content:space-between;gap:6px;align-items:baseline}
+.st{font-size:11px;border-radius:6px;padding:1px 6px;white-space:nowrap}
+.st.ok{color:var(--ok);background:#fff}.st.bo{color:var(--bo);background:#fff}.st.ri{color:var(--ri);background:#fff}.st.fa{color:var(--fa);background:#fff;border:1px solid var(--b)}
+.def{font-size:12px;color:var(--s);margin-top:2px}
+.val{font-size:13px;margin-top:6px;padding-top:6px;border-top:1px solid rgba(0,0,0,.08)}
+footer{color:var(--m);font-size:12px;margin-top:24px}
+</style></head><body><main>
+<h1>Mapa del producto · Mails a la lista vieja (v2)</h1>
+<div class="sub"> · DEB Salón · modo funcionalidad · actualizado 2026-12-07</div>
+<div class="total"><b>El producto, 0 % definido</b><div class="bar"><i style="width:0%"></i></div></div>
+<div class="mods">
+  <a class="mod actual" href="#m1">
+    <div class="modtop"><b>M1 · Actores</b></div>
+    <div class="q">¿Quiénes están en juego?</div>
+    <div class="bar"><i style="width:0%"></i></div>
+    <div class="pct">0 % · acá estamos</div>
+    <div class="q">Entrega: Actores y riesgos</div>
+  </a>
+  <a class="mod " href="#m2">
+    <div class="modtop"><b>M2 · Problema</b></div>
+    <div class="q">¿Qué problema vale resolver?</div>
+    <div class="bar"><i style="width:0%"></i></div>
+    <div class="pct">0 %</div>
+    <div class="q">Entrega: Problema raíz</div>
+  </a>
+  <a class="mod " href="#m3">
+    <div class="modtop"><b>M3 · Validación</b></div>
+    <div class="q">¿Es real? ¿Lo resolvemos?</div>
+    <div class="bar"><i style="width:0%"></i></div>
+    <div class="pct">0 %</div>
+    <div class="q">Entrega: Veredicto</div>
+  </a>
+  <a class="mod " href="#m4">
+    <div class="modtop"><b>M4 · Estrategia</b></div>
+    <div class="q">¿Adónde vamos y cómo medimos?</div>
+    <div class="bar"><i style="width:0%"></i></div>
+    <div class="pct">0 %</div>
+    <div class="q">Entrega: La vara para medir</div>
+  </a>
+  <a class="mod " href="#m5">
+    <div class="modtop"><b>M5 · Priorización</b></div>
+    <div class="q">¿Qué va primero?</div>
+    <div class="bar"><i style="width:0%"></i></div>
+    <div class="pct">0 %</div>
+    <div class="q">Entrega: Must y su orden</div>
+  </a>
+  <a class="mod " href="#m6">
+    <div class="modtop"><b>M6 · Definición</b><span class="leer">leer</span></div>
+    <div class="q">¿Qué se construye exactamente?</div>
+    <div class="bar"><i style="width:0%"></i></div>
+    <div class="pct">0 %</div>
+    <div class="q">Entrega: La spec para construir</div>
+  </a>
+  <a class="mod " href="#m7">
+    <div class="modtop"><b>M7 · Métricas</b><span class="leer">leer</span></div>
+    <div class="q">¿Funciona? ¿Dónde se pierde la gente?</div>
+    <div class="bar"><i style="width:0%"></i></div>
+    <div class="pct">0 %</div>
+    <div class="q">Entrega: Qué evento mide cada paso</div>
+  </a>
+  <a class="mod " href="#m8">
+    <div class="modtop"><b>M8 · Comunicación</b><span class="leer">leer</span></div>
+    <div class="q">¿Cómo lo hacemos pasar?</div>
+    <div class="bar"><i style="width:0%"></i></div>
+    <div class="pct">0 %</div>
+    <div class="q">Entrega: La propuesta y el sí</div>
+  </a></div>
+<div class="cadena">Cada módulo responde una pregunta y le entrega algo al siguiente. Si uno falla, se vuelve al anterior.</div>
+<div class="leyenda">
+<span class="st ok" style="border:1px solid #4ac26b">Definido</span><span class="st bo" style="border:1px solid #d4a72c">Borrador</span>
+<span class="st ri" style="border:1px solid #fb8f44">Riesgo aceptado</span><span class="st fa">Falta</span><span class="leer">leer</span> = módulo todavía no cursado
+</div>
+
+  <section id="m1" class="actual">
+    <div class="shead">
+      <h2>M1 · Actores</h2>
+      <div class="pct">0 %</div>
+    </div>
+    <div class="q">¿Quiénes están en juego? → entrega: <b>Actores y riesgos</b></div>
+    <div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Producto en una línea</b><span class="st fa">Falta</span></div>
+    <div class="def">Qué es, para quién y qué cambia, en una oración.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Actores</b><span class="st fa">Falta</span></div>
+    <div class="def">Quién paga, decide, usa, recibe y quién puede bloquear (terceros).</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Poder × interés</b><span class="st fa">Falta</span></div>
+    <div class="def">Matriz de Mendelow: a quién gestionar de cerca, a quién informar.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Riesgos de entrada</b><span class="st fa">Falta</span></div>
+    <div class="def">De valor, negocio, técnicos y de reputación, escritos como algo medible.</div>
+    
+  </div></div>
+  </section>
+  <section id="m2" class="">
+    <div class="shead">
+      <h2>M2 · Problema</h2>
+      <div class="pct">0 %</div>
+    </div>
+    <div class="q">¿Qué problema vale resolver? → entrega: <b>Problema raíz</b></div>
+    <div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Pedido = solución</b><span class="st fa">Falta</span></div>
+    <div class="def">Lo que pide el cliente casi siempre es una solución: separarlo del problema.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>5 porqués</b><span class="st fa">Falta</span></div>
+    <div class="def">Preguntar por qué hasta llegar a la causa raíz.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Problema raíz</b><span class="st fa">Falta</span></div>
+    <div class="def">El problema de fondo. Lo confirma el cliente, no el equipo.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>JTBD</b><span class="st fa">Falta</span></div>
+    <div class="def">Cuando [situación], quiero [acción], para [resultado]. Funcional, emocional y social.</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Criterio de éxito</b><span class="st fa">Falta</span></div>
+    <div class="def">Cómo mide el usuario que se resolvió, en números. Semilla de la North Star.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Alternativas</b><span class="st fa">Falta</span></div>
+    <div class="def">Competencia directa, indirecta y sustitutos. 'No hacer nada' suele ganar.</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Propuesta de valor</b><span class="st fa">Falta</span></div>
+    <div class="def">Por qué esto y no la alternativa, para este usuario.</div>
+    
+  </div></div>
+  </section>
+  <section id="m3" class="">
+    <div class="shead">
+      <h2>M3 · Validación</h2>
+      <div class="pct">0 %</div>
+    </div>
+    <div class="q">¿Es real? ¿Lo resolvemos? → entrega: <b>Veredicto</b></div>
+    <div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Outcome</b><span class="st fa">Falta</span></div>
+    <div class="def">El cambio de comportamiento que buscamos, con un número. No es lo que construimos (output).</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Hipótesis de valor</b><span class="st fa">Falta</span></div>
+    <div class="def">Creemos que [segmento] tiene [problema]; si ofrecemos [solución], veremos [resultado].</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Supuesto más riesgoso</b><span class="st fa">Falta</span></div>
+    <div class="def">El que, si es falso, hace caer todo. Se prueba primero.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Umbral (antes de mirar)</b><span class="st fa">Falta</span></div>
+    <div class="def">La línea en la arena: con qué número seguimos, probamos a mano o pivotamos.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Experimento o datos</b><span class="st fa">Falta</span></div>
+    <div class="def">Lo más barato que responde: datos que ya existen, concierge, prototipo, MVP.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Veredicto</b><span class="st fa">Falta</span></div>
+    <div class="def">Seguir, pivotar o abandonar. No construir también es un resultado.</div>
+    
+  </div></div>
+  </section>
+  <section id="m4" class="">
+    <div class="shead">
+      <h2>M4 · Estrategia</h2>
+      <div class="pct">0 %</div>
+    </div>
+    <div class="q">¿Adónde vamos y cómo medimos? → entrega: <b>La vara para medir</b></div>
+    <div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Visión</b><span class="st fa">Falta</span></div>
+    <div class="def">Adónde vamos en 2 o 3 años: el usuario y el cambio, en una línea.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Pilares</b><span class="st fa">Falta</span></div>
+    <div class="def">Por qué esto y no la alternativa: lo difícil de copiar.</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Boundaries</b><span class="st fa">Falta</span></div>
+    <div class="def">Lo que el producto no es. Lo que lo contradice va a Won't.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>North Star</b><span class="st fa">Falta</span></div>
+    <div class="def">El valor que recibe el usuario (valor realizado), no actividad ni ingresos.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Inputs</b><span class="st fa">Falta</span></div>
+    <div class="def">Las 3 a 5 palancas que mueven la North Star: amplitud, profundidad, frecuencia, eficiencia.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Objetivo (O)</b><span class="st fa">Falta</span></div>
+    <div class="def">Qué queremos lograr este trimestre, en palabras.</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Key Results (KR)</b><span class="st fa">Falta</span></div>
+    <div class="def">Cómo sabemos que se logró: de X a Y. No son tareas.</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>KPI / guardias</b><span class="st fa">Falta</span></div>
+    <div class="def">La salud que no se puede romper mientras avanzamos.</div>
+    
+  </div></div>
+  </section>
+  <section id="m5" class="">
+    <div class="shead">
+      <h2>M5 · Priorización</h2>
+      <div class="pct">0 %</div>
+    </div>
+    <div class="q">¿Qué va primero? → entrega: <b>Must y su orden</b></div>
+    <div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Piezas candidatas</b><span class="st fa">Falta</span></div>
+    <div class="def">Todo lo que podría tener: spec, maqueta, ideas.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>MoSCoW / RICE</b><span class="st fa">Falta</span></div>
+    <div class="def">Must, Should, Could, Won't. Cada pieza cuelga de un KR o no entra.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Must (≤ 60 %)</b><span class="st fa">Falta</span></div>
+    <div class="def">Lo mínimo que mueve los KR: el MVP.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Roadmap</b><span class="st fa">Falta</span></div>
+    <div class="def">Now, Next, Later. Sin fechas exactas; con hitos y dependencias.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Backlog refinado</b><span class="st fa">Falta</span></div>
+    <div class="def">Historias que cumplen la Definition of Ready, divididas y ordenadas.</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Dependencias</b><span class="st fa">Falta</span></div>
+    <div class="def">De código, datos, terceros y cliente: qué bloquea qué.</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Estimación</b><span class="st fa">Falta</span></div>
+    <div class="def">La pone quien construye: días o story points.</div>
+    
+  </div></div>
+  </section>
+  <section id="m6" class="">
+    <div class="shead">
+      <h2>M6 · Definición <span class="leer">leer</span></h2>
+      <div class="pct">0 %</div>
+    </div>
+    <div class="q">¿Qué se construye exactamente? → entrega: <b>La spec para construir</b></div>
+    <div class="nivel"><div class="c fa">
+    <div class="ctop"><b>PRD: contexto</b><span class="st fa">Falta</span></div>
+    <div class="def">Problema con números, usuario, OKR y North Star.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Alcance</b><span class="st fa">Falta</span></div>
+    <div class="def">Qué entra (los Must).</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Fuera de alcance</b><span class="st fa">Falta</span></div>
+    <div class="def">Qué no entra, explícito, para que nadie lo dé por hecho.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>User stories</b><span class="st fa">Falta</span></div>
+    <div class="def">Como [rol], quiero [acción], para [beneficio]. INVEST.</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Criterios Gherkin</b><span class="st fa">Falta</span></div>
+    <div class="def">Dado / Cuando / Entonces, con casos borde.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Requisitos no funcionales</b><span class="st fa">Falta</span></div>
+    <div class="def">Rendimiento, seguridad, privacidad y límites, medibles.</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Blueprint</b><span class="st fa">Falta</span></div>
+    <div class="def">El flujo con sus estados de carga, vacío y error.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Preguntas abiertas</b><span class="st fa">Falta</span></div>
+    <div class="def">Quién responde y si bloquean. Incluye la pregunta de oro: ¿falta algún dato?</div>
+    
+  </div></div>
+  </section>
+  <section id="m7" class="">
+    <div class="shead">
+      <h2>M7 · Métricas <span class="leer">leer</span></h2>
+      <div class="pct">0 %</div>
+    </div>
+    <div class="q">¿Funciona? ¿Dónde se pierde la gente? → entrega: <b>Qué evento mide cada paso</b></div>
+    <div class="nivel"><div class="c fa">
+    <div class="ctop"><b>AARRR</b><span class="st fa">Falta</span></div>
+    <div class="def">Adquisición, activación, retención, revenue y referidos.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Funnel del producto</b><span class="st fa">Falta</span></div>
+    <div class="def">Los pasos propios, con conversión relativa entre cada uno.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Evento por paso</b><span class="st fa">Falta</span></div>
+    <div class="def">Qué se registra y dónde se ve. Si no se registra, el paso no existe.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Cuello de botella</b><span class="st fa">Falta</span></div>
+    <div class="def">La mayor caída relativa. Causa: interacción, cognición o valor.</div>
+    
+  </div><div class="c fa">
+    <div class="ctop"><b>Loops / adquisición</b><span class="st fa">Falta</span></div>
+    <div class="def">Cómo el uso trae más uso. Canales para llegar.</div>
+    
+  </div></div>
+  </section>
+  <section id="m8" class="">
+    <div class="shead">
+      <h2>M8 · Comunicación <span class="leer">leer</span></h2>
+      <div class="pct">0 %</div>
+    </div>
+    <div class="q">¿Cómo lo hacemos pasar? → entrega: <b>La propuesta y el sí</b></div>
+    <div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Storytelling</b><span class="st fa">Falta</span></div>
+    <div class="def">El problema con números contado como historia, sin jerga.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Propuesta</b><span class="st fa">Falta</span></div>
+    <div class="def">Qué se construye, qué no y el plan Now/Next/Later.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Pedido al cliente</b><span class="st fa">Falta</span></div>
+    <div class="def">Las decisiones, los datos y el tiempo que hacen falta.</div>
+    
+  </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
+    <div class="ctop"><b>Negociación y expectativas</b><span class="st fa">Falta</span></div>
+    <div class="def">Liderar por influencia: acordar alcance y tiempos sin autoridad formal.</div>
+    
+  </div></div>
+  </section>
+<footer>Generado con la skill /producto (scripts/mapa-producto.js) desde los archivos de mails-lista-vieja-v2/.</footer>
+</main></body></html>
