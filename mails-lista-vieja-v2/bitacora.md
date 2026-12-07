@@ -14,3 +14,4 @@
 - **2026-12-07:** porqué 4: con el cambio de sistema se perdió el contacto con parte de la gente. Hecho en parte (3.764 solo en el sistema viejo, 2.610 con mail); que sea la causa de la baja es hipótesis.
 - **2026-12-07:** Juan vuelve al porqué 2: la cadena sigue por 2a (que el mail suene a Dani) y 2b (captar clientes del sistema anterior con un beneficio adecuado a cada grupo, según los filtros existentes). La rama "que venga más gente" (3a, 3b, 4) queda como contexto.
 - **2026-12-07:** porqué 3: un mismo beneficio no le sirve a todos; lo que atrae a un grupo no atrae a otro (hipótesis con apoyo).
+- **2026-12-07:** porqué 4: los filtros no alcanzan (no hay género), Dani no sabe qué grupos hay ni su tamaño, y la campaña tiene un solo mail, beneficio y secuencia para todos (hecho). Candidato a problema raíz: el sistema trata a la lista como un solo grupo y Dani no puede ver ni armar grupos sin Juan.

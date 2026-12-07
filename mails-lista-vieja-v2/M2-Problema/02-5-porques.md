@@ -2,7 +2,7 @@
 concepto: porques
 modulo: M2
 estado: borrador
-resumen: "En curso. 1: solo Juan puede cambiar los mails (hecho). 2: que suene a Dani y capte a cada grupo del sistema anterior con su beneficio. 3: lo que atrae a un grupo no atrae a otro."
+resumen: "Llegan a: el sistema trata a la lista como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Candidato a raíz."
 actualizado: 2026-12-07
 ---
 
@@ -24,6 +24,11 @@ actualizado: 2026-12-07
 | 2a | ¿Por qué quiere personalizarlos? | Que el mail suene más a él | Hipótesis, con apoyo: los pedidos de cambio de texto |
 | 2b | ídem | Captar clientes del sistema anterior con un beneficio adecuado para cada grupo, según los filtros que ya existen | Hipótesis, con apoyo: el pedido de filtrar por género con otro beneficio |
 | 3 | ¿Por qué quiere un mail que suene a él y un beneficio por grupo, y no uno igual para todos? | Porque un mismo beneficio no le sirve a todos: lo que atrae a un grupo no atrae a otro | Hipótesis, con apoyo: el pedido de "otro beneficio" para un grupo por género |
+| 4a | ¿Por qué hoy Dani no puede darle a cada grupo su beneficio? | Los filtros que existen no alcanzan para armar los grupos que él piensa (por ejemplo, el género no está cargado) | Hecho en parte: no hay dato de género en los clientes (dato de la v1). Qué otros grupos piensa Dani: hipótesis |
+| 4b | ídem | Dani no sabe qué grupos hay ni cuánta gente tiene cada uno, así que no puede decidir a quién ofrecerle qué | Hipótesis (lo supone Juan) |
+| 4c | ídem | La campaña se armó con un solo mail, un solo beneficio y una sola estrategia de envíos para todos (mail 1, mail 2 si pasa algo, mail 3 si pasa otra cosa, mail 4 de tiempo limitado…) | Hecho: así está cargada la campaña de la lista vieja |
+
+**Candidato a problema raíz** (las tres respuestas del porqué 4 convergen): el sistema trata a toda la lista como un solo grupo, con un solo mensaje, un solo beneficio y una sola secuencia; y Dani no tiene cómo ver los grupos ni armar uno con su propio texto, beneficio y secuencia sin pasar por Juan.
 
 **La cadena sigue por 2a y 2b** (Juan, 7 dic 2026): el porqué está en cómo quiere hablarle Dani a cada grupo de la lista vieja, no en "que venga más gente" en general.
 
