@@ -22,3 +22,4 @@
 - **2026-12-07:** propuesta de valor aprobada (incluye beneficio de un solo uso). M2 con todos sus conceptos escritos; el gate pide el problema raíz confirmado por Dani. Próximo paso: decidir el gate.
 - **2026-12-07:** gate del M2: Juan elige seguir con el problema raíz como **riesgo aceptado**; la entrevista con Dani queda como hito antes de cerrar el M5. Se pasa al M3. Próximo paso: hipótesis de valor.
 - **2026-12-07:** cierre de sesión. Juan se reúne con Dani el 8 dic 2026 y le hace la entrevista (P1–P10). La sesión siguiente arranca con sus notas: `entrevistas/2026-12-08-dani.md` → `sintesis.md` → corregir problema raíz, JTBD, criterio de éxito, outcome (P7) y riesgos (P8) → M3, hipótesis de valor.
+- **2026-12-07:** guía de entrevista personalizada: cada pregunta abierta con un ejemplo de respaldo si Dani se traba (P1 y P2 sin ejemplo); P7 y P8 reformuladas para arrancar por hechos. Próximo paso: la entrevista del 8 dic.
