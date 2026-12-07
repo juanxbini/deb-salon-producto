@@ -3,7 +3,7 @@ concepto: porques
 modulo: M2
 estado: borrador
 resumen: "Llegan a: horas sin ocupar y ninguna forma barata de invitar a cada uno con algo que le interese. Hipótesis."
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # 5 porqués
@@ -23,12 +23,12 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Borrador: Llegan a: horas sin ocupar y ninguna forma barata de invitar a cada uno con algo que le interese. Hipótesis.
+Borrador: son hipótesis de Juan y Claude. Se confirman con Dani en la entrevista.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §2`.
+Origen: `backend/docs/tandas-mails-producto.md` §2.
 
 ## Preguntas abiertas
 
-Hacer los 5 porqués con Dani en la entrevista: hoy son hipótesis de Juan.
+Hacer los porqués con Dani, uno por vez, en la entrevista ([guía](entrevistas/guia.md)). El tercero es el más débil: no sabemos qué huecos de agenda quiere llenar, cuándo ni de quién.

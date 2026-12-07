@@ -3,7 +3,7 @@ concepto: stories
 modulo: M6
 estado: ok
 resumen: US1 a US8, con el formato Como Dani, quiero…, para…
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # User stories
@@ -86,10 +86,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-US1 a US8, con el formato Como Dani, quiero…, para…
+Aprobado por Juan el 6 dic 2026 (etapa 6, PRD). En el refinamiento, la US1 se dividió en US1a, US1b y US1c ([backlog](../M5-Priorizacion/05-backlog.md)).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-prd.md`.
+Origen: `backend/docs/tandas-mails-prd.md` §B.
 
 ## Preguntas abiertas

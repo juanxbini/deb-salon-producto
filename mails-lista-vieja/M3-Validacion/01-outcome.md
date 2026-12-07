@@ -3,7 +3,7 @@ concepto: outcome
 modulo: M3
 estado: ok
 resumen: "Dani prueba una campaña por su cuenta y en 15 días sabe si funcionó. Guardias: $ 0, rebotes < 4 %, no regalar de más."
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Outcome
@@ -45,10 +45,12 @@ El resto de la spec (filtros extra, dos asuntos, ventanas) pasa por la priorizac
 
 ## Decisión
 
-Dani prueba una campaña por su cuenta y en 15 días sabe si funcionó. Guardias: $ 0, rebotes < 4 %, no regalar de más.
+Dos decisiones de Juan, el 6 dic 2026:
+1. Primer outcome: personas de la lista vieja que vuelven y pagan un turno, por mes.
+2. Redefinido con más contexto sobre Dani: **Dani prueba una campaña por su cuenta y en 15 días sabe si funcionó.** El de negocio (vuelven y pagan) queda como resultado a mirar al lado.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Outcome y §3`.
+Contexto que dio Juan el 6 dic: Dani investiga marketing, quiere probar sus ideas, no quiere gastar (WhatsApp ya le costó ~USD 136) y le falta un sistema para manejar las campañas. Origen: `backend/docs/tandas-mails-producto.md` §Outcome.
 
 ## Preguntas abiertas

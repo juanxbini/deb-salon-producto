@@ -3,7 +3,7 @@ concepto: pedido_cliente
 modulo: M8
 estado: borrador
 resumen: Confirmar el problema (entrevista) y elegir el beneficio para cada grupo (P1).
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Pedido al cliente
@@ -22,10 +22,12 @@ Lo que se le pide a Dani hoy:
 
 ## Decisión
 
-Borrador: Confirmar el problema (entrevista) y elegir el beneficio para cada grupo (P1).
+Borrador.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md`.
+[Preguntas abiertas del PRD](../M6-Definicion/08-preguntas-abiertas.md).
 
 ## Preguntas abiertas
+
+Juntar todo lo que se le pide a Dani en un solo encuentro.

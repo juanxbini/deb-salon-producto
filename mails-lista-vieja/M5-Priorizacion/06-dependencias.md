@@ -3,7 +3,7 @@ concepto: dependencias
 modulo: M5
 estado: ok
 resumen: "Límite de mails y \"ya es cliente\" en develop, no en main · P1 de Dani. Frenan el primer uso, no el desarrollo."
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Dependencias
@@ -24,10 +24,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Límite de mails y "ya es cliente" en develop, no en main · P1 de Dani. Frenan el primer uso, no el desarrollo.
+Aprobadas con el refinamiento (Juan, 6 dic 2026).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 5 y §Refinamiento`.
+Estado de las ramas revisado el 6 dic: las dos están en develop y no en main. Origen: `backend/docs/tandas-mails-producto.md` §Refinamiento.
 
 ## Preguntas abiertas

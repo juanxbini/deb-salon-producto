@@ -3,7 +3,7 @@ concepto: alternativas
 modulo: M2
 estado: ok
 resumen: No hacer nada · Instagram o estados · escribir a mano · Mailchimp o Brevo · la campaña actual.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Alternativas
@@ -23,10 +23,12 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-No hacer nada · Instagram o estados · escribir a mano · Mailchimp o Brevo · la campaña actual.
+Aprobado por Juan el 6 dic 2026 (etapa 2). "No hacer nada" es la competencia más fuerte.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §2`.
+Origen: `backend/docs/tandas-mails-producto.md` §2.
 
 ## Preguntas abiertas
+
+¿Qué hizo Dani las otras veces que quiso traer gente? (lo dice la entrevista)

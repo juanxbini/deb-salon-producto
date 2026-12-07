@@ -3,7 +3,7 @@ concepto: hipotesis
 modulo: M3
 estado: ok
 resumen: La lista vieja vuelve si el mail le ofrece algo que le interesa.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Hipótesis de valor
@@ -31,10 +31,10 @@ Se mide sobre los que recibieron el primer mail, no sobre los 2.489 cargados. Re
 
 ## Decisión
 
-La lista vieja vuelve si el mail le ofrece algo que le interesa.
+Aprobado por Juan el 6 dic 2026 (etapa 3).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Outcome y §3`.
+Origen: `backend/docs/tandas-mails-producto.md` §3.
 
 ## Preguntas abiertas

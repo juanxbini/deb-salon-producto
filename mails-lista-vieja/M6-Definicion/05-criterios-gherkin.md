@@ -3,7 +3,7 @@ concepto: gherkin
 modulo: M6
 estado: ok
 resumen: Criterios Dado / Cuando / Entonces con casos borde y estados vacíos.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Criterios Gherkin
@@ -19,10 +19,10 @@ Cada historia tiene sus criterios Dado / Cuando / Entonces, con casos borde y es
 
 ## Decisión
 
-Criterios Dado / Cuando / Entonces con casos borde y estados vacíos.
+Aprobado por Juan el 6 dic 2026 (etapa 6, PRD).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-prd.md`.
+Origen: `backend/docs/tandas-mails-prd.md` §B.
 
 ## Preguntas abiertas

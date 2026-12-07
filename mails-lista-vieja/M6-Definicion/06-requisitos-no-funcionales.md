@@ -3,7 +3,7 @@ concepto: nfr
 modulo: M6
 estado: ok
 resumen: Cupo 90 por día y 2.800 por mes · contar < 2 s · JWT y admin · mails enmascarados · salud de la lista.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Requisitos no funcionales
@@ -25,10 +25,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Cupo 90 por día y 2.800 por mes · contar < 2 s · JWT y admin · mails enmascarados · salud de la lista.
+Aprobado por Juan el 6 dic 2026 (etapa 6, PRD).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-prd.md`.
+El cupo sale del límite ya hecho en `feature/limite-mails`. Origen: `backend/docs/tandas-mails-prd.md` §B.
 
 ## Preguntas abiertas

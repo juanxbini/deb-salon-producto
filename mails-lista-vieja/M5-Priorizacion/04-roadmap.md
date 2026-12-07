@@ -2,8 +2,8 @@
 concepto: roadmap
 modulo: M5
 estado: borrador
-resumen: "Now: los 8 Must · Next: Should · Later: Could. Faltan los hitos."
-actualizado: 2026-12-06
+resumen: "Now: los 8 Must · Next: Should · Later: Could. Hitos con sus dependencias; faltan fechas tentativas."
+actualizado: 2026-12-07
 ---
 
 # Roadmap
@@ -15,21 +15,32 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
-**Roadmap (Now / Next / Later):**
+**Now / Next / Later** (sin fechas exactas):
 - **Now (MVP):** los 8 Must. Con eso Dani arma, prende y ve el resultado de su primera tanda por género.
 - **Next:** los Should, después de que Dani use la primera tanda.
 - **Later:** los Could, si los resultados de las primeras tandas los piden.
 
-**Fuera de esta feature, pero pesa en el KR2:** F1 a F3 de la reserva (guardadas, rama `fix/` aparte).
+**Hitos y lo que bloquea cada uno:**
+
+| Hito | Depende de | Bloquea |
+|---|---|---|
+| Entrevista con Dani | Juan la agenda | Cerrar el gate 2 (problema raíz y criterio de éxito) |
+| Backlog estimado | Juan estima | Pasar a Jira y planificar el primer sprint |
+| MVP construido | Backlog en orden de dependencias | La primera tanda |
+| Límite y "ya es cliente" en main | Juan corre los merges | Prender la primera tanda en producción |
+| P1: beneficio por grupo | Dani | La primera tanda |
+| Primera tanda de Dani | Todo lo anterior | Medir KR1 y KR2 |
+
+**Fuera de esta feature, pero pesa en el KR2:** las fricciones F1 a F3 de la reserva (guardadas, rama `fix/` aparte).
 
 ## Decisión
 
-Borrador: Now: los 8 Must · Next: Should · Later: Could. Faltan los hitos.
+Now/Next/Later aprobado por Juan con la etapa 5 (6 dic 2026). Los hitos se suman en el refinamiento.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 5 y §Refinamiento`.
+[Dependencias](06-dependencias.md). Origen: `backend/docs/tandas-mails-producto.md` §Etapa 5.
 
 ## Preguntas abiertas
 
-Faltan los hitos: la entrevista con Dani, el paso a main del límite y de "ya es cliente".
+Faltan fechas tentativas de los hitos externos: la entrevista y los merges a main.

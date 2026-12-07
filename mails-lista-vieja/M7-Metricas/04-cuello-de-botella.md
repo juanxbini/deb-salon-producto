@@ -3,7 +3,7 @@ concepto: friccion
 modulo: M7
 estado: ok
 resumen: "Tocar → reservar: 1 de 10. Fricciones F1–F4 de la reserva, guardadas."
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Cuello de botella
@@ -15,18 +15,37 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
-- **6 dic 2026:** resultado del tramo 17–29 nov: 497 recibieron, 10 tocaron, 1 volvió con el cupón (0,2 %) y 2 en total (0,4 %); 38 rebotes (7,6 %); aperturas sin medir. Veredicto: pivotar, no construir las tandas por ahora. Próximo paso: aperturas en Resend, limpiar los rebotes, entender a los 10 que tocaron, entrevista con Dani.
-- **6 dic 2026:** rebotes revisados: 11 permanentes (2,2 %), ya fuera de la lista y suprimidos; 27 de casilla llena (transitorios). No hay dominios para sacar. La guardia del 4 % se cumple. Sigue: entender a los 10 que tocaron y la entrevista con Dani.
-- **6 dic 2026:** los 10 que tocaron: 1 volvió, 1 baja, 8 no reservaron (5 de ellos con 2 o 3 clics). El cuello de botella es tocar → reservar. Nadie recibió "Último día": probable pausa antes del 30 nov, a confirmar. Próximo paso: recorrer la reserva desde el link del mail en local.
-- **6 dic 2026:** recorrida la reserva desde el link del mail (local, celular): F1 "Reservar" lleva a la lista, F2 camino de ~10 toques, F3 el error del teléfono obligatorio queda tapado en el celular, F4 la casilla de WhatsApp viene tildada. Lo bueno: precio con descuento, "Sin el beneficio", datos precargados. Falta saber si había horarios en producción (preguntar a Dani).
-- **6 dic 2026:** F1 a F4 guardadas para después (Juan). Etapa 4 en borrador: visión, 3 pilares, NSM (campañas que Dani arma y prende solo, con su resultado medido), 4 inputs, OKR del trimestre y boundaries.
+**Dónde se pierde la gente:** la mayor caída relativa medible es **tocar → reservar (10 → 1)**.
+
+Los 10 que tocaron (consulta del 6 dic):
+- 1 volvió, 1 se dio de baja y **8 no reservaron**.
+- **5 de esos 8 tocaron 2 o 3 veces:** es interés real que se frenó en la reserva.
+- 9 tocaron en el primer mail y 1 en el recordatorio.
+- A 7 les llegó "Tocó y no reservó" y ninguno reservó después.
+
+La métrica dice dónde, no por qué. Tres causas posibles (M7): **interacción** (la reserva confunde o falla), **cognición** (no se entiende el beneficio) o **valor** (no hay horarios o el precio no alcanza).
+
+**Recorrido de la reserva** (6 dic, en local, tamaño celular, contacto de prueba de DEB Salón):
+
+| # | Fricción | Tipo |
+|---|---|---|
+| F1 | El "Reservar" del aviso del beneficio lleva a la lista de profesionales, no a la reserva | Interacción |
+| F2 | Camino de ~10 toques; hay que elegir profesional antes de ver horarios | Interacción y cognición |
+| F3 | El teléfono es obligatorio y en el celular el error queda tapado: parece que "Confirmar" no hace nada | Interacción |
+| F4 | La casilla de novedades por WhatsApp viene tildada | Consentimiento |
+
+Lo que funciona bien: el precio con descuento en cada servicio, el aviso de "Sin el beneficio", los datos precargados.
+
+**Hipótesis más fuerte:** F3. Se mide barato: si el backend no recibió ningún intento de reserva de esas personas, se quedaron antes de confirmar.
 
 ## Decisión
 
-Tocar → reservar: 1 de 10. Fricciones F1–F4 de la reserva, guardadas.
+Juan guardó F1 a F4 para después (6 dic 2026): se arreglan en una rama `fix/` aparte. Primero se sigue con el producto.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md y el PRD`.
+Consulta de los 10 que tocaron y recorrido del 6 dic. Origen: `backend/docs/tandas-mails-producto.md` §3.
 
 ## Preguntas abiertas
+
+¿Había horarios que sirvieran en producción? (causa de valor; se le pregunta a Dani)

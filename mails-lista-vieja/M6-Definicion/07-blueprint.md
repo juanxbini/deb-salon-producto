@@ -3,7 +3,7 @@ concepto: blueprint
 modulo: M6
 estado: ok
 resumen: Tandas → nueva tanda en 4 pasos → prender → lote diario → embudo, con carga, vacío y error.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Blueprint
@@ -34,10 +34,10 @@ Campañas → Lista vieja → Tandas
 
 ## Decisión
 
-Tandas → nueva tanda en 4 pasos → prender → lote diario → embudo, con carga, vacío y error.
+Aprobado por Juan el 6 dic 2026 (etapa 6, PRD).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-prd.md`.
+Origen: `backend/docs/tandas-mails-prd.md` §B.
 
 ## Preguntas abiertas

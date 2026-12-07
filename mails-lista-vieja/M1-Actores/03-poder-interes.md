@@ -3,7 +3,7 @@ concepto: mendelow
 modulo: M1
 estado: ok
 resumen: "Poder alto: Dani y la lista. Medio: profesionales y Juan. Resend bloquea si se pasa del cupo."
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Poder × interés
@@ -23,10 +23,10 @@ El poder de cada actor está en la columna "Poder sobre el resultado" de [Actore
 
 ## Decisión
 
-Poder alto: Dani y la lista. Medio: profesionales y Juan. Resend bloquea si se pasa del cupo.
+Aprobado por Juan el 6 dic 2026 (etapa 1).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §1`.
+Sale de la columna "Poder sobre el resultado" de [Actores](02-actores.md).
 
 ## Preguntas abiertas

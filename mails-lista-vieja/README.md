@@ -78,7 +78,7 @@ Otros archivos: [bitácora](bitacora.md) · [entrevistas](M2-Problema/entrevista
 | [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ✅ definido | 21 piezas de la spec y la maqueta. |
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | Must 15 días · Should 6 · Could 8 · Won't 3,5. |
 | [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | 8 Must, 46 % del esfuerzo: tanda, género, sin definir, beneficio, primer mail, vista previa, embudo, una a la vez. |
-| [Roadmap](M5-Priorizacion/04-roadmap.md) | ✏️ borrador | Now: los 8 Must · Next: Should · Later: Could. Faltan los hitos. |
+| [Roadmap](M5-Priorizacion/04-roadmap.md) | ✏️ borrador | Now: los 8 Must · Next: Should · Later: Could. Hitos con sus dependencias; faltan fechas tentativas. |
 | [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✅ definido | US1 dividida en US1a, US1b y US1c, más la tarea T1 (género). Orden por dependencias aprobado. |
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Límite de mails y "ya es cliente" en develop, no en main · P1 de Dani. Frenan el primer uso, no el desarrollo. |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ⬜ falta | La pone Juan. |

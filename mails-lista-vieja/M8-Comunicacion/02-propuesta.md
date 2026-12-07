@@ -3,7 +3,7 @@ concepto: propuesta
 modulo: M8
 estado: falta
 resumen: ""
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Propuesta
@@ -15,8 +15,12 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
+Etapa 8, todavía no trabajada (M8 · leer). Va a mostrar qué se construye (el MVP), qué no (Should, Could, Won't) y el plan Now/Next/Later.
+
 ## Decisión
 
 ## Evidencia
 
 ## Preguntas abiertas
+
+Hacer la etapa 8.

@@ -3,7 +3,7 @@ concepto: jtbd
 modulo: M2
 estado: ok
 resumen: Cuando se me ocurre cómo traer de vuelta a gente, quiero armar y mandar la campaña yo, gratis, y ver si funcionó.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # JTBD
@@ -27,10 +27,12 @@ Job de producto (desde el outcome):
 
 ## Decisión
 
-Cuando se me ocurre cómo traer de vuelta a gente, quiero armar y mandar la campaña yo, gratis, y ver si funcionó.
+Aprobado por Juan el 6 dic 2026 (etapa 2). Hay dos jobs: el de Dani con la agenda y el de Dani con la herramienta (el que usa el outcome).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §2`.
+Origen: `backend/docs/tandas-mails-producto.md` §2 y §Outcome.
 
 ## Preguntas abiertas
+
+Falta el [criterio de éxito](05-criterio-exito.md) en números, que lo da Dani.

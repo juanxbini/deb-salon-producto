@@ -3,7 +3,7 @@ concepto: pilares
 modulo: M4
 estado: ok
 resumen: $ 0 dentro del sistema · se mide hasta la silla · lo arma Dani.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Pilares
@@ -22,10 +22,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-$ 0 dentro del sistema · se mide hasta la silla · lo arma Dani.
+Aprobado por Juan el 6 dic 2026 (etapa 4).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 4`.
+Origen: `backend/docs/tandas-mails-producto.md` §Etapa 4.
 
 ## Preguntas abiertas

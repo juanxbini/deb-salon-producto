@@ -3,7 +3,7 @@ concepto: fuera
 modulo: M6
 estado: ok
 resumen: Should, Could, Won't y las fricciones F1–F4 de la reserva (otra rama).
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Fuera de alcance
@@ -27,10 +27,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Should, Could, Won't y las fricciones F1–F4 de la reserva (otra rama).
+Aprobado por Juan el 6 dic 2026 (etapa 6, PRD).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-prd.md`.
+Origen: `backend/docs/tandas-mails-prd.md` §B.
 
 ## Preguntas abiertas

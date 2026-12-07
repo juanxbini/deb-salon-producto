@@ -3,7 +3,7 @@ concepto: umbral
 modulo: M3
 estado: ok
 resumen: Seguir con ≥ 1 % que reciben, vuelven y pagan · pivotar con < 0,5 %.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Umbral (antes de mirar)
@@ -15,16 +15,25 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
-- **6 dic 2026:** se abre el trabajo de producto con la trayectoria del curso, en modo rápido. Etapas 1 a 3 en borrador, entrevista con Dani preparada y consulta de solo lectura para medir lo que ya se mandó. **Próximo paso:** Juan y Dani fijan el umbral, Juan corre la consulta y después la entrevista con Dani.
-- **6 dic 2026:** Juan fijó el umbral para seguir: **1 %** de los que recibieron el primer mail reservaron y vinieron. Para pivotar: menos de 0,5 % (propuesta, a confirmar). **Próximo paso:** Juan corre la consulta de la etapa 3 en Railway.
-- **6 dic 2026:** Juan eligió el outcome: personas de la lista vieja que vuelven y pagan un turno, por mes. Guardia: plata neta no negativa. A los 3 meses: cuántos se quedan. El umbral del 1 % se mide sobre este outcome.
+La **línea en la arena** se fija **antes** de mirar los números, para no acomodarlos después.
+
+| Si de los que recibieron el primer mail… | Entonces |
+|---|---|
+| volvieron y pagaron un turno **≥ 1 %** | Seguimos: la segmentación tiene sentido |
+| entre 0,5 % y 1 % | Probamos el beneficio por género **a mano** antes de construir (concierge) |
+| **< 0,5 %** | Pivotar: otro canal, otro beneficio o abandonar la lista |
+
+- Se mide sobre los que **recibieron el primer mail**, no sobre los 2.489 cargados.
+- Referencia: con 1.000 recibidos, el 1 % son 10 personas que reservan y vienen.
 
 ## Decisión
 
-Seguir con ≥ 1 % que reciben, vuelven y pagan · pivotar con < 0,5 %.
+Juan fijó el **1 %** para seguir, el 6 dic 2026, antes de correr la consulta. El 0,5 % para pivotar es una propuesta de Claude.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Outcome y §3`.
+Origen: `backend/docs/tandas-mails-producto.md` §3.
 
 ## Preguntas abiertas
+
+Confirmar el 0,5 % para pivotar (Juan).

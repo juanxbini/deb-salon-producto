@@ -3,7 +3,7 @@ concepto: estimacion
 modulo: M5
 estado: falta
 resumen: La pone Juan.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Estimación
@@ -15,12 +15,18 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
+La estimación la pone **quien construye** (Juan), no el PM. Claude dio días orientativos en [MoSCoW](02-moscow.md) (Must: 15 días), con confianza media.
+
+Dos formas posibles:
+- **Días:** más simple, como venimos haciendo.
+- **Story points:** comparan el esfuerzo entre historias. Es lo que usa Jira.
+
+Con la estimación, cada historia del [backlog](05-backlog.md) cumple la Definition of Ready y entra a un sprint. Si alguna no entra en un sprint, se divide.
+
 ## Decisión
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 5 y §Refinamiento`.
-
 ## Preguntas abiertas
 
-Juan estima cada historia del [Backlog](05-backlog.md): días o story points.
+Juan estima cada historia y elige la unidad (días o story points).

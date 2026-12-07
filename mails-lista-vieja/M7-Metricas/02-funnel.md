@@ -3,7 +3,7 @@ concepto: funnel
 modulo: M7
 estado: borrador
 resumen: Recibieron → abrieron → tocaron → reservaron → vinieron (en la US7).
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Funnel del producto
@@ -15,16 +15,26 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
-Recibieron → abrieron → tocaron → reservaron → vinieron. Es el embudo de la US7: Está desarrollado en [User stories](../M6-Definicion/04-user-stories.md).
+El embudo de cada tanda, que mide la US7:
+
+recibieron → abrieron → tocaron → reservaron → vinieron
+
+**Antes del producto** (tramo del 17 al 29 nov, la campaña fija):
+
+| Recibieron | Abrieron | Tocaron | Reservaron | Vinieron |
+|---|---|---|---|---|
+| 497 | sin medir | 10 (2,0 %) | 1 | 1 (0,2 %) |
+
+Es la línea de base para comparar cada tanda.
 
 ## Decisión
 
-Borrador: Recibieron → abrieron → tocaron → reservaron → vinieron (en la US7).
+Borrador: el embudo está definido en la US7; falta la etapa 7 completa.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md y el PRD`.
+[Experimento](../M3-Validacion/05-experimento.md) y [User stories](../M6-Definicion/04-user-stories.md).
 
 ## Preguntas abiertas
 
-Falta la etapa 7: definir AARRR y el embudo completo.
+Hacer la etapa 7: conversión relativa entre pasos y meta por paso.

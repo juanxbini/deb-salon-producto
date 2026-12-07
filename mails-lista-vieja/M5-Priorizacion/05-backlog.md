@@ -3,7 +3,7 @@ concepto: backlog
 modulo: M5
 estado: ok
 resumen: US1 dividida en US1a, US1b y US1c, más la tarea T1 (género). Orden por dependencias aprobado.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Backlog refinado
@@ -43,10 +43,12 @@ Se suma una tarea habilitadora, porque hoy no existe el dato del género en la b
 
 ## Decisión
 
-US1 dividida en US1a, US1b y US1c, más la tarea T1 (género). Orden por dependencias aprobado.
+Juan aprobó la división de la US1 en tres, la tarea T1 y el orden por dependencias el 6 dic 2026.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 5 y §Refinamiento`.
+La T1 apareció al refinar: ninguna migración tiene la columna de género, y el PRD lo daba por hecho. Origen: `backend/docs/tandas-mails-producto.md` §Refinamiento.
 
 ## Preguntas abiertas
+
+Falta la [estimación](07-estimacion.md) de cada historia (Juan). Con eso se cumple la Definition of Ready.

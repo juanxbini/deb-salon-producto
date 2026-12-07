@@ -3,7 +3,7 @@ concepto: kpi
 modulo: M4
 estado: ok
 resumen: "Rebotes permanentes 2,2 % (hoy) · cupo de Resend: 100 por día, 3.000 por mes."
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # KPI / guardias
@@ -15,17 +15,21 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
-**Guardias (no se rompen):**
-- **$ 0:** dentro del cupo gratis de Resend.
-- **Salud de la lista:** rebotes por debajo de 4 % y casi ninguna queja, para que Resend no frene la cuenta, que también manda los códigos.
+**Guardias (no se rompen mientras se mueve el outcome):**
+- **$ 0:** todo dentro del cupo gratis de Resend (100 por día y 3.000 por mes; el sistema usa 90 y 2.800 para dejar margen).
+- **Salud de la lista:** rebotes permanentes por debajo del 4 % y casi ninguna queja. Si Resend frena la cuenta, también dejan de salir los códigos de beneficio.
 - **Plata:** que no se regale de más. Lo cobrado menos el costo del beneficio no puede dar negativo.
+
+**Hoy (6 dic):** rebotes permanentes 2,2 % ✔ · quejas 0 ✔ · costo de mails $ 0 ✔.
 
 ## Decisión
 
-Rebotes permanentes 2,2 % (hoy) · cupo de Resend: 100 por día, 3.000 por mes.
+Aprobado por Juan el 6 dic 2026 (outcome y etapa 4).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 4`.
+Revisión de los 38 rebotes del 6 dic: 11 permanentes (2,2 %, ya suprimidos) y 27 de casilla llena (transitorios). Origen: `backend/docs/tandas-mails-producto.md` §Outcome y §3.
 
 ## Preguntas abiertas
+
+Costo del regalo (P7): hace falta para medir la guardia de plata. Lo responden Juan y Dani.

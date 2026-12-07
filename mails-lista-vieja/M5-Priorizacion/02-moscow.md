@@ -3,7 +3,7 @@ concepto: moscow
 modulo: M5
 estado: ok
 resumen: Must 15 días · Should 6 · Could 8 · Won't 3,5.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # MoSCoW / RICE
@@ -45,10 +45,10 @@ Método del M5: **MoSCoW**, con la regla de que los Must sean ≤ 60 % del esfue
 
 ## Decisión
 
-Must 15 días · Should 6 · Could 8 · Won't 3,5.
+Aprobado por Juan el 6 dic 2026 (etapa 5). Must 15 días (46 %) ✔ ≤ 60 %.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 5 y §Refinamiento`.
+Los días son una estimación de Claude, con confianza media; la ajusta Juan en la [estimación](07-estimacion.md). Origen: `backend/docs/tandas-mails-producto.md` §Etapa 5.
 
 ## Preguntas abiertas

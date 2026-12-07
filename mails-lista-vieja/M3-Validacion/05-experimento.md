@@ -3,7 +3,7 @@ concepto: experimento
 modulo: M3
 estado: ok
 resumen: "Datos del tramo 17–29 nov: 497 recibieron, 10 tocaron, 1 volvió con el cupón (0,2 %)."
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Experimento o datos
@@ -109,10 +109,10 @@ Si el beneficio distinto **no mueve** la reserva, la segmentación por género n
 
 ## Decisión
 
-Datos del tramo 17–29 nov: 497 recibieron, 10 tocaron, 1 volvió con el cupón (0,2 %).
+Consulta de solo lectura corrida por Juan en Railway el 6 dic 2026. Resultado: 0,2 % (1 de 497).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Outcome y §3`.
+Tramo enviado del 17 al 29 nov 2026. Origen: `backend/docs/tandas-mails-producto.md` §3.
 
 ## Preguntas abiertas

@@ -3,7 +3,7 @@ concepto: nsm
 modulo: M4
 estado: ok
 resumen: Campañas que Dani armó y prendió solo, cerradas con su resultado medido, por mes.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # North Star
@@ -21,10 +21,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Campañas que Dani armó y prendió solo, cerradas con su resultado medido, por mes.
+Aprobado por Juan el 6 dic 2026 (etapa 4).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 4`.
+Juego de la productividad (M4): el "trabajo completado" de Dani. Origen: `backend/docs/tandas-mails-producto.md` §Etapa 4.
 
 ## Preguntas abiertas

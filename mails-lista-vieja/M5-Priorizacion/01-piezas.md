@@ -3,7 +3,7 @@ concepto: piezas
 modulo: M5
 estado: ok
 resumen: 21 piezas de la spec y la maqueta.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Piezas candidatas
@@ -15,14 +15,16 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
-Las 21 piezas de `backend/docs/tandas-mails-spec.md` y su maqueta (https://claude.ai/artifact/78JEx2L7uc3tyC9M3wN4BH). La clasificación de cada una está en [MoSCoW](02-moscow.md).
+Todo lo que la feature podría tener: las **21 piezas** de la spec y de su maqueta.
+
+Varias piezas no salieron de Dani: Juan sumó filtros por interés y por zona, dos asuntos, ventanas y métricas sobre el pedido original. Es el riesgo que el curso llama *feature factory*: la spec crece sin conocer el problema. Por eso cada pieza pasa por [MoSCoW](02-moscow.md) y tiene que colgar de un KR.
 
 ## Decisión
 
-21 piezas de la spec y la maqueta.
+Todas las piezas entran a la priorización; ninguna se da por hecha.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 5 y §Refinamiento`.
+Spec: `backend/docs/tandas-mails-spec.md` · maqueta: https://claude.ai/artifact/78JEx2L7uc3tyC9M3wN4BH.
 
 ## Preguntas abiertas

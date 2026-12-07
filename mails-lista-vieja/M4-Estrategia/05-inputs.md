@@ -3,7 +3,7 @@ concepto: inputs
 modulo: M4
 estado: ok
 resumen: Arma sin ayuda · los mails llegan · de los que tocan, cuántos reservan · tiempo para armar.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Inputs
@@ -26,10 +26,12 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Arma sin ayuda · los mails llegan · de los que tocan, cuántos reservan · tiempo para armar.
+Aprobado por Juan el 6 dic 2026 (etapa 4).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 4`.
+Valores de hoy medidos el 6 dic: rebotes permanentes 2,2 %, de los que tocan reserva 1 de 10. Origen: `backend/docs/tandas-mails-producto.md` §Etapa 4.
 
 ## Preguntas abiertas
+
+El tiempo para armar una campaña todavía no se mide: se mide con la primera tanda.

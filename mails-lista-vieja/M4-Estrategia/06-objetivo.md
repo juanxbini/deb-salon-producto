@@ -3,7 +3,7 @@ concepto: objetivo
 modulo: M4
 estado: ok
 resumen: Dani maneja sus campañas de mails solo y sabe qué funciona (dic 2026 – mar 2027).
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Objetivo (O)
@@ -15,15 +15,18 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
-**OKR del trimestre (dic 2026 – mar 2027):**
-- **O:** Dani maneja sus campañas de mails solo y sabe qué funciona.
+**O (dic 2026 – mar 2027): Dani maneja sus campañas de mails solo y sabe qué funciona.**
+
+El objetivo dice en palabras qué queremos lograr este trimestre. No tiene número: los números están en los [Key Results](07-key-results.md), que dicen cómo sabemos que se logró.
+
+Junta las dos mitades del outcome: "solo" (sin depender de Juan) y "sabe qué funciona" (cada campaña con su resultado medido).
 
 ## Decisión
 
-Dani maneja sus campañas de mails solo y sabe qué funciona (dic 2026 – mar 2027).
+Aprobado por Juan el 6 dic 2026 (etapa 4).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 4`.
+Origen: `backend/docs/tandas-mails-producto.md` §Etapa 4.
 
 ## Preguntas abiertas

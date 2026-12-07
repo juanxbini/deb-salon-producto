@@ -3,7 +3,7 @@ concepto: riesgos
 modulo: M1
 estado: ok
 resumen: "Valor: que la lista no responda · reputación: spam o mails a clientes · negocio: regalar de más."
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Riesgos de entrada
@@ -22,10 +22,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Valor: que la lista no responda · reputación: spam o mails a clientes · negocio: regalar de más.
+Aprobado por Juan el 6 dic 2026 (etapa 1). El riesgo de valor (que la lista no responda) es el principal: pasa a la etapa 3 como [supuesto más riesgoso](../M3-Validacion/03-supuesto-riesgoso.md).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §1`.
+El riesgo de reputación ya pasó una vez: mails a gente que ya era cliente. El arreglo está en `fix/lista-vieja-ya-clientes` (en develop, no en main). Origen: `backend/docs/tandas-mails-producto.md` §1.
 
 ## Preguntas abiertas

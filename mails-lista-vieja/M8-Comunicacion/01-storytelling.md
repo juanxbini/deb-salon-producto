@@ -3,7 +3,7 @@ concepto: historia
 modulo: M8
 estado: falta
 resumen: ""
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Storytelling
@@ -15,8 +15,12 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
+Etapa 8, todavía no trabajada (M8 · leer). Va a contar el problema con números (0,2 %, cuello en la reserva) para Dani, sin jerga.
+
 ## Decisión
 
 ## Evidencia
 
 ## Preguntas abiertas
+
+Hacer la etapa 8. Se puede juntar con la entrevista: primero escuchar, después proponer.

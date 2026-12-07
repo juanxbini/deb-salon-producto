@@ -3,7 +3,7 @@ concepto: alcance
 modulo: M6
 estado: ok
 resumen: Los 8 Must.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Alcance
@@ -26,10 +26,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Los 8 Must.
+Aprobado por Juan el 6 dic 2026 (etapa 6, PRD).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-prd.md`.
+Origen: `backend/docs/tandas-mails-prd.md` §B.
 
 ## Preguntas abiertas

@@ -3,7 +3,7 @@ concepto: abiertas
 modulo: M6
 estado: ok
 resumen: "Pregunta de oro: el género no existe (→ T1) · P1 beneficio por grupo (Dani) · P2, P6, P7."
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Preguntas abiertas
@@ -44,10 +44,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Pregunta de oro: el género no existe (→ T1) · P1 beneficio por grupo (Dani) · P2, P6, P7.
+Aprobado por Juan el 6 dic 2026 (etapa 6, PRD). P3 resuelta: Dani prende solo, lo pide el KR1.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-prd.md`.
+Origen: `backend/docs/tandas-mails-prd.md` §C y §D.
 
 ## Preguntas abiertas

@@ -3,7 +3,7 @@ concepto: loops
 modulo: M7
 estado: falta
 resumen: ""
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Loops / adquisición
@@ -15,8 +15,12 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
+Etapa 7, todavía no trabajada (M7 · leer). La lista vieja no crece: el producto no tiene adquisición propia. Queda ver si hay un loop (por ejemplo, quien vuelve deja su WhatsApp y entra a las campañas de clientes).
+
 ## Decisión
 
 ## Evidencia
 
 ## Preguntas abiertas
+
+Hacer la etapa 7.

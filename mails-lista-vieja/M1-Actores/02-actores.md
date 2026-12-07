@@ -3,7 +3,7 @@ concepto: actores
 modulo: M1
 estado: ok
 resumen: Dani usa y decide · la lista vieja recibe · profesionales atienden · Juan desarrolla · Resend y n8n mandan.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Actores
@@ -25,10 +25,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Dani usa y decide · la lista vieja recibe · profesionales atienden · Juan desarrolla · Resend y n8n mandan.
+Aprobado por Juan el 6 dic 2026 (etapa 1). Gate 1: actores con su interés y su poder ✔.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §1`.
+Cantidades de la lista: 2.489 contactos con mail cargados en producción (7 nov 2026). Límite de Resend: plan gratis. Origen: `backend/docs/tandas-mails-producto.md` §1.
 
 ## Preguntas abiertas

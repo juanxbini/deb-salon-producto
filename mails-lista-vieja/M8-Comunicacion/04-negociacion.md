@@ -3,7 +3,7 @@ concepto: negociacion
 modulo: M8
 estado: falta
 resumen: ""
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Negociación y expectativas
@@ -15,8 +15,12 @@ actualizado: 2026-12-06
 
 ## Desarrollo
 
+Etapa 8, todavía no trabajada (M8 · leer). Acordar con Dani el alcance del MVP y qué queda para después, sin promesas de fecha.
+
 ## Decisión
 
 ## Evidencia
 
 ## Preguntas abiertas
+
+Hacer la etapa 8.

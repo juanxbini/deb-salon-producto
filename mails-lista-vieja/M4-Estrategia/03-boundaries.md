@@ -3,7 +3,7 @@ concepto: boundaries
 modulo: M4
 estado: ok
 resumen: No a clientes actuales · no canales pagos · no listas compradas.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Boundaries
@@ -22,10 +22,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-No a clientes actuales · no canales pagos · no listas compradas.
+Aprobado por Juan el 6 dic 2026 (etapa 4). Lo que contradice un boundary va a Won't en la priorización: "incluir a los que ya son clientes" quedó en Won't por esto.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 4`.
+Origen: `backend/docs/tandas-mails-producto.md` §Etapa 4.
 
 ## Preguntas abiertas

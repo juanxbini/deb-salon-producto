@@ -3,7 +3,7 @@ concepto: contexto
 modulo: M6
 estado: ok
 resumen: 0,2 % con una campaña fija; Dani no puede cambiarla sin Juan.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # PRD: contexto
@@ -29,10 +29,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-0,2 % con una campaña fija; Dani no puede cambiarla sin Juan.
+Aprobado por Juan el 6 dic 2026 (etapa 6, PRD).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-prd.md`.
+Origen: `backend/docs/tandas-mails-prd.md` §A.
 
 ## Preguntas abiertas

@@ -3,7 +3,7 @@ concepto: pedido
 modulo: M2
 estado: ok
 resumen: "\"Filtrar por género, con otro beneficio, reutilizable\": es una solución."
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Pedido = solución
@@ -19,10 +19,10 @@ El 3 dic Dani pidió "filtrar la campaña por género, con un beneficio distinto
 
 ## Decisión
 
-"Filtrar por género, con otro beneficio, reutilizable": es una solución.
+El pedido de Dani se trata como una solución, no como el problema. El problema se busca con los [5 porqués](02-5-porques.md). Juan, 6 dic 2026.
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §2`.
+Pedido de Dani del 3 dic 2026: "filtrar la campaña por género, con un beneficio distinto, y que se pueda volver a usar". La spec y la maqueta que crecieron a partir de él: `backend/docs/tandas-mails-spec.md` y https://claude.ai/artifact/78JEx2L7uc3tyC9M3wN4BH.
 
 ## Preguntas abiertas

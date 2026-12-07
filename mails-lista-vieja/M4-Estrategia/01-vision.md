@@ -3,7 +3,7 @@ concepto: vision
 modulo: M4
 estado: ok
 resumen: Dani trae de vuelta a quien conoció el salón cuando quiera, con sus ideas, sin gastar y sabiendo qué funcionó.
-actualizado: 2026-12-06
+actualizado: 2026-12-07
 ---
 
 # Visión
@@ -19,10 +19,10 @@ actualizado: 2026-12-06
 
 ## Decisión
 
-Dani trae de vuelta a quien conoció el salón cuando quiera, con sus ideas, sin gastar y sabiendo qué funcionó.
+Aprobado por Juan el 6 dic 2026 (etapa 4).
 
 ## Evidencia
 
-Migrado el 6 dic 2026 desde `backend/docs/tandas-mails-producto.md §Etapa 4`.
+Origen: `backend/docs/tandas-mails-producto.md` §Etapa 4.
 
 ## Preguntas abiertas
