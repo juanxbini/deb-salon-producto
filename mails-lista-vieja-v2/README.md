@@ -12,12 +12,12 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** [hipótesis de valor](M3-Validacion/02-hipotesis.md) (M3). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** [supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) (M3). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · tope de costo por campaña (P8) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**27 % definido** · mapa: `mapa.html`
+**29 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -42,13 +42,13 @@ artifact_url: ""
 | [Alternativas](M2-Problema/06-alternativas.md) | ✅ definido | Hoy todo pasa por Juan. La que más compite: una herramienta de mailing externa (autonomía ya, pero sin turnos ni clientes: no sabe quién volvió ni controla el beneficio). |
 | [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ✅ definido | Para Dani: sus propias campañas de mails con su tono, beneficio por grupo y secuencia, sin pedirlas. A diferencia de un mailing externo: conectada a clientes y turnos (grupos, beneficio de un solo uso, quién volvió). |
 
-### M3 · Validación · 17 % · **acá estamos**
+### M3 · Validación · 33 % · **acá estamos**
 ¿Es real? ¿Lo resolvemos? → entrega: Veredicto
 
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [Outcome](M3-Validacion/01-outcome.md) | ✅ definido | Dani lanza sus propias campañas de mail sin pedirnos ayuda y decide la siguiente por los resultados, sin pasarse del costo. Número: campañas por mes que lanza solo (hoy 0). |
-| [Hipótesis de valor](M3-Validacion/02-hipotesis.md) | ⬜ falta |  |
+| [Hipótesis de valor](M3-Validacion/02-hipotesis.md) | ✅ definido | H1: si Dani elige grupo, tono y beneficio y ve qué pasó, lanza ≥ 2 campañas solo en 2 meses y los pedidos bajan de > 3/mes a 0 (ya cambió el beneficio solo). H2: 1 de cada 100 vuelve (hoy 0,4 %). |
 | [Supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) | ⬜ falta |  |
 | [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ⬜ falta |  |
 | [Experimento o datos](M3-Validacion/05-experimento.md) | ⬜ falta |  |
