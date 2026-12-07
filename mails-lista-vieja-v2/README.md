@@ -33,7 +33,7 @@ artifact_url: ""
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [Pedido = solución](M2-Problema/01-pedido-solucion.md) | ✅ definido | Pedido explícito (filtrar por género, otro beneficio, reusable) + señales implícitas (Dani escribe para cambiar textos y filtros) → Juan dedujo una sección autogestionada. Todo es solución. |
-| [5 porqués](M2-Problema/02-5-porques.md) | ✏️ borrador | En curso. 1: solo Juan puede cambiar los mails (hecho). 2: que el mail suene a Dani y capte a cada grupo del sistema anterior con un beneficio adecuado (hipótesis con apoyo). |
+| [5 porqués](M2-Problema/02-5-porques.md) | ✏️ borrador | En curso. 1: solo Juan puede cambiar los mails (hecho). 2: que suene a Dani y capte a cada grupo del sistema anterior con su beneficio. 3: lo que atrae a un grupo no atrae a otro. |
 | [Problema raíz](M2-Problema/03-problema-raiz.md) | ⬜ falta |  |
 | [JTBD](M2-Problema/04-jtbd.md) | ⬜ falta |  |
 | [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ⬜ falta |  |

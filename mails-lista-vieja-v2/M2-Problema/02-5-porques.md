@@ -2,7 +2,7 @@
 concepto: porques
 modulo: M2
 estado: borrador
-resumen: "En curso. 1: solo Juan puede cambiar los mails (hecho). 2: que el mail suene a Dani y capte a cada grupo del sistema anterior con un beneficio adecuado (hipótesis con apoyo)."
+resumen: "En curso. 1: solo Juan puede cambiar los mails (hecho). 2: que suene a Dani y capte a cada grupo del sistema anterior con su beneficio. 3: lo que atrae a un grupo no atrae a otro."
 actualizado: 2026-12-07
 ---
 
@@ -23,6 +23,7 @@ actualizado: 2026-12-07
 | 1b | — | Si pudiera, lo haría él | Hipótesis (lo deduce Juan) |
 | 2a | ¿Por qué quiere personalizarlos? | Que el mail suene más a él | Hipótesis, con apoyo: los pedidos de cambio de texto |
 | 2b | ídem | Captar clientes del sistema anterior con un beneficio adecuado para cada grupo, según los filtros que ya existen | Hipótesis, con apoyo: el pedido de filtrar por género con otro beneficio |
+| 3 | ¿Por qué quiere un mail que suene a él y un beneficio por grupo, y no uno igual para todos? | Porque un mismo beneficio no le sirve a todos: lo que atrae a un grupo no atrae a otro | Hipótesis, con apoyo: el pedido de "otro beneficio" para un grupo por género |
 
 **La cadena sigue por 2a y 2b** (Juan, 7 dic 2026): el porqué está en cómo quiere hablarle Dani a cada grupo de la lista vieja, no en "que venga más gente" en general.
 
