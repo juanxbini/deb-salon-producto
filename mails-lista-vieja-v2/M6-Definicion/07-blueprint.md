@@ -20,3 +20,5 @@ actualizado: 2026-12-07
 ## Evidencia
 
 ## Preguntas abiertas
+
+- Componentes ya identificados (vienen del M1, 7 dic 2026): backend (decide y arma los mensajes), n8n (orquesta los envíos), Resend (manda), frontend (la sección de Dani), base de datos.

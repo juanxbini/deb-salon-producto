@@ -1,8 +1,8 @@
 ---
 concepto: mendelow
 modulo: M1
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales."
 actualizado: 2026-12-07
 ---
 
@@ -14,6 +14,16 @@ actualizado: 2026-12-07
 > **Alimenta:** [Riesgos de entrada](04-riesgos.md)
 
 ## Desarrollo
+
+| Actor | Poder | Interés | Cuadrante | Por qué |
+|---|---|---|---|---|
+| **Dani** | Alto | Alto | Gestionar de cerca | Usa, decide y paga |
+| **Clientes del salón** | Alto | Bajo | Mantener satisfecho | Si marcan spam o se dan de baja en masa, el dominio pierde reputación y los mails dejan de llegar a todos |
+| **Resend** | Alto | Bajo | Mantener satisfecho | Si se pasa el cupo o hay muchos rebotes, frena los envíos |
+| **Juan** | Medio | Alto | Mantener informado | Construye; si funciona, deja de operar campañas |
+| **Profesionales** | Bajo | Medio | Monitorear | Atienden lo que llega; el beneficio puede tocar su comisión |
+
+Lo que sorprende: los clientes tienen poder alto aunque no decidan nada; con sus reacciones pueden dejar el producto inservible. Se los cuida con frecuencia de envío, baja fácil y mails que sirvan.
 
 ## Decisión
 

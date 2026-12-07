@@ -15,16 +15,16 @@ artifact_url: ""
 **Próximo paso:** [Poder × interés](M1-Actores/03-poder-interes.md) (M1).
 
 <!-- indice:inicio -->
-**8 % definido** · mapa: `mapa.html`
+**10 % definido** · mapa: `mapa.html`
 
-### M1 · Actores · 50 % · **acá estamos**
+### M1 · Actores · 63 % · **acá estamos**
 ¿Quiénes están en juego? → entrega: Actores y riesgos
 
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ✅ definido | Sección de campañas de mails en DEB Salón: Dani arma, manda y mide sus campañas a cualquier grupo, solo y con el costo bajo control. |
-| [Actores](M1-Actores/02-actores.md) | ✅ definido | Dani usa, decide y paga (único usuario) · los clientes reciben · profesionales atienden · Juan construye y hoy opera · Resend y n8n mandan. |
-| [Poder × interés](M1-Actores/03-poder-interes.md) | ⬜ falta |  |
+| [Actores](M1-Actores/02-actores.md) | ✅ definido | Dani usa, decide y paga (único usuario) · los clientes reciben · profesionales atienden · Juan construye y hoy opera · Resend manda (tercero con cupo). |
+| [Poder × interés](M1-Actores/03-poder-interes.md) | ✏️ borrador | Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales. |
 | [Riesgos de entrada](M1-Actores/04-riesgos.md) | ⬜ falta |  |
 
 ### M2 · Problema · 0 %

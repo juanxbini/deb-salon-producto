@@ -2,7 +2,7 @@
 concepto: actores
 modulo: M1
 estado: ok
-resumen: "Dani usa, decide y paga (único usuario) · los clientes reciben · profesionales atienden · Juan construye y hoy opera · Resend y n8n mandan."
+resumen: "Dani usa, decide y paga (único usuario) · los clientes reciben · profesionales atienden · Juan construye y hoy opera · Resend manda (tercero con cupo)."
 actualizado: 2026-12-07
 ---
 
@@ -22,11 +22,12 @@ actualizado: 2026-12-07
 | **Profesionales del salón** | Atienden los turnos que traen las campañas; el beneficio puede tocar su comisión |
 | **Juan** | Construye y hoy opera cada campaña |
 | **Resend** | Manda los mails; tiene cupo y costo, y puede frenar envíos |
-| **n8n** | Orquesta los envíos (el backend decide, n8n manda) |
 
 ## Decisión
 
 Aprobados por Juan el 7 dic 2026. Dani es el único usuario de la sección: no hay recepcionista ni administradora que arme campañas, así que no hacen falta roles ni permisos aparte.
+
+**n8n salió de los actores** (Juan, 7 dic 2026): lo hosteamos y armamos nosotros, no tiene reglas propias; es un componente y pasa al [blueprint](../M6-Definicion/07-blueprint.md). Criterio: es actor quien tiene intereses o reglas propias que no controlamos y que pueden frenar el producto (Resend sí; servidor, frontend, n8n, Railway no, salvo que una regla suya toque el producto, y entonces entra como riesgo).
 
 ## Evidencia
 
