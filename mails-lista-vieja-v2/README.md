@@ -12,12 +12,12 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** Juan hace la [entrevista con Dani](M2-Problema/entrevistas/guia.md) el 8 dic 2026 y pega sus notas; con eso se arma la síntesis, se corrige lo que cambie y se sigue con la [hipótesis de valor](M3-Validacion/02-hipotesis.md) (M3).
+**Próximo paso:** [hipótesis de valor](M3-Validacion/02-hipotesis.md) (M3). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
-**Hito pendiente:** [entrevista con Dani](M2-Problema/entrevistas/guia.md) antes de cerrar el M5 (el problema raíz es riesgo aceptado). Guía de [entrevista con Dani](M2-Problema/entrevistas/guia.md) lista (P1–P10).
+**Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · tope de costo por campaña (P8) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**25 % definido** · mapa: `mapa.html`
+**26 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -27,18 +27,18 @@ artifact_url: ""
 | [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ✅ definido | Sección de campañas de mails en DEB Salón: Dani arma, manda y mide sus campañas a cualquier grupo, solo y con el costo bajo control. |
 | [Actores](M1-Actores/02-actores.md) | ✅ definido | Dani usa, decide y paga (único usuario) · los clientes reciben · profesionales atienden · Juan construye y hoy opera · Resend manda (tercero con cupo). |
 | [Poder × interés](M1-Actores/03-poder-interes.md) | ✅ definido | Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales. |
-| [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✅ definido | Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena. |
+| [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✅ definido | Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena, y la expectativa de 10 % contra 0,4 % medido. |
 
-### M2 · Problema · 86 %
+### M2 · Problema · 93 %
 ¿Qué problema vale resolver? → entrega: Problema raíz
 
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [Pedido = solución](M2-Problema/01-pedido-solucion.md) | ✅ definido | Pedido explícito (filtrar por género, otro beneficio, reusable) + señales implícitas (Dani escribe para cambiar textos y filtros) → Juan dedujo una sección autogestionada. Todo es solución. |
 | [5 porqués](M2-Problema/02-5-porques.md) | ✅ definido | Llegan a: el sistema trata a la lista como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Candidato a raíz. |
-| [Problema raíz](M2-Problema/03-problema-raiz.md) | ⚠️ riesgo aceptado | La lista se trata como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Falta que Dani lo confirme. |
-| [JTBD](M2-Problema/04-jtbd.md) | ✅ definido | Cuando quiere recuperar a un grupo que dejó de venir, Dani quiere mandarle mails con su tono, su beneficio y su secuencia, para que vuelvan sin pedírselo a nadie y sin regalar de más. |
-| [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ✏️ borrador | Autonomía: pedidos de cambio de Dani a Juan → 0. Grupos: ≥ 2 campañas con grupo y beneficio propios en 2 meses. Síntoma: campañas por mes que lanza solo. Provisorio. |
+| [Problema raíz](M2-Problema/03-problema-raiz.md) | ✅ definido | La lista se trata como un solo grupo con un solo mensaje y beneficio; Dani no puede ver ni armar grupos (el primero: género) ni cambiar el tono sin Juan. Confirmado por lo que observó Juan. |
+| [JTBD](M2-Problema/04-jtbd.md) | ✅ definido | Cuando quiere recuperar a un grupo que dejó de venir (empezando por género), Dani quiere mandarle mails con el tono y el beneficio de ese grupo, para que vuelvan y compren más, sin pedírselo a nadie y sin regalar de más. |
+| [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ✏️ borrador | Autonomía: pedidos de cambio a Juan de > 3 por mes → 0. Grupos: ≥ 2 campañas con grupo y beneficio propios en 2 meses. Resultado para Dani: 10 de cada 100 vuelven (choca con el 0,4 % medido). |
 | [Alternativas](M2-Problema/06-alternativas.md) | ✅ definido | Hoy todo pasa por Juan. La que más compite: una herramienta de mailing externa (autonomía ya, pero sin turnos ni clientes: no sabe quién volvió ni controla el beneficio). |
 | [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ✅ definido | Para Dani: sus propias campañas de mails con su tono, beneficio por grupo y secuencia, sin pedirlas. A diferencia de un mailing externo: conectada a clientes y turnos (grupos, beneficio de un solo uso, quién volvió). |
 

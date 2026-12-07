@@ -2,7 +2,7 @@
 concepto: jtbd
 modulo: M2
 estado: ok
-resumen: "Cuando quiere recuperar a un grupo que dejó de venir, Dani quiere mandarle mails con su tono, su beneficio y su secuencia, para que vuelvan sin pedírselo a nadie y sin regalar de más."
+resumen: "Cuando quiere recuperar a un grupo que dejó de venir (empezando por género), Dani quiere mandarle mails con el tono y el beneficio de ese grupo, para que vuelvan y compren más, sin pedírselo a nadie y sin regalar de más."
 actualizado: 2026-12-07
 ---
 
@@ -15,7 +15,7 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
-> **Cuando** quiero recuperar a un grupo de clientes que dejó de venir, **quiero** mandarles mails con mi tono, un beneficio pensado para ese grupo y la secuencia de envíos que elija, **para** que vuelvan a reservar sin tener que pedírselo a nadie y sin regalar de más.
+> **Cuando** quiero recuperar a un grupo de clientes que dejó de venir (por ejemplo, los hombres o las mujeres, porque cada uno usa otros servicios y productos), **quiero** mandarles mails con un tono y una estructura pensados para ese grupo, un beneficio para ese grupo y la secuencia de envíos que elija, **para** que vuelvan a reservar y generen más en el salón, sin tener que pedírselo a nadie y sin regalar de más.
 
 - **Cuando:** la lista del sistema anterior, gente que dejó de venir.
 - **Quiero:** porqués 2a, 2b, 3 y 4c (tono, beneficio por grupo, secuencia).
@@ -28,7 +28,8 @@ Aprobado por Juan el 7 dic 2026. Hereda las hipótesis del [problema raíz](03-p
 ## Evidencia
 
 - Sale de los [5 porqués](02-5-porques.md) y del outcome.
+- Observado por Juan (P1, 7 dic 2026): "buscaba filtrar clientes, y hacer que el mensaje cambie el tono o la estructura para generar más cosas en el cliente". Confirma el disparador y suma "generar más" al para. [Síntesis](entrevistas/sintesis.md).
 
 ## Preguntas abiertas
 
-- ¿El disparador real es "recuperar a un grupo que dejó de venir"? → [entrevista P1](entrevistas/guia.md).
+- ~~¿El disparador real es "recuperar a un grupo que dejó de venir"?~~ Confirmado por P1 (filtrar y cambiar el tono).

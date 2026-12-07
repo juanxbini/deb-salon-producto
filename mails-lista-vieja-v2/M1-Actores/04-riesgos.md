@@ -2,7 +2,7 @@
 concepto: riesgos
 modulo: M1
 estado: ok
-resumen: "Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena."
+resumen: "Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena, y la expectativa de 10 % contra 0,4 % medido."
 actualizado: 2026-12-07
 ---
 
@@ -22,6 +22,7 @@ actualizado: 2026-12-07
 | R3 | Reputación | Los clientes marcan spam o se dan de baja en masa | Quejas y bajas por campaña sobre el umbral (referencia de la industria: quejas < 0,1 %, rebotes < 4 %) |
 | R4 | Negocio | La campaña cuesta más de lo pensado (cupo de Resend o beneficio que regala de más) | Gasto por campaña contra el tope que fija Dani |
 | R5 | Técnico | Resend frena los envíos por cupo o por rebotes | Envíos rechazados y rebotes por campaña |
+| R6 | Expectativas | Dani espera 10 de cada 100 que vuelvan; la primera tanda dio 0,4 %. Si se mide contra su vara, toda campaña "fracasa" y abandona el producto | Vuelven sobre destinatarios por campaña contra el 10 % de Dani |
 
 Cada actor de poder alto de la [matriz](03-poder-interes.md) trae un riesgo: Dani → R1, clientes → R2 y R3, Resend → R4 y R5.
 
@@ -36,4 +37,5 @@ Juan, 7 dic 2026: el **riesgo principal es el R1**. Es la negación directa del 
 ## Preguntas abiertas
 
 - Umbrales propios de quejas, bajas y rebotes: se fijan en el M3 (umbral).
-- Tope de gasto por campaña: lo fija Dani → [entrevista P8](../M2-Problema/entrevistas/guia.md).
+- Tope de gasto por campaña: lo fija Dani. P8 no dio número (último beneficio 20 %, quiere algo más llamativo).
+- R6 sumado el 7 dic 2026 por la [entrevista](../M2-Problema/entrevistas/sintesis.md) (P10). Se trata en el umbral (M3) y en la negociación de expectativas (M8).

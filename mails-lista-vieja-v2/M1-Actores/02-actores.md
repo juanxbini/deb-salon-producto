@@ -36,4 +36,4 @@ Aprobados por Juan el 7 dic 2026. Dani es el único usuario de la sección: no h
 
 ## Preguntas abiertas
 
-- ¿El beneficio de la campaña afecta la comisión de los profesionales? Lo responde Dani → [entrevista P9](../M2-Problema/entrevistas/guia.md).
+- ~~¿El beneficio de la campaña afecta la comisión de los profesionales?~~ P9 (7 dic 2026): se decide al crear el beneficio, si es un descuento (sobre el precio lleno o con descuento). Requisito para el M6.

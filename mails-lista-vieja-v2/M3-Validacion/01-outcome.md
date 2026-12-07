@@ -34,9 +34,10 @@ Outcome aprobado por Juan el 7 dic 2026, con "campañas por mes que Dani lanza s
 
 ## Evidencia
 
-- Hoy toda campaña de mails pasa por Juan (dato de cómo se trabaja, sin medir todavía).
+- Hoy toda campaña de mails pasa por Juan: más de 3 pedidos de cambio en el mes (observado por Juan, [entrevista P7](../M2-Problema/entrevistas/sintesis.md)).
 
 ## Preguntas abiertas
 
-- ¿Cuántas campañas por mes es la meta? Se fija en el umbral (M3) y en los KR (M4). Lo responde Juan, y se le pregunta a Dani → [entrevista P7](../M2-Problema/entrevistas/guia.md).
-- ¿Cuál es el tope de costo y quién lo fija? Dani, con el dato de cuánto cuesta cada envío → [entrevista P8](../M2-Problema/entrevistas/guia.md).
+- ¿Cuántas campañas por mes es la meta? Se fija en el umbral (M3) y en los KR (M4). P7 dio pedidos de cambio (> 3 por mes), no campañas: la meta la propone Juan en el umbral.
+- ¿Cuál es el tope de costo y quién lo fija? Dani. P8: el último beneficio fue 20 % y quiere algo más llamativo; el tope sigue sin número.
+- ¿Dani quiere lanzarlas él? P6 no lo responde (cuenta que hoy lo cambia Juan) → [supuesto más riesgoso](03-supuesto-riesgoso.md).
