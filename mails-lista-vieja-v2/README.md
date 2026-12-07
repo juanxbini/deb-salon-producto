@@ -4,7 +4,7 @@ una_linea: "Una sección de campañas de mails dentro de DEB Salón para que Dan
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m5
-modulo_actual: m3
+modulo_actual: m4
 actualizado: 2026-12-07
 artifact_slug: ""
 artifact_url: ""
@@ -12,12 +12,12 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** M4 · [visión](M4-Estrategia/01-vision.md) (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · tope de costo por campaña (P8) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**35 % definido** · mapa: `mapa.html`
+**37 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -42,7 +42,7 @@ artifact_url: ""
 | [Alternativas](M2-Problema/06-alternativas.md) | ✅ definido | Hoy todo pasa por Juan. La que más compite: una herramienta de mailing externa (autonomía ya, pero sin turnos ni clientes: no sabe quién volvió ni controla el beneficio). |
 | [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ✅ definido | Para Dani: sus propias campañas de mails con su tono, beneficio por grupo y secuencia, sin pedirlas. A diferencia de un mailing externo: conectada a clientes y turnos (grupos, beneficio de un solo uso, quién volvió). |
 
-### M3 · Validación · 83 % · **acá estamos**
+### M3 · Validación · 92 %
 ¿Es real? ¿Lo resolvemos? → entrega: Veredicto
 
 | Concepto | Estado | Resumen |
@@ -52,9 +52,9 @@ artifact_url: ""
 | [Supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) | ✅ definido | Usabilidad: que Dani pueda armar una campaña entera solo (grupo, texto y tono), no solo cambiar un campo. Valor con evidencia fuerte; factibilidad del género mitigada (85 % deducido, 15 % lo marca Dani por nombre). |
 | [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ✅ definido | En las próximas 2 campañas: Dani completa grupo, beneficio y texto solo → seguir · completa todo menos el texto → ajustar (textos por tono para elegir) · no lo completa → pivotar (el sistema arma, Dani aprueba). |
 | [Experimento o datos](M3-Validacion/05-experimento.md) | ✅ definido | Concierge por el chat: en las próximas 2 campañas que pida, Dani completa grupo (con los números), beneficio y texto; Juan la manda como siempre y anota qué completó solo. |
-| [Veredicto](M3-Validacion/06-veredicto.md) | ⬜ falta |  |
+| [Veredicto](M3-Validacion/06-veredicto.md) | ⚠️ riesgo aceptado | Pendiente: sale del experimento concierge (2 campañas). Gate del M3 aceptado como riesgo para seguir con el M4. |
 
-### M4 · Estrategia · 0 %
+### M4 · Estrategia · 0 % · **acá estamos**
 ¿Adónde vamos y cómo medimos? → entrega: La vara para medir
 
 | Concepto | Estado | Resumen |

@@ -33,3 +33,4 @@
 - **2026-12-07:** supuesto más riesgoso: **usabilidad** (que Dani arme una campaña entera solo). Género: vale la primera pasada (71 % / 14 % / 15 % sin definir); el 80/5 de Juan era un ejemplo. Próximo paso: umbral.
 - **2026-12-07:** umbral fijado antes de mirar: en las próximas 2 campañas, Dani completa grupo, beneficio y texto solo → seguir · todo menos el texto → ajustar · no lo completa → pivotar. Manda el peor resultado. Próximo paso: experimento.
 - **2026-12-07:** experimento aprobado: concierge por el chat en las próximas 2 campañas que pida Dani (completa grupo con números, beneficio y texto; Juan la manda y anota). Registro en 05-experimento. Próximo paso: correrlo y escribir el veredicto.
+- **2026-12-07:** gate del M3: Juan elige seguir con el M4 con el veredicto pendiente (**riesgo aceptado**); si el experimento da pivotar, se revisa el M4. Próximo paso: visión.
