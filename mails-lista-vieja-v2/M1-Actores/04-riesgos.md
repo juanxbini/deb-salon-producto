@@ -2,7 +2,7 @@
 concepto: riesgos
 modulo: M1
 estado: ok
-resumen: "Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena, y la expectativa de 5 % (Dani dijo 10) contra 0,4 % medido."
+resumen: "Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena, y la expectativa de Dani (10 %), mitigada con una vara de 1 % atada a lo medido."
 actualizado: 2026-12-07
 ---
 
@@ -22,7 +22,7 @@ actualizado: 2026-12-07
 | R3 | Reputación | Los clientes marcan spam o se dan de baja en masa | Quejas y bajas por campaña sobre el umbral (referencia de la industria: quejas < 0,1 %, rebotes < 4 %) |
 | R4 | Negocio | La campaña cuesta más de lo pensado (cupo de Resend o beneficio que regala de más) | Gasto por campaña contra el tope que fija Dani |
 | R5 | Técnico | Resend frena los envíos por cupo o por rebotes | Envíos rechazados y rebotes por campaña |
-| R6 | Expectativas | Dani espera 10 de cada 100 que vuelvan (Juan lo bajó a 5); la primera tanda dio 0,4 %. Si se mide contra esa vara, toda campaña "fracasa" y Dani abandona el producto | Vuelven sobre destinatarios por campaña contra el 5 % acordado |
+| R6 | Expectativas | Dani espera 10 de cada 100 que vuelvan; la primera tanda dio 0,4 %. Si se mide contra su vara, toda campaña "fracasa" y Dani abandona el producto. **Mitigado:** la vara pasa a 1 % (atada a lo medido) y se le muestra como turnos y "se paga sola" | Que Dani acepte la vara del 1 % (M8) · vuelven sobre destinatarios por campaña |
 
 Cada actor de poder alto de la [matriz](03-poder-interes.md) trae un riesgo: Dani → R1, clientes → R2 y R3, Resend → R4 y R5.
 
