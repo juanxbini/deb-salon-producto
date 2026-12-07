@@ -12,12 +12,12 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** M4 · [pilares](M4-Estrategia/02-pilares.md) (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** M4 · [boundaries](M4-Estrategia/03-boundaries.md) (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · tope de costo por campaña (P8) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**38 % definido** · mapa: `mapa.html`
+**40 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -54,13 +54,13 @@ artifact_url: ""
 | [Experimento o datos](M3-Validacion/05-experimento.md) | ✅ definido | Concierge por el chat: en las próximas 2 campañas que pida, Dani completa grupo (con los números), beneficio y texto; Juan la manda como siempre y anota qué completó solo. |
 | [Veredicto](M3-Validacion/06-veredicto.md) | ⚠️ riesgo aceptado | Pendiente: sale del experimento concierge (2 campañas). Gate del M3 aceptado como riesgo para seguir con el M4. |
 
-### M4 · Estrategia · 13 % · **acá estamos**
+### M4 · Estrategia · 25 % · **acá estamos**
 ¿Adónde vamos y cómo medimos? → entrega: La vara para medir
 
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [Visión](M4-Estrategia/01-vision.md) | ✅ definido | Dani maneja solo cómo DEB Salón vuelve a traer a sus clientes por mail: varias campañas a la vez, cada una con el grupo que elige, sabiendo qué funciona y cuánto cuesta (Resend pago). |
-| [Pilares](M4-Estrategia/02-pilares.md) | ⬜ falta |  |
+| [Pilares](M4-Estrategia/02-pilares.md) | ✅ definido | 1) Sabe quién volvió y cuánto dejó (conectado a turnos y cobros) · 2) Grupos de la lista vieja con datos propios (género, no repetir, sistema viejo); clientes actuales más adelante · 3) Costo y beneficio bajo control. |
 | [Boundaries](M4-Estrategia/03-boundaries.md) | ⬜ falta |  |
 | [North Star](M4-Estrategia/04-north-star.md) | ⬜ falta |  |
 | [Inputs](M4-Estrategia/05-inputs.md) | ⬜ falta |  |
