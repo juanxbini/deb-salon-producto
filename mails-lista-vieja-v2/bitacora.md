@@ -6,3 +6,4 @@
 - **2026-12-07:** actores aprobados: Dani (único usuario, decide y paga), clientes, profesionales, Juan, Resend y n8n. Sin roles ni permisos aparte. Próximo paso: poder × interés.
 - **2026-12-07:** n8n sale de los actores y pasa al blueprint (M6): es un componente nuestro. Criterio de actor: reglas o intereses propios que no controlamos. Poder × interés en borrador, falta el OK.
 - **2026-12-07:** poder × interés aprobado (clientes y Resend en poder alto). Próximo paso: riesgos de entrada.
+- **2026-12-07:** riesgos de entrada aprobados; el principal es R1 (Dani no lanza campañas solo). **M1 cerrado.** Próximo paso: M2, pedido = solución.

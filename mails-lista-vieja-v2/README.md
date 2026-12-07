@@ -4,7 +4,7 @@ una_linea: "Una sección de campañas de mails dentro de DEB Salón para que Dan
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m5
-modulo_actual: m1
+modulo_actual: m2
 actualizado: 2026-12-07
 artifact_slug: ""
 artifact_url: ""
@@ -12,12 +12,12 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** [Riesgos de entrada](M1-Actores/04-riesgos.md) (M1).
+**Próximo paso:** [Pedido = solución](M2-Problema/01-pedido-solucion.md), el comienzo del M2.
 
 <!-- indice:inicio -->
-**12 % definido** · mapa: `mapa.html`
+**15 % definido** · mapa: `mapa.html`
 
-### M1 · Actores · 75 % · **acá estamos**
+### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
 
 | Concepto | Estado | Resumen |
@@ -25,9 +25,9 @@ artifact_url: ""
 | [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ✅ definido | Sección de campañas de mails en DEB Salón: Dani arma, manda y mide sus campañas a cualquier grupo, solo y con el costo bajo control. |
 | [Actores](M1-Actores/02-actores.md) | ✅ definido | Dani usa, decide y paga (único usuario) · los clientes reciben · profesionales atienden · Juan construye y hoy opera · Resend manda (tercero con cupo). |
 | [Poder × interés](M1-Actores/03-poder-interes.md) | ✅ definido | Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales. |
-| [Riesgos de entrada](M1-Actores/04-riesgos.md) | ⬜ falta |  |
+| [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✅ definido | Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena. |
 
-### M2 · Problema · 0 %
+### M2 · Problema · 0 % · **acá estamos**
 ¿Qué problema vale resolver? → entrega: Problema raíz
 
 | Concepto | Estado | Resumen |
