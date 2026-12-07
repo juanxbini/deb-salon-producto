@@ -10,3 +10,4 @@ Trabajo de producto de este proyecto, con el método de la skill `/producto`: lo
 
 ## Productos
 - [Tandas de mails a la lista vieja](mails-lista-vieja/README.md)
+- [Mails a la lista vieja (v2)](mails-lista-vieja-v2/README.md)
