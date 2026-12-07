@@ -32,3 +32,4 @@
 - **2026-12-07:** supuesto más riesgoso en borrador: factibilidad del género mitigada (deducido del nombre ~80–85 %; los sin definir los marca Dani por nombre). Candidato: usabilidad.
 - **2026-12-07:** supuesto más riesgoso: **usabilidad** (que Dani arme una campaña entera solo). Género: vale la primera pasada (71 % / 14 % / 15 % sin definir); el 80/5 de Juan era un ejemplo. Próximo paso: umbral.
 - **2026-12-07:** umbral fijado antes de mirar: en las próximas 2 campañas, Dani completa grupo, beneficio y texto solo → seguir · todo menos el texto → ajustar · no lo completa → pivotar. Manda el peor resultado. Próximo paso: experimento.
+- **2026-12-07:** experimento aprobado: concierge por el chat en las próximas 2 campañas que pida Dani (completa grupo con números, beneficio y texto; Juan la manda y anota). Registro en 05-experimento. Próximo paso: correrlo y escribir el veredicto.
