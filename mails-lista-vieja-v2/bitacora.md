@@ -31,3 +31,4 @@
 - **2026-12-07:** hipótesis de valor aprobadas: H1 (Dani lanza ≥ 2 campañas solo en 2 meses, pedidos > 3/mes → 0; insight: ya cambió el beneficio él solo) y H2 (1 de cada 100 vuelve; depende del R7). Próximo paso: supuesto más riesgoso.
 - **2026-12-07:** supuesto más riesgoso en borrador: factibilidad del género mitigada (deducido del nombre ~80–85 %; los sin definir los marca Dani por nombre). Candidato: usabilidad.
 - **2026-12-07:** supuesto más riesgoso: **usabilidad** (que Dani arme una campaña entera solo). Género: vale la primera pasada (71 % / 14 % / 15 % sin definir); el 80/5 de Juan era un ejemplo. Próximo paso: umbral.
+- **2026-12-07:** umbral fijado antes de mirar: en las próximas 2 campañas, Dani completa grupo, beneficio y texto solo → seguir · todo menos el texto → ajustar · no lo completa → pivotar. Manda el peor resultado. Próximo paso: experimento.
