@@ -1,7 +1,7 @@
 ---
 concepto: raiz
 modulo: M2
-estado: borrador
+estado: riesgo
 resumen: "La lista se trata como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Falta que Dani lo confirme."
 actualizado: 2026-12-07
 ---
@@ -26,6 +26,8 @@ Tiene dos partes:
 ## Decisión
 
 Juan, 7 dic 2026: se acepta como candidato. Queda en borrador hasta que Dani lo confirme en la entrevista.
+
+**Riesgo aceptado** (Juan, 7 dic 2026, gate del M2): se sigue al M3 y M4 sin la confirmación de Dani. **Hito:** la [entrevista](entrevistas/guia.md) se hace **antes de cerrar el M5**; si Dani dice otra cosa, se corrige hacia atrás y queda en la bitácora.
 
 ## Evidencia
 
