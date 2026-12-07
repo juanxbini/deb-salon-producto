@@ -12,12 +12,12 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** M4 · [key results](M4-Estrategia/07-key-results.md) (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** M4 · [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · tope de costo por campaña (P8) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**46 % definido** · mapa: `mapa.html`
+**48 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -54,7 +54,7 @@ artifact_url: ""
 | [Experimento o datos](M3-Validacion/05-experimento.md) | ✅ definido | Concierge por el chat: en las próximas 2 campañas que pida, Dani completa grupo (con los números), beneficio y texto; Juan la manda como siempre y anota qué completó solo. |
 | [Veredicto](M3-Validacion/06-veredicto.md) | ⚠️ riesgo aceptado | Pendiente: sale del experimento concierge (2 campañas). Gate del M3 aceptado como riesgo para seguir con el M4. |
 
-### M4 · Estrategia · 75 % · **acá estamos**
+### M4 · Estrategia · 88 % · **acá estamos**
 ¿Adónde vamos y cómo medimos? → entrega: La vara para medir
 
 | Concepto | Estado | Resumen |
@@ -65,7 +65,7 @@ artifact_url: ""
 | [North Star](M4-Estrategia/04-north-star.md) | ✅ definido | Campañas por mes que Dani lanza solo y que terminan con su resultado medido. Hoy: 0. Juego de productividad. |
 | [Inputs](M4-Estrategia/05-inputs.md) | ✅ definido | Amplitud: grupos por mes (hoy 1) · profundidad: partes que completa Dani solo (1 de 3) · frecuencia: pedidos de cambio a Juan (> 3/mes, baja) · eficiencia: días hasta que sale (hasta ~1 semana, por la revisión de Dani). |
 | [Objetivo (O)](M4-Estrategia/06-objetivo.md) | ✅ definido | Q1 2027: Dani lanza por su cuenta sus campañas a la lista vieja, por grupo, y sabe qué le trajo cada una. |
-| [Key Results (KR)](M4-Estrategia/07-key-results.md) | ⬜ falta |  |
+| [Key Results (KR)](M4-Estrategia/07-key-results.md) | ✅ definido | Q1 2027 · KR1: campañas que Dani lanza solo con grupo y resultado, 0 → 2 · KR2: pedidos de cambio a Juan, > 3/mes → 0 en marzo · KR3: vuelven por campaña, 0,4 % → 1 %. |
 | [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ⬜ falta |  |
 
 ### M5 · Priorización · 0 %
