@@ -54,5 +54,5 @@ Actualizado el 7 dic 2026 con la entrevista (respondida por Juan): línea de bas
 
 - ¿"10 de cada 100" es que vuelvan, que toquen o que abran? Se asume "que vuelvan"; lo confirma Dani.
 - Acordar el 1 % con Dani (dijo 10 %), presentado como turnos y "se paga sola" → M8.
-- ¿Qué tiene que cambiar para pasar de 0,4 % a 1 %? Grupos y tono (este producto) y la reserva desde el mail (F1–F4, guardado para después) → hipótesis de valor (M3).
+- ¿Qué tiene que cambiar para pasar de 0,4 % a 1 %? Grupos y tono (este producto) y la reserva desde el mail (de 10 que tocaron, reservó 1) → hipótesis de valor (M3). La reserva quedó como producto aparte, problema a futuro: [Reserva desde el mail](../../reserva-desde-mail/README.md) (rama `reserva-desde-mail`).
 - La meta de campañas por mes sigue sin número (P7 contó pedidos, no campañas).

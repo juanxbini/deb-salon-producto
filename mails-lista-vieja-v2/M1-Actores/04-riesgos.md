@@ -22,6 +22,7 @@ actualizado: 2026-12-07
 | R3 | Reputación | Los clientes marcan spam o se dan de baja en masa | Quejas y bajas por campaña sobre el umbral (referencia de la industria: quejas < 0,1 %, rebotes < 4 %) |
 | R4 | Negocio | La campaña cuesta más de lo pensado (cupo de Resend o beneficio que regala de más) | Gasto por campaña contra el tope que fija Dani |
 | R5 | Técnico | Resend frena los envíos por cupo o por rebotes | Envíos rechazados y rebotes por campaña |
+| R7 | Dependencia | Los mails traen gente al botón, pero la reserva la frena: de 10 que tocaron, reservó 1. Aunque grupos y tono funcionen, el 1 % no llega | Reservas sobre clics por campaña. Se resuelve en otro producto: [Reserva desde el mail](../../reserva-desde-mail/README.md) (problema a futuro) |
 | R6 | Expectativas | Dani espera 10 de cada 100 que vuelvan; la primera tanda dio 0,4 %. Si se mide contra su vara, toda campaña "fracasa" y Dani abandona el producto. **Mitigado:** la vara pasa a 1 % (atada a lo medido) y se le muestra como turnos y "se paga sola" | Que Dani acepte la vara del 1 % (M8) · vuelven sobre destinatarios por campaña |
 
 Cada actor de poder alto de la [matriz](03-poder-interes.md) trae un riesgo: Dani → R1, clientes → R2 y R3, Resend → R4 y R5.
