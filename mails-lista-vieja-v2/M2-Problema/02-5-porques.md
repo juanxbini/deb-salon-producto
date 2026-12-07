@@ -2,7 +2,7 @@
 concepto: porques
 modulo: M2
 estado: borrador
-resumen: "En curso. 1: solo Juan puede cambiar los mails (hecho). 2: que suene a él y llegue a un tipo de cliente (medios) para que venga más gente (fin). Hipótesis."
+resumen: "En curso. 1: solo Juan puede cambiar los mails (hecho). 2: que suene a él y llegue a un tipo de cliente para que venga más gente. 3: agendas flojas y menos clientes que antes. Hipótesis."
 actualizado: 2026-12-07
 ---
 
@@ -25,6 +25,9 @@ actualizado: 2026-12-07
 | 2b | ídem | Que vuelva un tipo de cliente en particular en cada campaña | Hipótesis, con apoyo: el pedido de filtrar por género |
 | 2c | ídem | Que venga más gente | Hipótesis (lo supone Juan) |
 
+| 3a | ¿Por qué necesita que venga más gente? | Algunos profesionales tienen la agenda floja | Hipótesis **verificable con datos** (ocupación por profesional) |
+| 3b | ídem | Bajaron los clientes respecto de antes | Hipótesis **verificable con datos** (clientes activos por mes) |
+
 Lectura del porqué 2: 2a y 2b son **medios** (cómo quiere que salga la campaña); 2c es el **fin** común a los dos. La cadena sigue por el fin.
 
 ## Decisión
@@ -32,3 +35,5 @@ Lectura del porqué 2: 2a y 2b son **medios** (cómo quiere que salga la campañ
 ## Evidencia
 
 ## Preguntas abiertas
+
+- 3a y 3b se pueden medir con SQL de solo lectura que corre Juan: ocupación por profesional y clientes distintos por mes. Se arma al llegar al problema raíz, antes de darlo por bueno.

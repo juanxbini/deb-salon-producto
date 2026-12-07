@@ -10,3 +10,4 @@
 - **2026-12-07:** pedido = solución: explícito (filtro por género), implícito (Dani escribe seguido para cambiar textos y filtros) y la solución que dedujo Juan (sección autogestionada, hipótesis). Se trabaja desde la conducta. Próximo paso: 5 porqués.
 - **2026-12-07:** 5 porqués arrancados. Síntoma: Dani le escribe a Juan para que personalice los mails. Porqué 1: solo Juan puede cambiarlos (hecho); si pudiera, lo haría Dani (hipótesis).
 - **2026-12-07:** porqué 2: que el mail suene a Dani y llegue a un tipo de cliente (medios, con apoyo en sus pedidos) para que venga más gente (fin, hipótesis). La cadena sigue por el fin.
+- **2026-12-07:** porqué 3: algunos profesionales tienen la agenda floja y bajaron los clientes respecto de antes. Hipótesis verificables con SQL de solo lectura.
