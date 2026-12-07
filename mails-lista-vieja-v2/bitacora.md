@@ -39,3 +39,4 @@
 - **2026-12-07:** boundaries aprobados (seis): no multicanal, no clientes actuales por ahora, no editor de diseño, no CRM, no arregla la reserva, no se pasa del tope. Próximo paso: North Star.
 - **2026-12-07:** North Star aprobada: campañas por mes que Dani lanza solo y que terminan con su resultado medido (hoy 0). Próximo paso: inputs.
 - **2026-12-07:** inputs aprobados: grupos por mes (1), partes que completa Dani solo (1 de 3), pedidos de cambio (> 3/mes), días hasta que sale (hasta ~1 semana: la demora es cuando Dani se sienta a revisar → la sección se completa en una sentada corta). Próximo paso: objetivo.
+- **2026-12-07:** objetivo Q1 2027 aprobado: Dani lanza por su cuenta sus campañas a la lista vieja, por grupo, y sabe qué le trajo cada una. Varias campañas a la vez y Resend pago, fuera del trimestre. Próximo paso: key results.
