@@ -36,4 +36,4 @@ Juan, 7 dic 2026: el **riesgo principal es el R1**. Es la negación directa del 
 ## Preguntas abiertas
 
 - Umbrales propios de quejas, bajas y rebotes: se fijan en el M3 (umbral).
-- Tope de gasto por campaña: lo fija Dani.
+- Tope de gasto por campaña: lo fija Dani → [entrevista P8](../M2-Problema/entrevistas/guia.md).

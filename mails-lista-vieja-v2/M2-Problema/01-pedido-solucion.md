@@ -34,4 +34,4 @@ Lo valioso es el 2: no es una opinión de Dani sino algo que **hace**, y se repi
 
 ## Preguntas abiertas
 
-- ¿Cuántas veces escribió Dani pidiendo cambios, y en qué período? Se puede contar en el chat con Dani. Lo responde Juan.
+- ¿Cuántas veces escribió Dani pidiendo cambios, y en qué período? Se puede contar en el chat con Dani. Lo responde Juan antes de la [entrevista](entrevistas/guia.md).

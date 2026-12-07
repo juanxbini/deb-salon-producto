@@ -36,4 +36,4 @@ Aprobados por Juan el 7 dic 2026. Dani es el único usuario de la sección: no h
 
 ## Preguntas abiertas
 
-- ¿El beneficio de la campaña afecta la comisión de los profesionales? Lo responde Dani.
+- ¿El beneficio de la campaña afecta la comisión de los profesionales? Lo responde Dani → [entrevista P9](../M2-Problema/entrevistas/guia.md).

@@ -38,5 +38,5 @@ Outcome aprobado por Juan el 7 dic 2026, con "campañas por mes que Dani lanza s
 
 ## Preguntas abiertas
 
-- ¿Cuántas campañas por mes es la meta? Se fija en el umbral (M3) y en los KR (M4). Lo responde Juan, y conviene preguntárselo a Dani.
-- ¿Cuál es el tope de costo y quién lo fija? Dani, con el dato de cuánto cuesta cada envío.
+- ¿Cuántas campañas por mes es la meta? Se fija en el umbral (M3) y en los KR (M4). Lo responde Juan, y se le pregunta a Dani → [entrevista P7](../M2-Problema/entrevistas/guia.md).
+- ¿Cuál es el tope de costo y quién lo fija? Dani, con el dato de cuánto cuesta cada envío → [entrevista P8](../M2-Problema/entrevistas/guia.md).

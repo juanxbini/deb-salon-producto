@@ -31,5 +31,5 @@ Juan, 7 dic 2026: se acepta como candidato. Queda en borrador hasta que Dani lo 
 
 ## Preguntas abiertas
 
-- ¿Dani quiere armar las campañas él, o que salgan como él quiere sin pedirlas? (porqué 1b). Lo responde Dani; si es lo segundo, cambia la parte 2.
-- ¿Qué grupos tiene Dani en la cabeza, además del género? Lo responde Dani.
+- ¿Dani quiere armar las campañas él, o que salgan como él quiere sin pedirlas? (porqué 1b). Lo responde Dani; si es lo segundo, cambia la parte 2 → [entrevista P6](entrevistas/guia.md).
+- ¿Qué grupos tiene Dani en la cabeza, además del género? Lo responde Dani → [entrevista P3 y P4](entrevistas/guia.md).

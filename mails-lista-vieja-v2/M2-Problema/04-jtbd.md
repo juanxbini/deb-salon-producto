@@ -1,8 +1,8 @@
 ---
 concepto: jtbd
 modulo: M2
-estado: falta
-resumen: ""
+estado: ok
+resumen: "Cuando quiere recuperar a un grupo que dejó de venir, Dani quiere mandarle mails con su tono, su beneficio y su secuencia, para que vuelvan sin pedírselo a nadie y sin regalar de más."
 actualizado: 2026-12-07
 ---
 
@@ -15,8 +15,20 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+> **Cuando** quiero recuperar a un grupo de clientes que dejó de venir, **quiero** mandarles mails con mi tono, un beneficio pensado para ese grupo y la secuencia de envíos que elija, **para** que vuelvan a reservar sin tener que pedírselo a nadie y sin regalar de más.
+
+- **Cuando:** la lista del sistema anterior, gente que dejó de venir.
+- **Quiero:** porqués 2a, 2b, 3 y 4c (tono, beneficio por grupo, secuencia).
+- **Para:** el [outcome](../M3-Validacion/01-outcome.md) (sin pedírselo a nadie) y el riesgo R4 (no regalar de más).
+
 ## Decisión
+
+Aprobado por Juan el 7 dic 2026. Hereda las hipótesis del [problema raíz](03-problema-raiz.md): lo confirma la [entrevista](entrevistas/guia.md).
 
 ## Evidencia
 
+- Sale de los [5 porqués](02-5-porques.md) y del outcome.
+
 ## Preguntas abiertas
+
+- ¿El disparador real es "recuperar a un grupo que dejó de venir"? → [entrevista P1](entrevistas/guia.md).

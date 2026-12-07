@@ -16,3 +16,4 @@
 - **2026-12-07:** porqué 3: un mismo beneficio no le sirve a todos; lo que atrae a un grupo no atrae a otro (hipótesis con apoyo).
 - **2026-12-07:** porqué 4: los filtros no alcanzan (no hay género), Dani no sabe qué grupos hay ni su tamaño, y la campaña tiene un solo mail, beneficio y secuencia para todos (hecho). Candidato a problema raíz: el sistema trata a la lista como un solo grupo y Dani no puede ver ni armar grupos sin Juan.
 - **2026-12-07:** 5 porqués cerrados en el 4. Problema raíz en borrador (falta que Dani lo confirme): la lista se trata como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Próximo paso: JTBD.
+- **2026-12-07:** JTBD aprobado. Guía de entrevista con Dani armada (P1–P10) con todo lo que quedó para preguntarle; las preguntas abiertas de cada concepto enlazan a su pregunta. Próximo paso: criterio de éxito.
