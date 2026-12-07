@@ -1,7 +1,7 @@
 ---
 concepto: porques
 modulo: M2
-estado: borrador
+estado: ok
 resumen: "Llegan a: el sistema trata a la lista como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Candidato a raíz."
 actualizado: 2026-12-07
 ---
@@ -41,7 +41,12 @@ Se recorrió primero y Juan volvió atrás. Queda como contexto, no como cadena:
 
 ## Decisión
 
+Juan, 7 dic 2026: se cierra en el porqué 4 y el candidato pasa al [problema raíz](03-problema-raiz.md). Un quinto porqué ("¿por qué el sistema trata a todos igual?") lleva a la historia de cómo se construyó, que no se puede accionar.
+
 ## Evidencia
+
+- Hechos: solo Juan puede cambiar los mails (1); no hay dato de género (4a); la campaña cargada tiene un solo mail, beneficio y secuencia (4c).
+- El resto son hipótesis de Juan: las confirma la entrevista con Dani, sobre todo 1b (¿lo haría él?) y 4b (¿sabe qué grupos hay?).
 
 ## Preguntas abiertas
 

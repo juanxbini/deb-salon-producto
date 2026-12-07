@@ -12,10 +12,10 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** [5 porqués](M2-Problema/02-5-porques.md) (M2).
+**Próximo paso:** [JTBD](M2-Problema/04-jtbd.md) (M2).
 
 <!-- indice:inicio -->
-**17 % definido** · mapa: `mapa.html`
+**19 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -27,14 +27,14 @@ artifact_url: ""
 | [Poder × interés](M1-Actores/03-poder-interes.md) | ✅ definido | Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales. |
 | [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✅ definido | Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena. |
 
-### M2 · Problema · 21 % · **acá estamos**
+### M2 · Problema · 36 % · **acá estamos**
 ¿Qué problema vale resolver? → entrega: Problema raíz
 
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [Pedido = solución](M2-Problema/01-pedido-solucion.md) | ✅ definido | Pedido explícito (filtrar por género, otro beneficio, reusable) + señales implícitas (Dani escribe para cambiar textos y filtros) → Juan dedujo una sección autogestionada. Todo es solución. |
-| [5 porqués](M2-Problema/02-5-porques.md) | ✏️ borrador | Llegan a: el sistema trata a la lista como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Candidato a raíz. |
-| [Problema raíz](M2-Problema/03-problema-raiz.md) | ⬜ falta |  |
+| [5 porqués](M2-Problema/02-5-porques.md) | ✅ definido | Llegan a: el sistema trata a la lista como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Candidato a raíz. |
+| [Problema raíz](M2-Problema/03-problema-raiz.md) | ✏️ borrador | La lista se trata como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Falta que Dani lo confirme. |
 | [JTBD](M2-Problema/04-jtbd.md) | ⬜ falta |  |
 | [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ⬜ falta |  |
 | [Alternativas](M2-Problema/06-alternativas.md) | ⬜ falta |  |
