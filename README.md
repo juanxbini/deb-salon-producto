@@ -10,5 +10,4 @@ Trabajo de producto de este proyecto, con el método de la skill `/producto`: lo
 
 ## Productos
 - [Tandas de mails a la lista vieja](mails-lista-vieja/README.md)
-- [Reserva desde el mail](reserva-desde-mail/README.md)
 - [Reserva desde el mail](reserva-desde-mail/README.md) · problema a futuro
