@@ -1,6 +1,6 @@
 ---
 producto: Mails a la lista vieja (v2)
-una_linea: ""
+una_linea: "Una sección de campañas de mails dentro de DEB Salón para que Dani arme, mande y mida sus propias campañas sin depender de nosotros y con el costo bajo control."
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m5
@@ -12,17 +12,17 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** [Producto en una línea](M1-Actores/01-producto-en-una-linea.md), el comienzo del M1.
+**Próximo paso:** [Actores](M1-Actores/02-actores.md) (M1).
 
 <!-- indice:inicio -->
-**2 % definido** · mapa: `mapa.html`
+**5 % definido** · mapa: `mapa.html`
 
-### M1 · Actores · 0 % · **acá estamos**
+### M1 · Actores · 25 % · **acá estamos**
 ¿Quiénes están en juego? → entrega: Actores y riesgos
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ⬜ falta |  |
+| [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ✅ definido | Sección de campañas de mails en DEB Salón: Dani arma, manda y mide sus campañas a cualquier grupo, solo y con el costo bajo control. |
 | [Actores](M1-Actores/02-actores.md) | ⬜ falta |  |
 | [Poder × interés](M1-Actores/03-poder-interes.md) | ⬜ falta |  |
 | [Riesgos de entrada](M1-Actores/04-riesgos.md) | ⬜ falta |  |
