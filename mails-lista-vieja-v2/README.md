@@ -6,8 +6,8 @@ modo: funcionalidad
 cursado_hasta: m5
 modulo_actual: m5
 actualizado: 2026-12-07
-artifact_slug: ""
-artifact_url: ""
+artifact_slug: "4d61f285-f5c2-480d-bbb3-a5c0388b6207"
+artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 ---
 
 # Mails a la lista vieja (v2)
