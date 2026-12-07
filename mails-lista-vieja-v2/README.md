@@ -12,7 +12,7 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** [Hipótesis de valor](M3-Validacion/02-hipotesis.md) (M3).
+**Próximo paso:** Juan hace la [entrevista con Dani](M2-Problema/entrevistas/guia.md) el 8 dic 2026 y pega sus notas; con eso se arma la síntesis, se corrige lo que cambie y se sigue con la [hipótesis de valor](M3-Validacion/02-hipotesis.md) (M3).
 
 **Hito pendiente:** [entrevista con Dani](M2-Problema/entrevistas/guia.md) antes de cerrar el M5 (el problema raíz es riesgo aceptado). Guía de [entrevista con Dani](M2-Problema/entrevistas/guia.md) lista (P1–P10).
 
