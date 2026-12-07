@@ -12,10 +12,10 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** [Criterio de éxito](M2-Problema/05-criterio-exito.md) (M2). Guía de [entrevista con Dani](M2-Problema/entrevistas/guia.md) lista (P1–P10).
+**Próximo paso:** [Alternativas](M2-Problema/06-alternativas.md) (M2). Guía de [entrevista con Dani](M2-Problema/entrevistas/guia.md) lista (P1–P10).
 
 <!-- indice:inicio -->
-**21 % definido** · mapa: `mapa.html`
+**22 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -27,7 +27,7 @@ artifact_url: ""
 | [Poder × interés](M1-Actores/03-poder-interes.md) | ✅ definido | Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales. |
 | [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✅ definido | Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena. |
 
-### M2 · Problema · 50 % · **acá estamos**
+### M2 · Problema · 57 % · **acá estamos**
 ¿Qué problema vale resolver? → entrega: Problema raíz
 
 | Concepto | Estado | Resumen |
@@ -36,7 +36,7 @@ artifact_url: ""
 | [5 porqués](M2-Problema/02-5-porques.md) | ✅ definido | Llegan a: el sistema trata a la lista como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Candidato a raíz. |
 | [Problema raíz](M2-Problema/03-problema-raiz.md) | ✏️ borrador | La lista se trata como un solo grupo con un solo mensaje, beneficio y secuencia, y Dani no puede ver ni armar grupos sin Juan. Falta que Dani lo confirme. |
 | [JTBD](M2-Problema/04-jtbd.md) | ✅ definido | Cuando quiere recuperar a un grupo que dejó de venir, Dani quiere mandarle mails con su tono, su beneficio y su secuencia, para que vuelvan sin pedírselo a nadie y sin regalar de más. |
-| [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ⬜ falta |  |
+| [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ✏️ borrador | Autonomía: pedidos de cambio de Dani a Juan → 0. Grupos: ≥ 2 campañas con grupo y beneficio propios en 2 meses. Síntoma: campañas por mes que lanza solo. Provisorio. |
 | [Alternativas](M2-Problema/06-alternativas.md) | ⬜ falta |  |
 | [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ⬜ falta |  |
 
