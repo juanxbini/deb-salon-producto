@@ -1,3 +1,4 @@
 # Bitácora · Mails a la lista vieja (v2)
 
 - **2026-12-07:** se abre la v2 con la skill `/producto`, desde cero y módulo por módulo. La v1 (`../mails-lista-vieja/`) queda como estaba, para comparar; de ella solo se toman datos (hechos y números), nunca decisiones. Próximo paso: el outcome.
+- **2026-12-07:** outcome aprobado: Dani lanza sus propias campañas de mail sin pedirnos ayuda y decide la siguiente por los resultados, sin pasarse del costo. Número principal: campañas por mes que lanza solo (hoy 0); guardia: 0 campañas pasadas del tope. El "sistema de campañas" que propuso Juan quedó como output. Próximo paso: M1, producto en una línea.

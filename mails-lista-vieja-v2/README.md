@@ -12,8 +12,10 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
+**Próximo paso:** [Producto en una línea](M1-Actores/01-producto-en-una-linea.md), el comienzo del M1.
+
 <!-- indice:inicio -->
-**0 % definido** · mapa: `mapa.html`
+**2 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 0 % · **acá estamos**
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -38,12 +40,12 @@ artifact_url: ""
 | [Alternativas](M2-Problema/06-alternativas.md) | ⬜ falta |  |
 | [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ⬜ falta |  |
 
-### M3 · Validación · 0 %
+### M3 · Validación · 17 %
 ¿Es real? ¿Lo resolvemos? → entrega: Veredicto
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Outcome](M3-Validacion/01-outcome.md) | ⬜ falta |  |
+| [Outcome](M3-Validacion/01-outcome.md) | ✅ definido | Dani lanza sus propias campañas de mail sin pedirnos ayuda y decide la siguiente por los resultados, sin pasarse del costo. Número: campañas por mes que lanza solo (hoy 0). |
 | [Hipótesis de valor](M3-Validacion/02-hipotesis.md) | ⬜ falta |  |
 | [Supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) | ⬜ falta |  |
 | [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ⬜ falta |  |
