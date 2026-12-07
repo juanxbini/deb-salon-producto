@@ -12,10 +12,10 @@ artifact_url: ""
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** [Propuesta de valor](M2-Problema/07-propuesta-valor.md) (M2). Guía de [entrevista con Dani](M2-Problema/entrevistas/guia.md) lista (P1–P10).
+**Próximo paso:** gate del M2: confirmar el problema raíz con Dani o avanzar con riesgo aceptado. Guía de [entrevista con Dani](M2-Problema/entrevistas/guia.md) lista (P1–P10).
 
 <!-- indice:inicio -->
-**24 % definido** · mapa: `mapa.html`
+**25 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -27,7 +27,7 @@ artifact_url: ""
 | [Poder × interés](M1-Actores/03-poder-interes.md) | ✅ definido | Gestionar de cerca: Dani · mantener satisfechos: clientes (spam y bajas) y Resend (cupo) · informado: Juan · monitorear: profesionales. |
 | [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✅ definido | Principal: R1, que Dani no lance campañas solo (0 en 2 meses). Además: no traen gente, spam y bajas, costo, Resend frena. |
 
-### M2 · Problema · 71 % · **acá estamos**
+### M2 · Problema · 86 % · **acá estamos**
 ¿Qué problema vale resolver? → entrega: Problema raíz
 
 | Concepto | Estado | Resumen |
@@ -38,7 +38,7 @@ artifact_url: ""
 | [JTBD](M2-Problema/04-jtbd.md) | ✅ definido | Cuando quiere recuperar a un grupo que dejó de venir, Dani quiere mandarle mails con su tono, su beneficio y su secuencia, para que vuelvan sin pedírselo a nadie y sin regalar de más. |
 | [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ✏️ borrador | Autonomía: pedidos de cambio de Dani a Juan → 0. Grupos: ≥ 2 campañas con grupo y beneficio propios en 2 meses. Síntoma: campañas por mes que lanza solo. Provisorio. |
 | [Alternativas](M2-Problema/06-alternativas.md) | ✅ definido | Hoy todo pasa por Juan. La que más compite: una herramienta de mailing externa (autonomía ya, pero sin turnos ni clientes: no sabe quién volvió ni controla el beneficio). |
-| [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ⬜ falta |  |
+| [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ✅ definido | Para Dani: sus propias campañas de mails con su tono, beneficio por grupo y secuencia, sin pedirlas. A diferencia de un mailing externo: conectada a clientes y turnos (grupos, beneficio de un solo uso, quién volvió). |
 
 ### M3 · Validación · 17 %
 ¿Es real? ¿Lo resolvemos? → entrega: Veredicto

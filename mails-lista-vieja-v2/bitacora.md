@@ -19,3 +19,4 @@
 - **2026-12-07:** JTBD aprobado. Guía de entrevista con Dani armada (P1–P10) con todo lo que quedó para preguntarle; las preguntas abiertas de cada concepto enlazan a su pregunta. Próximo paso: criterio de éxito.
 - **2026-12-07:** criterio de éxito en borrador: pedidos de cambio a Juan → 0, ≥ 2 campañas con grupo y beneficio propios en 2 meses, y campañas por mes que Dani lanza solo. Números provisorios hasta la entrevista. Próximo paso: alternativas.
 - **2026-12-07:** alternativas aprobadas: hoy todo pasa por Juan (Dani no usa otro canal); la que más compite es una herramienta de mailing externa, que no ve turnos ni clientes. Se construye por esa conexión. Próximo paso: propuesta de valor.
+- **2026-12-07:** propuesta de valor aprobada (incluye beneficio de un solo uso). M2 con todos sus conceptos escritos; el gate pide el problema raíz confirmado por Dani. Próximo paso: decidir el gate.
