@@ -29,3 +29,4 @@
 - **2026-12-07:** criterio de éxito: sumado por qué no prometer más que 1 % (seis razones y la frase para Dani, para el M8).
 - **2026-12-07:** la reserva desde el mail (de 10 que tocaron, reservó 1) queda como **producto aparte, problema a futuro**: `producto/reserva-desde-mail` (rama `reserva-desde-mail`). Acá queda como riesgo R7 (dependencia) y en el criterio de éxito.
 - **2026-12-07:** hipótesis de valor aprobadas: H1 (Dani lanza ≥ 2 campañas solo en 2 meses, pedidos > 3/mes → 0; insight: ya cambió el beneficio él solo) y H2 (1 de cada 100 vuelve; depende del R7). Próximo paso: supuesto más riesgoso.
+- **2026-12-07:** supuesto más riesgoso en borrador: factibilidad del género mitigada (deducido del nombre ~80–85 %; los sin definir los marca Dani por nombre). Candidato: usabilidad.
