@@ -8,3 +8,4 @@
 - **2026-12-07:** poder × interés aprobado (clientes y Resend en poder alto). Próximo paso: riesgos de entrada.
 - **2026-12-07:** riesgos de entrada aprobados; el principal es R1 (Dani no lanza campañas solo). **M1 cerrado.** Próximo paso: M2, pedido = solución.
 - **2026-12-07:** pedido = solución: explícito (filtro por género), implícito (Dani escribe seguido para cambiar textos y filtros) y la solución que dedujo Juan (sección autogestionada, hipótesis). Se trabaja desde la conducta. Próximo paso: 5 porqués.
+- **2026-12-07:** 5 porqués arrancados. Síntoma: Dani le escribe a Juan para que personalice los mails. Porqué 1: solo Juan puede cambiarlos (hecho); si pudiera, lo haría Dani (hipótesis).

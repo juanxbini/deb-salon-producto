@@ -1,8 +1,8 @@
 ---
 concepto: porques
 modulo: M2
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "En curso. 1: Dani pide porque solo Juan puede cambiar los mails (hecho); si pudiera, lo haría él (hipótesis)."
 actualizado: 2026-12-07
 ---
 
@@ -14,6 +14,13 @@ actualizado: 2026-12-07
 > **Alimenta:** [Problema raíz](03-problema-raiz.md)
 
 ## Desarrollo
+
+> **Síntoma:** Dani le escribe a Juan para que personalice los mails según lo que él quiere.
+
+| # | Por qué | Respuesta | Tipo |
+|---|---|---|---|
+| 1 | ¿Por qué Dani le escribe a Juan? | Porque Juan es el único que puede cambiar los mails: el sistema no le deja hacerlo a Dani | Hecho |
+| 1b | — | Si pudiera, lo haría él | Hipótesis (lo deduce Juan) |
 
 ## Decisión
 
