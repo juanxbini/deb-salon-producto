@@ -38,3 +38,4 @@
 - **2026-12-07:** pilares aprobados: 1) sabe quién volvió y cuánto dejó · 2) grupos de la lista vieja con datos propios (la lista vieja es el público principal; clientes del sistema nuevo más adelante) · 3) costo y beneficio bajo control. Próximo paso: boundaries.
 - **2026-12-07:** boundaries aprobados (seis): no multicanal, no clientes actuales por ahora, no editor de diseño, no CRM, no arregla la reserva, no se pasa del tope. Próximo paso: North Star.
 - **2026-12-07:** North Star aprobada: campañas por mes que Dani lanza solo y que terminan con su resultado medido (hoy 0). Próximo paso: inputs.
+- **2026-12-07:** inputs aprobados: grupos por mes (1), partes que completa Dani solo (1 de 3), pedidos de cambio (> 3/mes), días hasta que sale (hasta ~1 semana: la demora es cuando Dani se sienta a revisar → la sección se completa en una sentada corta). Próximo paso: objetivo.
