@@ -11,3 +11,4 @@
 - **2026-12-07:** 5 porqués arrancados. Síntoma: Dani le escribe a Juan para que personalice los mails. Porqué 1: solo Juan puede cambiarlos (hecho); si pudiera, lo haría Dani (hipótesis).
 - **2026-12-07:** porqué 2: que el mail suene a Dani y llegue a un tipo de cliente (medios, con apoyo en sus pedidos) para que venga más gente (fin, hipótesis). La cadena sigue por el fin.
 - **2026-12-07:** porqué 3: algunos profesionales tienen la agenda floja y bajaron los clientes respecto de antes. Hipótesis verificables con SQL de solo lectura.
+- **2026-12-07:** porqué 4: con el cambio de sistema se perdió el contacto con parte de la gente. Hecho en parte (3.764 solo en el sistema viejo, 2.610 con mail); que sea la causa de la baja es hipótesis.
