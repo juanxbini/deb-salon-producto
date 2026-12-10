@@ -1,9 +1,9 @@
 ---
 concepto: nfr
 modulo: M6
-estado: falta
-resumen: ""
-actualizado: 2026-12-07
+estado: ok
+resumen: "Cupo 90/día y 2.800/mes entre todas las campañas · contar grupo y embudo < 2 s · JWT y solo admin · mails enmascarados, sin exportar · 100 % con link de baja, baja corta todo en < 24 h · 0 mails duplicados al reintentar."
+actualizado: 2026-12-10
 ---
 
 # Requisitos no funcionales
@@ -15,8 +15,23 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+| # | Requisito | Medida |
+|---|---|---|
+| NFR1 | Cupo de Resend | Nunca más de 90 mails por día ni 2.800 de campaña por mes, entre todas las campañas (límite ya hecho; margen sobre el gratis de 100 y 3.000) |
+| NFR2 | Rapidez | Contar un grupo (US1) y abrir el embudo (US9) tardan < 2 s con ~2.500 contactos |
+| NFR3 | Seguridad | `empresa_id` siempre del JWT; solo el admin (Dani) crea, prende, pausa y fija el tope |
+| NFR4 | Privacidad | Mails enmascarados en pantalla; nada de la lista se exporta |
+| NFR5 | Legal | 100 % de los mails (incluida la prueba) con link de baja; una baja corta todo lo pendiente en < 24 h |
+| NFR6 | Nada dos veces | Si Resend falla o el lote se corta, se reintenta sin duplicados: 0 personas reciben el mismo mail dos veces |
+
+La salud de la lista (rebotes, quejas) no va acá: es KPI ([guardias](../M4-Estrategia/08-kpi-guardias.md)) y se mide en el M7.
+
 ## Decisión
 
+Juan, 10 dic 2026: aprobados los 6. NFR6 es nueva respecto de la v1 (por "pausar frena todo" y el lote diario).
+
 ## Evidencia
+
+Cupo y límite: v1, `M6-Definicion/06-requisitos-no-funcionales.md` (dato).
 
 ## Preguntas abiertas
