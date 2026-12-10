@@ -12,12 +12,12 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** M6 · [PRD](M6-Definicion/01-prd-contexto.md) y [user stories](M6-Definicion/04-user-stories.md) de los 10 Must; el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** M6 · [criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) de US1–US10; el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · tope de costo por campaña (P8) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**60 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
+**66 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -81,15 +81,15 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: guardar el género (habilitante, no existe) · #13 antes de #25 · #7 antes de #10+26. Cliente: tope de beneficio (P8, Dani) frena el primer uso. Validación: veredicto del concierge decide Later. Beneficio de un solo uso: ya en prod. |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | La de Juan: la mitad de la de Claude, en días de Juan de calendario. Now ~9 d (unas 2 semanas) · Next ~3,5 · Later ~6 · Won't ~2,75. Must sigue en 42 %. |
 
-### M6 · Definición · 0 % · leer · **acá estamos**
+### M6 · Definición · 50 % · leer · **acá estamos**
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [PRD: contexto](M6-Definicion/01-prd-contexto.md) | ⬜ falta |  |
-| [Alcance](M6-Definicion/02-alcance.md) | ⬜ falta |  |
-| [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ⬜ falta |  |
-| [User stories](M6-Definicion/04-user-stories.md) | ⬜ falta |  |
+| [PRD: contexto](M6-Definicion/01-prd-contexto.md) | ✅ definido | La lista vieja va como un solo grupo con un solo mensaje: 2 de 497 volvieron (0,4 %) y Dani pide cambios a Juan > 3/mes. Usuario: Dani. O Q1 2027: lanza solo, por grupo, y sabe qué le trajo. NSM: campañas/mes que lanza solo con resultado medido (hoy 0). |
+| [Alcance](M6-Definicion/02-alcance.md) | ✅ definido | Los 10 Must (US1–US10 + tarea T1 guardar el género): grupo por género, sin definir, campaña, beneficio, tope, 1.er mail, vista previa, una a la vez, embudo, lo que dejó. |
+| [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ✅ definido | Fuera: Should (editar mails 2–4, Tanda 1, comparar, no repetir, descanso, costo previo, pausa automática), Could (secuencia personalizada, textos por tono, ventanas), Won't (dos asuntos, otros filtros, clientes actuales), boundaries y la reserva desde el mail. |
+| [User stories](M6-Definicion/04-user-stories.md) | ✅ definido | US1–US10, una por Must, todas 'Como Dani…'; T1 (guardar el género) es tarea, no historia. US3 es la grande: se divide en el refinamiento. |
 | [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ⬜ falta |  |
 | [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ⬜ falta |  |
 | [Blueprint](M6-Definicion/07-blueprint.md) | ⬜ falta |  |

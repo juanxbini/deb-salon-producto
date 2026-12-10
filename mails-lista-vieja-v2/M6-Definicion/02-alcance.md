@@ -1,9 +1,9 @@
 ---
 concepto: alcance
 modulo: M6
-estado: falta
-resumen: ""
-actualizado: 2026-12-07
+estado: ok
+resumen: "Los 10 Must (US1–US10 + tarea T1 guardar el género): grupo por género, sin definir, campaña, beneficio, tope, 1.er mail, vista previa, una a la vez, embudo, lo que dejó."
+actualizado: 2026-12-10
 ---
 
 # Alcance
@@ -15,7 +15,27 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+Los 10 [Must](../M5-Priorizacion/03-must.md), en el orden del [roadmap](../M5-Priorizacion/04-roadmap.md):
+
+| Must | Historia | Qué entra |
+|---|---|---|
+| — | T1 (tarea) | Guardar el género en el contacto (deducido y manual) |
+| #3 | US2 | Marcar el género de los sin definir, una vez por nombre |
+| #2 | US1 | Grupo por género, con un máximo |
+| #1 | US3 | Campaña con nombre, estados y lote diario |
+| #4 | US4 | Beneficio por campaña |
+| #22 | US5 | Tope de beneficio (configurable) |
+| #5 | US6 | Textos del 1.er mail |
+| #6 | US7 | Vista previa y mail de prueba |
+| #8 | US8 | Una persona en una sola campaña activa |
+| #7 | US9 | Embudo |
+| #10+26 | US10 | Lo que dejó y si se pagó sola |
+
+Los mails 2 a 4 salen con la **secuencia estándar** y sus textos de hoy.
+
 ## Decisión
+
+Juan, 10 dic 2026: aprobado con las historias.
 
 ## Evidencia
 
