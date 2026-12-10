@@ -1,9 +1,9 @@
 ---
 concepto: must
 modulo: M5
-estado: falta
-resumen: ""
-actualizado: 2026-12-07
+estado: ok
+resumen: "10 Must, 18 d (42 %): campaña y lote, grupo por género, sin definir, beneficio, 1.er mail, vista previa, embudo, una a la vez, lo que dejó (se pagó sola) y tope de beneficio."
+actualizado: 2026-12-10
 ---
 
 # Must (≤ 60 %)
@@ -15,8 +15,31 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+El MVP: con esto Dani arma una campaña para un grupo, con su beneficio y su texto, la manda sin pasarse del tope y ve qué le trajo. Es lo mínimo para mover el KR1 y medir la North Star.
+
+| # | Must | Cuelga de | Días |
+|---|---|---|---|
+| 1 | La campaña: nombre, estados y lote diario | KR1 | 4 |
+| 2 | Grupo por género, con un máximo | KR1, pilar 2 | 2 |
+| 3 | Asignar género a los sin definir | KR1 | 2 |
+| 4 | Beneficio por campaña | KR1, KR2 | 1 |
+| 5 | Textos editables del 1.er mail | KR1, KR2 | 2 |
+| 6 | Vista previa y mail de prueba | KR1 | 1,5 |
+| 7 | Embudo de la campaña | North Star | 2 |
+| 8 | Una persona en una sola campaña activa | Guardias | 0,5 |
+| 10 + 26 | Lo que dejó y si se pagó sola | Pilar 1, objetivo | 2 |
+| 22 | Tope de beneficio por campaña | Guardia de tope, boundary 6 | 1 |
+
+**Total:** 18 días de 42,5 (**42 %**), estimación de Claude.
+
+Los tres pilares quedan cubiertos: pilar 1 (#7, #10+26), pilar 2 (#2, #3) y pilar 3 (#4, #22).
+
 ## Decisión
+
+Juan, 10 dic 2026: aprobado con el MoSCoW.
 
 ## Evidencia
 
 ## Preguntas abiertas
+
+- #22 necesita el número del tope (P8, se acuerda con Dani en el M8): se construye con el tope configurable.
