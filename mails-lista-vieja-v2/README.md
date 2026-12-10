@@ -5,19 +5,19 @@ cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m5
 modulo_actual: m5
-actualizado: 2026-12-07
+actualizado: 2026-12-10
 artifact_slug: "4d61f285-f5c2-480d-bbb3-a5c0388b6207"
 artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 ---
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** M5 · [piezas candidatas](M5-Priorizacion/01-piezas.md) (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** M5 · [MoSCoW](M5-Priorizacion/02-moscow.md) sobre las 28 piezas (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · tope de costo por campaña (P8) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**49 % definido** · mapa: `mapa.html`
+**51 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -68,12 +68,12 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Key Results (KR)](M4-Estrategia/07-key-results.md) | ✅ definido | Q1 2027 · KR1: campañas que Dani lanza solo con grupo y resultado, 0 → 2 · KR2: pedidos de cambio a Juan, > 3/mes → 0 en marzo · KR3: vuelven por campaña, 0,4 % → 1 %. |
 | [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✅ definido | Quejas < 0,1 % · rebotes permanentes < 4 % (hoy 2,2 %) · bajas < 1 % (hoy 0,2 %) · envíos dentro del cupo gratis de Resend · 0 campañas sobre el tope de beneficio (tope sin número). |
 
-### M5 · Priorización · 0 % · **acá estamos**
+### M5 · Priorización · 14 % · **acá estamos**
 ¿Qué va primero? → entrega: Must y su orden
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ⬜ falta |  |
+| [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ✅ definido | 28 piezas: las 21 de la spec de tandas (como dato, sin su MoSCoW) + 6 de la estrategia v2 (tope, costo previo, no repetir, comparar, se pagó sola, textos por tono) + secuencia personalizada (idea de Juan). |
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ⬜ falta |  |
 | [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ⬜ falta |  |
 | [Roadmap](M5-Priorizacion/04-roadmap.md) | ⬜ falta |  |
