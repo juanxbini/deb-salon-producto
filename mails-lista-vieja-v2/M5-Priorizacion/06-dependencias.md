@@ -1,9 +1,9 @@
 ---
 concepto: dependencias
 modulo: M5
-estado: falta
-resumen: ""
-actualizado: 2026-12-07
+estado: ok
+resumen: "Código: guardar el género (habilitante, no existe) · #13 antes de #25 · #7 antes de #10+26. Cliente: tope de beneficio (P8, Dani) frena el primer uso. Validación: veredicto del concierge decide Later. Beneficio de un solo uso: ya en prod."
+actualizado: 2026-12-10
 ---
 
 # Dependencias
@@ -15,7 +15,19 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+| Tipo | Dependencia | Bloquea | Frena |
+|---|---|---|---|
+| Código | Guardar el género en el contacto (columna prevista en la spec, no existe) | #3, #2 | Desarrollo |
+| Código | #7 embudo | #10+26 lo que dejó | Desarrollo |
+| Código | #13 "Tanda 1" | #25 comparar | Desarrollo (Next) |
+| Cliente | Número del tope de beneficio (P8, Dani, M8) | #22 | Primer uso, no el desarrollo (se construye configurable) |
+| Validación | Veredicto del concierge | Qué entra a Later (#28 o #27) | Later |
+| Terceros | Cupo de Resend (límite de envíos ya hecho) | — | Ninguna |
+| Cumplida | Beneficio de un solo uso atado al turno (C3, en prod) | — | — |
+
 ## Decisión
+
+Juan, 10 dic 2026: aprobadas con el roadmap.
 
 ## Evidencia
 

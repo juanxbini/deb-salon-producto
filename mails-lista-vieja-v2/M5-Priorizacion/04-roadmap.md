@@ -1,9 +1,9 @@
 ---
 concepto: roadmap
 modulo: M5
-estado: falta
-resumen: ""
-actualizado: 2026-12-07
+estado: ok
+resumen: "Now: 10 Must por dependencias (género primero) → hito: 1.ª campaña de Dani solo (línea base NSM) · Next: Should, #13 adelantada como habilitante → hito: veredicto del concierge · Later: #28 o #27 según el veredicto, y el resto de Could."
+actualizado: 2026-12-10
 ---
 
 # Roadmap
@@ -15,7 +15,50 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+Días en **días de Juan de calendario** ([estimación](07-estimacion.md)).
+
+### Now · el MVP (10 Must, ~9 d, unas 2 semanas)
+
+Orden por dependencias:
+
+1. **Guardar el género** (tarea habilitante: hoy la columna no existe) → #3 sin definir → #2 grupo por género
+2. #1 la campaña y el lote diario
+3. #4 beneficio → #22 tope (configurable hasta tener el número de la P8)
+4. #5 texto del 1.er mail → #6 vista previa y prueba
+5. #8 una sola campaña activa
+6. #7 embudo → #10+26 lo que dejó (sale del embudo)
+
+🏁 **Hito:** la primera campaña que Dani arma solo → registra la **línea base de la North Star**.
+
+### Next · Should (~3,5 d)
+
+- **#13 "Tanda 1" primero** — excepción *habilitante*: sin ella la #25 no tiene con qué comparar.
+- Después: #25 comparar · #9 editar mails 2 a 4 · #24 "no le llegó ninguna" · #11 descanso · #12+23 costo antes de mandar · #14 pausa automática.
+
+🏁 **Hito:** veredicto del [experimento concierge](../M3-Validacion/05-experimento.md) → decide qué entra a Later.
+
+### Later · Could (~6 d)
+
+- #28 secuencia personalizada si el veredicto da "seguir" · #27 textos por tono si da "ajustar".
+- Después: #15 · #16 · #18 · #19.
+
+### Aparte
+
+- Reserva desde el mail (F1–F4): otro producto (`../reserva-desde-mail/`).
+
+```
+[género guardado] → #3 → #2 ─┐
+#1 campaña ──────────────────┼→ #4 → #22 ─┐
+                             └→ #5 → #6 ──┼→ #8 → #7 → #10+26 → 🏁 1.ª campaña de Dani
+                                          │
+#13 Tanda 1 → #25 comparar   (Next)       │
+P8 tope (Dani) ··························→ #22 (frena el primer uso, no el desarrollo)
+🏁 veredicto concierge ··················→ Later (#28 o #27)
+```
+
 ## Decisión
+
+Juan, 10 dic 2026: aprobado, con el orden del Now por dependencias y la #13 adelantada como habilitante.
 
 ## Evidencia
 

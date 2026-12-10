@@ -4,7 +4,7 @@ una_linea: "Una sección de campañas de mails dentro de DEB Salón para que Dan
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m5
-modulo_actual: m5
+modulo_actual: m6
 actualizado: 2026-12-10
 artifact_slug: "4d61f285-f5c2-480d-bbb3-a5c0388b6207"
 artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
@@ -12,12 +12,12 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** M5 · [roadmap](M5-Priorizacion/04-roadmap.md) con los 10 Must (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** M6 · [PRD](M6-Definicion/01-prd-contexto.md) y [user stories](M6-Definicion/04-user-stories.md) de los 10 Must; el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · tope de costo por campaña (P8) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**54 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
+**60 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -68,7 +68,7 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Key Results (KR)](M4-Estrategia/07-key-results.md) | ✅ definido | Q1 2027 · KR1: campañas que Dani lanza solo con grupo y resultado, 0 → 2 · KR2: pedidos de cambio a Juan, > 3/mes → 0 en marzo · KR3: vuelven por campaña, 0,4 % → 1 %. |
 | [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✅ definido | Quejas < 0,1 % · rebotes permanentes < 4 % (hoy 2,2 %) · bajas < 1 % (hoy 0,2 %) · envíos dentro del cupo gratis de Resend · 0 campañas sobre el tope de beneficio (tope sin número). |
 
-### M5 · Priorización · 43 % · **acá estamos**
+### M5 · Priorización · 86 %
 ¿Qué va primero? → entrega: Must y su orden
 
 | Concepto | Estado | Resumen |
@@ -76,12 +76,12 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ✅ definido | 28 piezas: las 21 de la spec de tandas (como dato, sin su MoSCoW) + 6 de la estrategia v2 (tope, costo previo, no repetir, comparar, se pagó sola, textos por tono) + secuencia personalizada (idea de Juan). |
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | Must 18 d (42 %) · Should 7 · Could 12 · Won't 5,5 · total 42,5 d (estimación de Claude). Fusionadas #10+#26 y #12+#23. #28 secuencia personalizada en Could; #9 en Should. |
 | [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | 10 Must, 18 d (42 %): campaña y lote, grupo por género, sin definir, beneficio, 1.er mail, vista previa, embudo, una a la vez, lo que dejó (se pagó sola) y tope de beneficio. |
-| [Roadmap](M5-Priorizacion/04-roadmap.md) | ⬜ falta |  |
+| [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: 10 Must por dependencias (género primero) → hito: 1.ª campaña de Dani solo (línea base NSM) · Next: Should, #13 adelantada como habilitante → hito: veredicto del concierge · Later: #28 o #27 según el veredicto, y el resto de Could. |
 | [Backlog refinado](M5-Priorizacion/05-backlog.md) | ⬜ falta |  |
-| [Dependencias](M5-Priorizacion/06-dependencias.md) | ⬜ falta |  |
-| [Estimación](M5-Priorizacion/07-estimacion.md) | ⬜ falta |  |
+| [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: guardar el género (habilitante, no existe) · #13 antes de #25 · #7 antes de #10+26. Cliente: tope de beneficio (P8, Dani) frena el primer uso. Validación: veredicto del concierge decide Later. Beneficio de un solo uso: ya en prod. |
+| [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | La de Juan: la mitad de la de Claude, en días de Juan de calendario. Now ~9 d (unas 2 semanas) · Next ~3,5 · Later ~6 · Won't ~2,75. Must sigue en 42 %. |
 
-### M6 · Definición · 0 % · leer
+### M6 · Definición · 0 % · leer · **acá estamos**
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
