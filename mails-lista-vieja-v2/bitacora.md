@@ -51,3 +51,4 @@
 - **2026-12-11:** blueprint aprobado: dos flujos (armar y prender · ver qué trajo) en FigJam (https://www.figma.com/board/BeFWuaj0SC4tn0onrpXLBH), con 6 errores, 2 cargas y 2 vacíos. Pregunta de oro: género (T1), tope (P8) y quien vuelve sin el código (M7). Próximo paso: preguntas abiertas del M6.
 - **2026-12-11:** preguntas abiertas: 8 quedan pendientes con quién responde y si bloquean (solo P8, el número del tope, frena el primer uso); P9 (comisión) resuelta por el descuento existente. **M6 completo**: gate cumplido (cada Must con historia y Gherkin, 6 NFR medibles, blueprint con errores, cargas y vacíos). Próximo paso: refinamiento del backlog (DoR, dividir US3) y después M7.
 - **2026-12-11:** NFR7 sumado (una campaña en una sentada, ≤ 15 min propuesto): era el requisito para el M6 del input de eficiencia (7 dic) y se había quedado afuera.
+- **2026-12-11:** NFR7 aprobado por Juan: ≤ 15 min para armar una campaña.
