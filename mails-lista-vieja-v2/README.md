@@ -5,19 +5,19 @@ cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m5
 modulo_actual: m6
-actualizado: 2026-12-10
+actualizado: 2026-12-11
 artifact_slug: "4d61f285-f5c2-480d-bbb3-a5c0388b6207"
 artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 ---
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** M6 · [requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) y [blueprint](M6-Definicion/07-blueprint.md); el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** M6 · [preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md); con eso cierra el gate del M6; el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · número del tope de beneficio por persona (P8; sin tope no se prende ninguna campaña) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**68 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
+**71 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -81,7 +81,7 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: guardar el género (habilitante, no existe) · #13 antes de #25 · #7 antes de #10+26. Cliente: tope de beneficio (P8, Dani) frena el primer uso. Validación: veredicto del concierge decide Later. Beneficio de un solo uso: ya en prod. |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | La de Juan: la mitad de la de Claude, en días de Juan de calendario. Now ~9 d (unas 2 semanas) · Next ~3,5 · Later ~6 · Won't ~2,75. Must sigue en 42 %. |
 
-### M6 · Definición · 63 % · leer · **acá estamos**
+### M6 · Definición · 88 % · leer · **acá estamos**
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
@@ -91,8 +91,8 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ✅ definido | Fuera: Should (editar mails 2–4, Tanda 1, comparar, no repetir, descanso, costo previo, pausa automática), Could (secuencia personalizada, textos por tono, ventanas), Won't (dos asuntos, otros filtros, clientes actuales), boundaries y la reserva desde el mail. |
 | [User stories](M6-Definicion/04-user-stories.md) | ✅ definido | US1–US10, una por Must, todas 'Como Dani…'; T1 (guardar el género) es tarea, no historia. US3 es la grande: se divide en el refinamiento. |
 | [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | Dado/Cuando/Entonces de US1–US10, cada una con su caso borde (grupo vacío, sin nombre, prueba que no cuenta, embudo vacío, 'todavía no trajo a nadie'). Decididos: pausar frena todo (también recordatorios) · tope por persona; sin tope cargado no se prende. |
-| [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ⬜ falta |  |
-| [Blueprint](M6-Definicion/07-blueprint.md) | ⬜ falta |  |
+| [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ✅ definido | Cupo 90/día y 2.800/mes entre todas las campañas · contar grupo y embudo < 2 s · JWT y solo admin · mails enmascarados, sin exportar · 100 % con link de baja, baja corta todo en < 24 h · 0 mails duplicados al reintentar. |
+| [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | Dos flujos en FigJam: A) armar y prender (6 errores con su vuelta, carga 'Contando…', vacío de la lista, éxito 'Activa') · B) ver qué trajo (carga y vacío del embudo, 'todavía no trajo a nadie', se pagó sola). |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ⬜ falta |  |
 
 ### M7 · Métricas · 0 % · leer
