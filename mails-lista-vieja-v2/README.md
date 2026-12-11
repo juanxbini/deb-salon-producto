@@ -92,7 +92,7 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [User stories](M6-Definicion/04-user-stories.md) | ✅ definido | US1–US10, una por Must, todas 'Como Dani…'; T1 (guardar el género) es tarea, no historia. US3 es la grande: se divide en el refinamiento. |
 | [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | Dado/Cuando/Entonces de US1–US10, cada una con su caso borde (grupo vacío, sin nombre, prueba que no cuenta, embudo vacío, 'todavía no trajo a nadie'). Decididos: pausar frena todo (también recordatorios) · tope por persona; sin tope cargado no se prende. |
 | [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ✅ definido | Cupo 90/día y 2.800/mes entre todas las campañas · contar grupo y embudo < 2 s · JWT y solo admin · mails enmascarados, sin exportar · 100 % con link de baja, baja corta todo en < 24 h · 0 mails duplicados al reintentar. |
-| [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | Dos flujos en FigJam: A) armar y prender (6 errores con su vuelta, carga 'Contando…', vacío de la lista, éxito 'Activa') · B) ver qué trajo (carga y vacío del embudo, 'todavía no trajo a nadie', se pagó sola). |
+| [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | A) Nueva → grupo → beneficio → primer mail → prueba → prender = Activa (si algo falla, avisa y vuelve a ese paso) · B) embudo → lo que dejó → ¿se pagó sola? → Dani decide la siguiente. |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ⬜ falta |  |
 
 ### M7 · Métricas · 0 % · leer

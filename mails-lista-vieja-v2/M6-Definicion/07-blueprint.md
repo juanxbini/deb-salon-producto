@@ -2,7 +2,7 @@
 concepto: blueprint
 modulo: M6
 estado: ok
-resumen: "Dos flujos en FigJam: A) armar y prender (6 errores con su vuelta, carga 'Contando…', vacío de la lista, éxito 'Activa') · B) ver qué trajo (carga y vacío del embudo, 'todavía no trajo a nadie', se pagó sola)."
+resumen: "A) Nueva → grupo → beneficio → primer mail → prueba → prender = Activa (si algo falla, avisa y vuelve a ese paso) · B) embudo → lo que dejó → ¿se pagó sola? → Dani decide la siguiente."
 actualizado: 2026-12-11
 ---
 
