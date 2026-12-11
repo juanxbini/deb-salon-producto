@@ -2,7 +2,7 @@
 concepto: nfr
 modulo: M6
 estado: ok
-resumen: "Cupo 90/día y 2.800/mes entre todas las campañas · contar grupo y embudo < 2 s · JWT y solo admin · mails enmascarados, sin exportar · 100 % con link de baja, baja corta todo en < 24 h · 0 mails duplicados al reintentar."
+resumen: "Armar una campaña en una sentada (≤ 15 min, a confirmar) · cupo 90/día y 2.800/mes entre todas las campañas · contar grupo y embudo < 2 s · JWT y solo admin · mails enmascarados, sin exportar · 100 % con link de baja, baja corta todo en < 24 h · 0 mails duplicados al reintentar."
 actualizado: 2026-12-10
 ---
 
@@ -23,12 +23,15 @@ actualizado: 2026-12-10
 | NFR4 | Privacidad | Mails enmascarados en pantalla; nada de la lista se exporta |
 | NFR5 | Legal | 100 % de los mails (incluida la prueba) con link de baja; una baja corta todo lo pendiente en < 24 h |
 | NFR6 | Nada dos veces | Si Resend falla o el lote se corta, se reintenta sin duplicados: 0 personas reciben el mismo mail dos veces |
+| NFR7 | Una sentada corta | Una campaña se arma de punta a punta (grupo → prender) en una sola sentada: **≤ 15 min** (propuesta de Claude; se confirma con lo que se vea en el concierge). Sale del input de eficiencia del [M4](../M4-Estrategia/05-inputs.md) |
 
 La salud de la lista (rebotes, quejas) no va acá: es KPI ([guardias](../M4-Estrategia/08-kpi-guardias.md)) y se mide en el M7.
 
 ## Decisión
 
 Juan, 10 dic 2026: aprobados los 6. NFR6 es nueva respecto de la v1 (por "pausar frena todo" y el lote diario).
+
+NFR7 sumado el 11 dic 2026: era el requisito para el M6 que dejó el input de eficiencia (7 dic); el número es propuesta de Claude, a confirmar.
 
 ## Evidencia
 
