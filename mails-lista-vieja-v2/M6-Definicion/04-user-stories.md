@@ -2,8 +2,8 @@
 concepto: stories
 modulo: M6
 estado: ok
-resumen: "US1–US10, una por Must, todas 'Como Dani…'; T1 (guardar el género) es tarea, no historia. US3 es la grande: se divide en el refinamiento."
-actualizado: 2026-12-10
+resumen: "US1–US11, una por Must (US11 cupo a la vista, sumada el 15 dic), todas 'Como Dani…'; T1 (guardar el género) es tarea, no historia. US3 es la grande: se divide en el refinamiento."
+actualizado: 2026-12-15
 ---
 
 # User stories
@@ -27,6 +27,7 @@ actualizado: 2026-12-10
 | **US8** | #8 | Como Dani, quiero que una persona no reciba dos campañas a la vez, **para** no cansar a mis clientes ni que se den de baja. |
 | **US9** | #7 | Como Dani, quiero ver cuántos recibieron, abrieron, tocaron, reservaron y vinieron, **para** saber en qué paso se me cae la campaña. |
 | **US10** | #10+26 | Como Dani, quiero ver cuántos turnos y cuánta plata dejó la campaña y si se pagó sola, **para** decidir si repito o cambio grupo, tono o beneficio. |
+| **US11** | #12+23 | Como Dani, quiero ver cuántos mails gratis me quedan este mes y cuántos días va a tardar mi campaña en salir, **para** armarla a la medida del límite sin pagar. |
 
 **Tarea, no historia:** **T1 · guardar el género en el contacto** (deducido del nombre y manual). Es lo que habilita US2 y US1; escrita como historia sería el error típico "como sistema quiero persistir…".
 
@@ -38,6 +39,8 @@ actualizado: 2026-12-10
 ## Decisión
 
 Juan, 10 dic 2026: aprobadas las 10 historias.
+
+Juan, 15 dic 2026 (refinamiento): suma la US11, idea suya ("una campaña adaptada al límite gratis, viendo cuánto me queda"). En el refinamiento la US3 se divide en US3a (crear y borrador), US3b (prender y lote diario) y US3c (pausar, reanudar y terminar).
 
 ## Evidencia
 

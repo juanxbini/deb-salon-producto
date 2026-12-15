@@ -2,8 +2,8 @@
 concepto: roadmap
 modulo: M5
 estado: ok
-resumen: "Now: 10 Must por dependencias (género primero) → hito: 1.ª campaña de Dani solo (línea base NSM) · Next: Should, #13 adelantada como habilitante → hito: veredicto del concierge · Later: #28 o #27 según el veredicto, y el resto de Could."
-actualizado: 2026-12-10
+resumen: "Now: 11 Must por dependencias (género primero) → hito: 1.ª campaña de Dani solo (línea base NSM) · Next: Should, #13 adelantada como habilitante → hito: veredicto del concierge · Later: #28 o #27 según el veredicto, y el resto de Could."
+actualizado: 2026-12-15
 ---
 
 # Roadmap
@@ -17,11 +17,11 @@ actualizado: 2026-12-10
 
 Días en **días de Juan de calendario** ([estimación](07-estimacion.md)).
 
-### Now · el MVP (10 Must, ~9 d, unas 2 semanas)
+### Now · el MVP (11 Must, ~9,75 d, unas 2 semanas)
 
 Orden por dependencias:
 
-1. **Guardar el género** (tarea habilitante: hoy la columna no existe) → #3 sin definir → #2 grupo por género
+1. **Guardar el género** (tarea habilitante: hoy la columna no existe) → #3 sin definir → #2 grupo por género + #12+23 cupo a la vista (se ve al elegir el grupo)
 2. #1 la campaña y el lote diario
 3. #4 beneficio → #22 tope (configurable hasta tener el número de la P8)
 4. #5 texto del 1.er mail → #6 vista previa y prueba
@@ -30,10 +30,10 @@ Orden por dependencias:
 
 🏁 **Hito:** la primera campaña que Dani arma solo → registra la **línea base de la North Star**.
 
-### Next · Should (~3,5 d)
+### Next · Should (~2,75 d)
 
 - **#13 "Tanda 1" primero** — excepción *habilitante*: sin ella la #25 no tiene con qué comparar.
-- Después: #25 comparar · #9 editar mails 2 a 4 · #24 "no le llegó ninguna" · #11 descanso · #12+23 costo antes de mandar · #14 pausa automática.
+- Después: #25 comparar · #9 editar mails 2 a 4 · #24 "no le llegó ninguna" · #11 descanso · #14 pausa automática.
 
 🏁 **Hito:** veredicto del [experimento concierge](../M3-Validacion/05-experimento.md) → decide qué entra a Later.
 

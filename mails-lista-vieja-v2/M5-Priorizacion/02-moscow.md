@@ -2,8 +2,8 @@
 concepto: moscow
 modulo: M5
 estado: ok
-resumen: "Must 18 d (42 %) · Should 7 · Could 12 · Won't 5,5 · total 42,5 d (estimación de Claude). Fusionadas #10+#26 y #12+#23. #28 secuencia personalizada en Could; #9 en Should."
-actualizado: 2026-12-10
+resumen: "Must 19,5 d (46 %, con la US11 cupo a la vista) · Should 5,5 · Could 12 · Won't 5,5 · total 42,5 d (estimación de Claude). Fusionadas #10+#26 y #12+#23. #28 secuencia personalizada en Could; #9 en Should."
+actualizado: 2026-12-15
 ---
 
 # MoSCoW / RICE
@@ -33,7 +33,7 @@ Método: **MoSCoW**, con la regla de Must ≤ 60 % del esfuerzo. Cada pieza cuel
 | 22 | Tope de beneficio por campaña: si se pasa, no sale | Guardia "0 sobre el tope", boundary 6 | Riesgo de regalar de más | 1 | **Must** |
 | 9 | Editar los mails 2 a 4 | KR2 | Salen con el texto de hoy; si Dani quiere cambiarlos, se lo pide a Juan | 1 | Should |
 | 11 | Descanso de 30 días entre campañas | Guardias | Cansancio, recién desde la 2.ª campaña | 0,5 | Should |
-| 12 + 23 | Costo y cupo de Resend antes de mandar | Pilar 3, guardia de cupo | El límite de envíos ya frena solo; Dani no ve cuánto tarda | 1,5 | Should |
+| 12 + 23 | Cupo a la vista al armar: cuántos mails gratis quedan y cuántos días tarda (US11) | Pilar 3, guardia de cupo, KR2 | Dani arma un grupo que tarda semanas sin saberlo y le pregunta a Juan | 1,5 | **Must** (subida el 15 dic) |
 | 13 | Lo enviado hasta hoy como "Tanda 1" | KR3 (línea base) | No hay con qué comparar la primera | 1 | Should |
 | 14 | Pausa automática por rebotes o quejas | Guardias | Lo vigila Juan a mano | 1 | Should |
 | 24 | Grupo "no le llegó ninguna campaña" | Pilar 2 (no repetir) | Se repite gente entre campañas | 1 | Should |
@@ -48,17 +48,21 @@ Método: **MoSCoW**, con la regla de Must ≤ 60 % del esfuerzo. Cada pieza cuel
 | 20 | Otros filtros (interés, zona, última visita) | KR1 | Dependen de los datos del sistema viejo (P11) | 3 | Won't (por ahora) |
 | 21 | Incluir a los clientes actuales | — | Choca con el boundary 2 | 0,5 | Won't |
 
-**Totales:** Must 18 d (**42 %** ✔ ≤ 60 %) · Should 7 d (16 %) · Could 12 d (28 %) · Won't 5,5 d (13 %). Total 42,5 d.
+**Totales:** Must 19,5 d (**46 %** ✔ ≤ 60 %) · Should 5,5 d (13 %) · Could 12 d (28 %) · Won't 5,5 d (13 %). Total 42,5 d.
 
 **Fusiones:** #10 con #26 (lo que dejó, contado como "se pagó sola") y #12 con #23 (costo y cupo antes de mandar).
 
 **Por qué la #28 va en Could:** agrega decisiones justo donde está el supuesto más riesgoso (usabilidad), la estándar ya cubre los mails 2 a 4, y antes conviene que Dani pueda editar sus textos (#9).
+
+**Por qué la #12+23 subió a Must (15 dic):** idea de Juan en el refinamiento ("una campaña adaptada al límite gratis, viendo cuánto me queda"). La base (conteo del cupo y medidor) ya está hecha en el límite de mails, así que es barata; cuelga de la guardia de cupo y evita consultas a Juan (KR2).
 
 **Por qué la #9 queda en Should:** el KR2 pide 0 pedidos de cambio, pero los mails 2 a 4 ya salen con un texto aprobado; si en el uso Dani pide cambiarlos, sube.
 
 ## Decisión
 
 Juan, 10 dic 2026: aprobado así, con la #9 en Should y la #28 en Could.
+
+Juan, 15 dic 2026: la #12+23 sube a Must como US11 (cupo a la vista al armar).
 
 ## Evidencia
 

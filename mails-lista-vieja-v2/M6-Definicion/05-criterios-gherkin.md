@@ -3,7 +3,7 @@ concepto: gherkin
 modulo: M6
 estado: ok
 resumen: "Dado/Cuando/Entonces de US1–US10, cada una con su caso borde (grupo vacío, sin nombre, prueba que no cuenta, embudo vacío, 'todavía no trajo a nadie'). Decididos: pausar frena todo (también recordatorios) · tope por persona; sin tope cargado no se prende."
-actualizado: 2026-12-10
+actualizado: 2026-12-15
 ---
 
 # Criterios Gherkin
@@ -18,6 +18,10 @@ actualizado: 2026-12-10
 ### US1 · Grupo por género
 - **Dado** que entran 350 mujeres y puse un máximo de 200, **cuando** guardo, **entonces** la campaña toma 200 **y** veo "350 entran · 200 van · N sin género quedan afuera".
 - *Borde:* **dado** un grupo en el que no entra nadie, **cuando** quiero seguir, **entonces** no puedo avanzar **y** veo por qué.
+
+### US11 · Cupo a la vista
+- **Dado** que me quedan 600 mails gratis este mes y armo un grupo de 800, **cuando** elijo el grupo, **entonces** veo "te quedan 600 · esta campaña tarda ~9 días y 200 salen el mes que viene" **y** puedo bajar el máximo a 600.
+- *Borde:* **dado** que no me queda cupo este mes, **entonces** puedo armarla igual **y** veo que arranca el día 1.
 
 ### US2 · Sin definir
 - **Dado** 40 contactos llamados "Andrea" sin género, **cuando** marco "Andrea" como mujer, **entonces** los 40 pasan a mujer **y** "Andrea" sale de la lista.

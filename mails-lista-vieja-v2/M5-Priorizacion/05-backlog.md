@@ -1,9 +1,9 @@
 ---
 concepto: backlog
 modulo: M5
-estado: falta
-resumen: ""
-actualizado: 2026-12-07
+estado: borrador
+resumen: "Épica MVP, 2 sprints de 1 semana (9,75 d de Juan). S1 (6 d): Dani arma una campaña para un grupo por género, a la medida del cupo, y se manda una prueba. S2 (3,75 d): la campaña sale sola y Dani ve qué le trajo. US3 dividida en 3a/3b/3c. DoR pendiente en US9–US10 (medición → M7)."
+actualizado: 2026-12-15
 ---
 
 # Backlog refinado
@@ -15,8 +15,52 @@ actualizado: 2026-12-07
 
 ## Desarrollo
 
+**Épica:** MVP · Campañas de mail a la lista vieja (los 11 Must).
+**Sprints:** de 1 semana, en días de Juan de calendario ([estimación](07-estimacion.md)).
+
+**Definition of Ready:** formato · criterios claros · dependencias resueltas · estimada · medición definida · entra en un sprint.
+
+### División de la US3 (por flujo)
+
+- **US3a · Crear y guardar en borrador:** Como Dani, quiero crear una campaña con nombre y guardarla aunque no esté completa, **para** armarla en una o dos sentadas.
+- **US3b · Prender y lote diario:** Como Dani, quiero prenderla y que salga sola de a un lote por día, **para** no tener que mandar nada a mano.
+- **US3c · Pausar, reanudar y terminar:** Como Dani, quiero pausarla cuando quiera (se frena todo) y reanudarla, **para** tener el control si algo no me cierra.
+
+Los criterios Gherkin de la US3 se reparten: "sin grupo, beneficio o texto no se prende" → 3b; "pausar frena todo" → 3c.
+
+### Backlog
+
+| Orden | Historia | Días | Depende de | DoR |
+|---|---|---|---|---|
+| **Sprint 1** | *Objetivo: Dani arma una campaña para un grupo por género, a la medida del cupo, y se manda una prueba* | **6** | | |
+| 1 | T1 · Guardar el género (tarea) | 0,5 | — | ✅ |
+| 2 | US2 · Marcar los sin definir | 0,5 | T1 | ✅ |
+| 3 | US1 · Grupo por género | 1 | T1 | ✅ |
+| 4 | US11 · Cupo a la vista | 0,75 | US1 · límite de mails (hecho) | ✅ |
+| 5 | US3a · Crear y guardar en borrador | 0,5 | US1 | ✅ |
+| 6 | US4 · Beneficio | 0,5 | US3a | ✅ |
+| 7 | US5 · Tope por persona | 0,5 | US4 · P8 (configurable) | ✅ desarrollo · ⚠️ primer uso |
+| 8 | US6 · Primer mail | 1 | US3a | ✅ |
+| 9 | US7 · Vista previa y prueba | 0,75 | US6 | ✅ |
+| **Sprint 2** | *Objetivo: la campaña sale sola y Dani ve qué le trajo* | **3,75** | | |
+| 10 | US3b · Prender y lote diario | 1 | Sprint 1 | ✅ |
+| 11 | US3c · Pausar, reanudar y terminar | 0,5 | US3b | ✅ |
+| 12 | US8 · Una a la vez | 0,25 | US3b | ✅ |
+| 13 | US9 · Embudo | 1 | US3b | ⚠️ medición → M7 |
+| 14 | US10 · Lo que dejó | 1 | US9 · Q2 (vuelve sin código) | ⚠️ medición → M7 |
+| | **Total** | **9,75** | | |
+
+**Lo que no cumple la DoR todavía:**
+- US9 y US10: falta el evento que mide cada paso (qué cuenta como "vino") → M7. Están en el sprint 2: no frenan el arranque.
+- US5: se construye (tope configurable), pero no se usa hasta que Dani dé el número (P8).
+- La medición del resto se escribe en el M7; para el sprint 1 alcanza con que cada historia cumpla su Gherkin.
+
 ## Decisión
 
+Juan, 15 dic 2026: suma la US11 (cupo a la vista) como Must en el sprint 1. Backlog en borrador hasta su aprobación.
+
 ## Evidencia
+
+Límite de mails y medidor: `backend/docs/limite-mails-plan.md` (en `develop`, 3 dic 2026).
 
 ## Preguntas abiertas

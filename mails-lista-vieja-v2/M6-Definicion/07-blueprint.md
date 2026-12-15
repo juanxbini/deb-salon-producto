@@ -3,7 +3,7 @@ concepto: blueprint
 modulo: M6
 estado: ok
 resumen: "A) Nueva → grupo → beneficio → primer mail → prueba → prender = Activa (si algo falla, avisa y vuelve a ese paso) · B) embudo → lo que dejó → ¿se pagó sola? → Dani decide la siguiente."
-actualizado: 2026-12-11
+actualizado: 2026-12-15
 ---
 
 # Blueprint
@@ -28,6 +28,7 @@ Menú "Campañas de mail"
             ◇ ¿hay sin género? ── sí → "N quedan afuera · Marcarlos"
                                          └ US2: marcar por nombre → vuelve al paso 1, recontado
             · los que están en otra campaña activa quedan afuera, y se ve cuántos (US8)
+            · cupo a la vista: "te quedan N · tarda ~D días" (US11)
          2. Beneficio ── aviso: "N ya recibieron este beneficio"
             ◇ ¿hay tope cargado? ── no → [ERROR] "Fijá el tope por persona"
             ◇ ¿supera el tope? ── sí → [ERROR] "Bajalo a X o menos"

@@ -2,8 +2,8 @@
 concepto: estimacion
 modulo: M5
 estado: ok
-resumen: "La de Juan: la mitad de la de Claude, en días de Juan de calendario. Now ~9 d (unas 2 semanas) · Next ~3,5 · Later ~6 · Won't ~2,75. Must sigue en 42 %."
-actualizado: 2026-12-10
+resumen: "La de Juan: la mitad de la de Claude, en días de Juan de calendario. Now ~9,75 d (unas 2 semanas) · Next ~2,75 · Later ~6 · Won't ~2,75. Must en 46 % (con la US11)."
+actualizado: 2026-12-15
 ---
 
 # Estimación
@@ -19,13 +19,13 @@ actualizado: 2026-12-10
 
 | Fase | Claude (días de desarrollo) | **Juan (½, días de calendario)** |
 |---|---|---|
-| Now · Must | 18 | **9** (unas 2 semanas) |
-| Next · Should | 7 | **3,5** |
+| Now · Must | 19,5 | **9,75** (unas 2 semanas) |
+| Next · Should | 5,5 | **2,75** |
 | Later · Could | 12 | **6** |
 | Won't | 5,5 | 2,75 |
 | **Total** | 42,5 | **21,25** |
 
-La proporción no cambia: Must 42 % ✔ ≤ 60 %. Por pieza, la de Juan es la mitad de la columna "Días" del [MoSCoW](02-moscow.md).
+La proporción no cambia con la regla de la mitad: Must 46 % ✔ ≤ 60 % (42 % antes de sumar la US11 el 15 dic). Por pieza, la de Juan es la mitad de la columna "Días" del [MoSCoW](02-moscow.md).
 
 ## Decisión
 

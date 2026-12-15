@@ -2,8 +2,8 @@
 concepto: must
 modulo: M5
 estado: ok
-resumen: "10 Must, 18 d (42 %): campaña y lote, grupo por género, sin definir, beneficio, 1.er mail, vista previa, embudo, una a la vez, lo que dejó (se pagó sola) y tope de beneficio."
-actualizado: 2026-12-10
+resumen: "11 Must, 19,5 d (46 %): campaña y lote, grupo por género, sin definir, cupo a la vista, beneficio, 1.er mail, vista previa, embudo, una a la vez, lo que dejó (se pagó sola) y tope de beneficio."
+actualizado: 2026-12-15
 ---
 
 # Must (≤ 60 %)
@@ -29,10 +29,11 @@ El MVP: con esto Dani arma una campaña para un grupo, con su beneficio y su tex
 | 8 | Una persona en una sola campaña activa | Guardias | 0,5 |
 | 10 + 26 | Lo que dejó y si se pagó sola | Pilar 1, objetivo | 2 |
 | 22 | Tope de beneficio por campaña | Guardia de tope, boundary 6 | 1 |
+| 12 + 23 | Cupo a la vista al armar (US11, sumada el 15 dic) | Guardia de cupo, pilar 3, KR2 | 1,5 |
 
-**Total:** 18 días de 42,5 (**42 %**), estimación de Claude.
+**Total:** 19,5 días de 42,5 (**46 %**), estimación de Claude.
 
-Los tres pilares quedan cubiertos: pilar 1 (#7, #10+26), pilar 2 (#2, #3) y pilar 3 (#4, #22).
+Los tres pilares quedan cubiertos: pilar 1 (#7, #10+26), pilar 2 (#2, #3) y pilar 3 (#4, #22, #12+23).
 
 ## Decisión
 
