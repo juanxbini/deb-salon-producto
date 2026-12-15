@@ -4,7 +4,7 @@ una_linea: "Una sección de campañas de mails dentro de DEB Salón para que Dan
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m7
-modulo_actual: m7
+modulo_actual: m8
 actualizado: 2026-12-15
 artifact_slug: "4d61f285-f5c2-480d-bbb3-a5c0388b6207"
 artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
@@ -12,12 +12,12 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** M7 · [cuello de botella](M7-Metricas/04-cuello-de-botella.md) y [loops](M7-Metricas/05-loops-adquisicion.md). M5 y M6 completos (15 dic); el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** M8 · [storytelling](M8-Comunicacion/01-storytelling.md) y [propuesta](M8-Comunicacion/02-propuesta.md) a Dani (con P8 el tope y el 1 %); después el CSV para Jira. M5, M6 y M7 completos (15 dic); el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · número del tope de beneficio por persona (P8; sin tope no se prende ninguna campaña) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**74 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
+**87 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -77,11 +77,11 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | Must 19,5 d (46 %, con la US11 cupo a la vista) · Should 5,5 · Could 12 · Won't 5,5 · total 42,5 d (estimación de Claude). Fusionadas #10+#26 y #12+#23. #28 secuencia personalizada en Could; #9 en Should. |
 | [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | 11 Must, 19,5 d (46 %): campaña y lote, grupo por género, sin definir, cupo a la vista, beneficio, 1.er mail, vista previa, embudo, una a la vez, lo que dejó (se pagó sola) y tope de beneficio. |
 | [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: 11 Must por dependencias (género primero) → hito: 1.ª campaña de Dani solo (línea base NSM) · Next: Should, #13 adelantada como habilitante → hito: veredicto del concierge · Later: #28 o #27 según el veredicto, y el resto de Could. |
-| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✅ definido | Épica MVP, 2 sprints de 1 semana (9,75 d de Juan). S1 (6 d): Dani arma una campaña para un grupo por género, a la medida del cupo, y se manda una prueba. S2 (3,75 d): la campaña sale sola y Dani ve qué le trajo. US3 dividida en 3a/3b/3c. DoR pendiente en US9–US10 (medición → M7). |
+| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✅ definido | Épica MVP, 2 sprints de 1 semana (9,75 d de Juan). S1 (6 d): Dani arma una campaña para un grupo por género, a la medida del cupo, y se manda una prueba. S2 (3,75 d): la campaña sale sola y Dani ve qué le trajo. US3 dividida en 3a/3b/3c. DoR completa desde el 15 dic (eventos del M7). |
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: guardar el género (habilitante, no existe) · #13 antes de #25 · #7 antes de #10+26. Cliente: tope de beneficio (P8, Dani) frena el primer uso. Validación: veredicto del concierge decide Later. Beneficio de un solo uso: ya en prod. |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | La de Juan: la mitad de la de Claude, en días de Juan de calendario. Now ~9,75 d (unas 2 semanas) · Next ~2,75 · Later ~6 · Won't ~2,75. Must en 46 % (con la US11). |
 
-### M6 · Definición · 100 % · leer
+### M6 · Definición · 100 %
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
@@ -93,20 +93,20 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | Dado/Cuando/Entonces de US1–US10, cada una con su caso borde (grupo vacío, sin nombre, prueba que no cuenta, embudo vacío, 'todavía no trajo a nadie'). Decididos: pausar frena todo (también recordatorios) · tope por persona; sin tope cargado no se prende. |
 | [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ✅ definido | Armar una campaña en una sentada (≤ 15 min) · cupo 90/día y 2.800/mes entre todas las campañas · contar grupo y embudo < 2 s · JWT y solo admin · mails enmascarados, sin exportar · 100 % con link de baja, baja corta todo en < 24 h · 0 mails duplicados al reintentar. |
 | [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | A) Nueva → grupo → beneficio → primer mail → prueba → prender = Activa (si algo falla, avisa y vuelve a ese paso) · B) embudo → lo que dejó → ¿se pagó sola? → Dani decide la siguiente. |
-| [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | 8 pendientes: solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (sin código en el M7, nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre). P9 (comisión) resuelta: va por el descuento existente. |
+| [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | 7 pendientes (Q2 resuelta el 15 dic en el M7): solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre). P9 (comisión) resuelta: va por el descuento existente. |
 
-### M7 · Métricas · 0 % · leer · **acá estamos**
+### M7 · Métricas · 100 %
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [AARRR](M7-Metricas/01-aarrr.md) | ⬜ falta |  |
-| [Funnel del producto](M7-Metricas/02-funnel.md) | ⬜ falta |  |
-| [Evento por paso](M7-Metricas/03-eventos.md) | ⬜ falta |  |
-| [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ⬜ falta |  |
-| [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ⬜ falta |  |
+| [AARRR](M7-Metricas/01-aarrr.md) | ✅ definido | Sobre Dani (usuario del producto), no sobre los clientes. Aha = ve el resultado de la primera campaña que armó solo. Retención = campañas por mes que lanza solo (NSM). Revenue = cobrado − costo del beneficio (KR3). Referidos no aplica: hay un loop de aprendizaje. |
+| [Funnel del producto](M7-Metricas/02-funnel.md) | ✅ definido | A) Dani, por campaña: crea → grupo → beneficio → texto → prende → termina → ve el resultado (aha); cuello esperado: texto. B) clientes: 497 recibieron → 10 tocaron (2 %) → 1 reservó (10 %, cuello en la reserva: otro producto, riesgo del KR3) → 2 vinieron; segmentado por grupo. |
+| [Evento por paso](M7-Metricas/03-eventos.md) | ✅ definido | B (clientes): ya existen en email_envios y beneficio_codigos (entregado, abierto*, clic, reservado, usado); falta el id de campaña en cada envío (US3a). A (Dani): nacen con la sección; aha = primera vez que abre el resultado de una campaña terminada. Sin código: 'volvió por su cuenta' (mail o teléfono, ventana campaña + 15 días), aparte. |
+| [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✅ definido | B (clientes): tocar → reservar (10 %), causa interacción (F3 teléfono con error tapado, F2 ~10 toques), medido y fuera del alcance (Reserva desde el mail). A (Dani): texto, hipótesis de cognición o valor, se prueba en las 2 campañas del concierge. |
+| [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | Loop de aprendizaje (campaña → ve qué trajo → aprende → la siguiente mejor), no de crecimiento. La lista vieja es finita (~2.489) y se agota: después vienen los clientes actuales, trabajo futuro que Juan le cotiza aparte a Dani. Canal: mail propio, $ 0; riesgo: depender de Resend y de la reputación del dominio. |
 
-### M8 · Comunicación · 0 % · leer
+### M8 · Comunicación · 0 % · leer · **acá estamos**
 ¿Cómo lo hacemos pasar? → entrega: La propuesta y el sí
 
 | Concepto | Estado | Resumen |
