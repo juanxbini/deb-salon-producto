@@ -53,3 +53,4 @@
 - **2026-12-11:** NFR7 sumado (una campaña en una sentada, ≤ 15 min propuesto): era el requisito para el M6 del input de eficiencia (7 dic) y se había quedado afuera.
 - **2026-12-11:** NFR7 aprobado por Juan: ≤ 15 min para armar una campaña.
 - **2026-12-15:** refinamiento: US11 (cupo a la vista al armar, idea de Juan) sube a Must (#12+23) en el sprint 1; Must 46 %, Now ~9,75 d. US3 dividida en 3a/3b/3c. Backlog en borrador: S1 6 d (arma para un grupo a la medida del cupo y se manda una prueba) · S2 3,75 d (sale sola y ve qué trajo). DoR pendiente en US9–US10 (medición → M7).
+- **2026-12-15:** backlog refinado aprobado. **M5 completo** (gate: Must 46 % ≤ 60 %, cada pieza colgada del OKR, excepción habilitante #13 etiquetada, dependencias dibujadas, aprobado). Próximo paso: M7 · métricas (AARRR, funnel, evento por paso: cierra la DoR de US9 y US10).

@@ -1,7 +1,7 @@
 ---
 concepto: backlog
 modulo: M5
-estado: borrador
+estado: ok
 resumen: "Épica MVP, 2 sprints de 1 semana (9,75 d de Juan). S1 (6 d): Dani arma una campaña para un grupo por género, a la medida del cupo, y se manda una prueba. S2 (3,75 d): la campaña sale sola y Dani ve qué le trajo. US3 dividida en 3a/3b/3c. DoR pendiente en US9–US10 (medición → M7)."
 actualizado: 2026-12-15
 ---
@@ -57,7 +57,7 @@ Los criterios Gherkin de la US3 se reparten: "sin grupo, beneficio o texto no se
 
 ## Decisión
 
-Juan, 15 dic 2026: suma la US11 (cupo a la vista) como Must en el sprint 1. Backlog en borrador hasta su aprobación.
+Juan, 15 dic 2026: suma la US11 (cupo a la vista) como Must en el sprint 1. Backlog aprobado por Juan el mismo día.
 
 ## Evidencia
 

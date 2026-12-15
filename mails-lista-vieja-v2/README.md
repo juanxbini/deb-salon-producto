@@ -4,20 +4,20 @@ una_linea: "Una sección de campañas de mails dentro de DEB Salón para que Dan
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m5
-modulo_actual: m5
-actualizado: 2026-12-11
+modulo_actual: m7
+actualizado: 2026-12-15
 artifact_slug: "4d61f285-f5c2-480d-bbb3-a5c0388b6207"
 artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 ---
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** [refinamiento del backlog](M5-Priorizacion/05-backlog.md) (Definition of Ready, dividir US3, dependencias y estimación por historia); después M7 · métricas. M6 cerrado el 11 dic; el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** M7 · [AARRR](M7-Metricas/01-aarrr.md), funnel y [evento por paso](M7-Metricas/03-eventos.md): cierra la DoR de US9 y US10. M5 y M6 completos (15 dic); el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · número del tope de beneficio por persona (P8; sin tope no se prende ninguna campaña) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**73 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
+**74 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -68,7 +68,7 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Key Results (KR)](M4-Estrategia/07-key-results.md) | ✅ definido | Q1 2027 · KR1: campañas que Dani lanza solo con grupo y resultado, 0 → 2 · KR2: pedidos de cambio a Juan, > 3/mes → 0 en marzo · KR3: vuelven por campaña, 0,4 % → 1 %. |
 | [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✅ definido | Quejas < 0,1 % · rebotes permanentes < 4 % (hoy 2,2 %) · bajas < 1 % (hoy 0,2 %) · envíos dentro del cupo gratis de Resend · 0 campañas sobre el tope de beneficio (tope sin número). |
 
-### M5 · Priorización · 93 % · **acá estamos**
+### M5 · Priorización · 100 %
 ¿Qué va primero? → entrega: Must y su orden
 
 | Concepto | Estado | Resumen |
@@ -77,7 +77,7 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | Must 19,5 d (46 %, con la US11 cupo a la vista) · Should 5,5 · Could 12 · Won't 5,5 · total 42,5 d (estimación de Claude). Fusionadas #10+#26 y #12+#23. #28 secuencia personalizada en Could; #9 en Should. |
 | [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | 11 Must, 19,5 d (46 %): campaña y lote, grupo por género, sin definir, cupo a la vista, beneficio, 1.er mail, vista previa, embudo, una a la vez, lo que dejó (se pagó sola) y tope de beneficio. |
 | [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: 11 Must por dependencias (género primero) → hito: 1.ª campaña de Dani solo (línea base NSM) · Next: Should, #13 adelantada como habilitante → hito: veredicto del concierge · Later: #28 o #27 según el veredicto, y el resto de Could. |
-| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✏️ borrador | Épica MVP, 2 sprints de 1 semana (9,75 d de Juan). S1 (6 d): Dani arma una campaña para un grupo por género, a la medida del cupo, y se manda una prueba. S2 (3,75 d): la campaña sale sola y Dani ve qué le trajo. US3 dividida en 3a/3b/3c. DoR pendiente en US9–US10 (medición → M7). |
+| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✅ definido | Épica MVP, 2 sprints de 1 semana (9,75 d de Juan). S1 (6 d): Dani arma una campaña para un grupo por género, a la medida del cupo, y se manda una prueba. S2 (3,75 d): la campaña sale sola y Dani ve qué le trajo. US3 dividida en 3a/3b/3c. DoR pendiente en US9–US10 (medición → M7). |
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: guardar el género (habilitante, no existe) · #13 antes de #25 · #7 antes de #10+26. Cliente: tope de beneficio (P8, Dani) frena el primer uso. Validación: veredicto del concierge decide Later. Beneficio de un solo uso: ya en prod. |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | La de Juan: la mitad de la de Claude, en días de Juan de calendario. Now ~9,75 d (unas 2 semanas) · Next ~2,75 · Later ~6 · Won't ~2,75. Must en 46 % (con la US11). |
 
@@ -95,7 +95,7 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | A) Nueva → grupo → beneficio → primer mail → prueba → prender = Activa (si algo falla, avisa y vuelve a ese paso) · B) embudo → lo que dejó → ¿se pagó sola? → Dani decide la siguiente. |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | 8 pendientes: solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (sin código en el M7, nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre). P9 (comisión) resuelta: va por el descuento existente. |
 
-### M7 · Métricas · 0 % · leer
+### M7 · Métricas · 0 % · leer · **acá estamos**
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso
 
 | Concepto | Estado | Resumen |
