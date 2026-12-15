@@ -2,7 +2,7 @@
 concepto: abiertas
 modulo: M6
 estado: ok
-resumen: "7 pendientes (Q2 resuelta el 15 dic en el M7): solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (sin código en el M7, nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre). P9 (comisión) resuelta: va por el descuento existente."
+resumen: "7 pendientes (Q2 resuelta el 15 dic en el M7): solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre). P9 (comisión) resuelta: va por el descuento existente."
 actualizado: 2026-12-15
 ---
 
