@@ -12,7 +12,7 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** M7 · [funnel](M7-Metricas/02-funnel.md) y [evento por paso](M7-Metricas/03-eventos.md): cierra la DoR de US9 y US10. M5 y M6 completos (15 dic); el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
+**Próximo paso:** M7 · [evento por paso](M7-Metricas/03-eventos.md): cierra la DoR de US9 y US10. M5 y M6 completos (15 dic); el [backlog refinado](M5-Priorizacion/05-backlog.md) del M5 sale después, con las historias (en paralelo con el experimento). **Pendiente:** correr el [experimento concierge](M3-Validacion/05-experimento.md) en las próximas 2 campañas que pida Dani y llenar el registro; con eso, el [veredicto](M3-Validacion/06-veredicto.md). La entrevista la respondió Juan por Dani el 7 dic ([síntesis](M2-Problema/entrevistas/sintesis.md)): problema raíz confirmado; queda abierto si Dani quiere armar las campañas él (candidato a supuesto más riesgoso).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · número del tope de beneficio por persona (P8; sin tope no se prende ninguna campaña) · "10 de cada 100" de qué (P10, riesgo R6).
 
