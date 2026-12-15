@@ -2,8 +2,8 @@
 concepto: abiertas
 modulo: M6
 estado: ok
-resumen: "8 pendientes: solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (sin código en el M7, nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre). P9 (comisión) resuelta: va por el descuento existente."
-actualizado: 2026-12-11
+resumen: "7 pendientes (Q2 resuelta el 15 dic en el M7): solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (sin código en el M7, nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre). P9 (comisión) resuelta: va por el descuento existente."
+actualizado: 2026-12-15
 ---
 
 # Preguntas abiertas
@@ -20,7 +20,7 @@ Juntadas de todos los conceptos del producto; quedan las vivas después del M6.
 | # | Pregunta | Responde | ¿Bloquea? |
 |---|---|---|---|
 | Q1 | **P8:** el número del tope de beneficio por persona | Dani (M8) | **Bloquea el primer uso**, no el desarrollo (sin tope no se prende ninguna campaña) |
-| Q2 | Quien vuelve sin usar el código, ¿cuenta como "vino"? ¿Se busca por teléfono o mail? | Juan (M7) | No; afecta cuánto cuenta la US10 y el KR3 |
+| ~~Q2~~ | ~~Quien vuelve sin usar el código, ¿cuenta como "vino"?~~ **Resuelta (15 dic, M7):** se cuenta aparte como "volvió por su cuenta", por mail o teléfono, ventana campaña + 15 días | Juan | — |
 | Q3 | ¿Cuántos nombres distintos hay entre los sin definir? | Juan (SQL de solo lectura) | No; dimensiona la US2 en el refinamiento |
 | Q4 | Si Dani no pide campañas en las próximas semanas, ¿Juan le propone una para no frenar el veredicto? | Juan | No frena el Now; frena decidir qué entra a Later |
 | Q5 | **P10:** ¿"10 de cada 100" era que vuelvan? Acordar el 1 % | Dani (M8) | No |

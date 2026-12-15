@@ -60,6 +60,7 @@ actualizado: 2026-12-15
 ### US10 · Lo que dejó
 - **Dado** que 2 personas vinieron y se cobraron sus turnos, **cuando** abro el resultado, **entonces** veo turnos, lo cobrado, lo que costó el beneficio y "se pagó sola: sí".
 - *Borde:* **dado** una campaña activa en la que todavía no volvió nadie, **entonces** veo "todavía no trajo a nadie", no "no se pagó"; el veredicto aparece cuando la campaña termina.
+- *Borde:* **dado** que alguien que recibió la campaña sacó un turno sin el código dentro de la ventana (campaña activa + 15 días), **entonces** lo veo como "volvió por su cuenta", separado de "volvió con el código" (Q2, 15 dic).
 
 ## Decisión
 

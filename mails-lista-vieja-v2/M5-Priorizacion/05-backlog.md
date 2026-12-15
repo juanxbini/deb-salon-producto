@@ -2,7 +2,7 @@
 concepto: backlog
 modulo: M5
 estado: ok
-resumen: "Épica MVP, 2 sprints de 1 semana (9,75 d de Juan). S1 (6 d): Dani arma una campaña para un grupo por género, a la medida del cupo, y se manda una prueba. S2 (3,75 d): la campaña sale sola y Dani ve qué le trajo. US3 dividida en 3a/3b/3c. DoR pendiente en US9–US10 (medición → M7)."
+resumen: "Épica MVP, 2 sprints de 1 semana (9,75 d de Juan). S1 (6 d): Dani arma una campaña para un grupo por género, a la medida del cupo, y se manda una prueba. S2 (3,75 d): la campaña sale sola y Dani ve qué le trajo. US3 dividida en 3a/3b/3c. DoR completa desde el 15 dic (eventos del M7)."
 actualizado: 2026-12-15
 ---
 
@@ -46,14 +46,14 @@ Los criterios Gherkin de la US3 se reparten: "sin grupo, beneficio o texto no se
 | 10 | US3b · Prender y lote diario | 1 | Sprint 1 | ✅ |
 | 11 | US3c · Pausar, reanudar y terminar | 0,5 | US3b | ✅ |
 | 12 | US8 · Una a la vez | 0,25 | US3b | ✅ |
-| 13 | US9 · Embudo | 1 | US3b | ⚠️ medición → M7 |
-| 14 | US10 · Lo que dejó | 1 | US9 · Q2 (vuelve sin código) | ⚠️ medición → M7 |
+| 13 | US9 · Embudo | 1 | US3b | ✅ (eventos del M7) |
+| 14 | US10 · Lo que dejó | 1 | US9 | ✅ (Q2 resuelta: "volvió por su cuenta" aparte) |
 | | **Total** | **9,75** | | |
 
 **Lo que no cumple la DoR todavía:**
-- US9 y US10: falta el evento que mide cada paso (qué cuenta como "vino") → M7. Están en el sprint 2: no frenan el arranque.
+- ~~US9 y US10: falta el evento que mide cada paso~~ → resuelto el 15 dic con el [evento por paso](../M7-Metricas/03-eventos.md). La US3a suma el id de campaña en cada envío.
 - US5: se construye (tope configurable), pero no se usa hasta que Dani dé el número (P8).
-- La medición del resto se escribe en el M7; para el sprint 1 alcanza con que cada historia cumpla su Gherkin.
+- La medición de cada historia sale del [evento por paso](../M7-Metricas/03-eventos.md).
 
 ## Decisión
 
