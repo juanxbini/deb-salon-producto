@@ -2,8 +2,8 @@
 concepto: stories
 modulo: M6
 estado: ok
-resumen: "US1–US11, una por Must (US11 cupo a la vista, sumada el 15 dic), todas 'Como Dani…'; T1 (guardar el género) es tarea, no historia. US3 es la grande: se divide en el refinamiento."
-actualizado: 2026-12-15
+resumen: "US1–US11, una por Must (US11 cupo a la vista en mails, leído de Resend el 16 dic), todas 'Como Dani…'; T1 (guardar el género) es tarea, no historia. US3 es la grande: se divide en el refinamiento."
+actualizado: 2026-12-16
 ---
 
 # User stories
@@ -27,7 +27,7 @@ actualizado: 2026-12-15
 | **US8** | #8 | Como Dani, quiero que una persona no reciba dos campañas a la vez, **para** no cansar a mis clientes ni que se den de baja. |
 | **US9** | #7 | Como Dani, quiero ver cuántos recibieron, abrieron, tocaron, reservaron y vinieron, **para** saber en qué paso se me cae la campaña. |
 | **US10** | #10+26 | Como Dani, quiero ver cuántos turnos y cuánta plata dejó la campaña y si se pagó sola, **para** decidir si repito o cambio grupo, tono o beneficio. |
-| **US11** | #12+23 | Como Dani, quiero ver cuántos mails gratis me quedan este mes y cuántos días va a tardar mi campaña en salir, **para** armarla a la medida del límite sin pagar. |
+| **US11** | #12+23 | Como Dani, quiero ver cuántos mails gratis me quedan hasta que se renueva el cupo y cuántos va a usar mi campaña (con sus recordatorios), **para** armarla a la medida del límite sin pagar. |
 
 **Tarea, no historia:** **T1 · guardar el género en el contacto** (deducido del nombre y manual). Es lo que habilita US2 y US1; escrita como historia sería el error típico "como sistema quiero persistir…".
 
@@ -42,6 +42,10 @@ Juan, 10 dic 2026: aprobadas las 10 historias.
 
 Juan, 15 dic 2026 (refinamiento): suma la US11, idea suya ("una campaña adaptada al límite gratis, viendo cuánto me queda"). En el refinamiento la US3 se divide en US3a (crear y borrador), US3b (prender y lote diario) y US3c (pausar, reanudar y terminar).
 
+Juan, 16 dic 2026: la US11 se reescribe. Cuenta **mails** (primer mail + recordatorios), no personas, y el cupo sale directo de Resend (`GET /usage`), no de contar nuestros envíos. Sin reserva para otros mails: Resend se usa solo para la lista vieja.
+
 ## Evidencia
+
+US11: respuesta de `GET https://api.resend.com/usage` (16 dic 2026): `emails.monthly` 350 de 3.000, `resets_at` 23 dic · `emails.daily` 0 de 100, se renueva 23:59 UTC (21 h de Argentina) · `received` 0. Ver [Gherkin](05-criterios-gherkin.md#us11--cupo-a-la-vista).
 
 ## Preguntas abiertas

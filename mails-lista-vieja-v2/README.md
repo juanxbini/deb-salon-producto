@@ -5,7 +5,7 @@ cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m7
 modulo_actual: m8
-actualizado: 2026-12-15
+actualizado: 2026-12-16
 artifact_slug: "4d61f285-f5c2-480d-bbb3-a5c0388b6207"
 artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 ---
@@ -89,11 +89,11 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [PRD: contexto](M6-Definicion/01-prd-contexto.md) | ✅ definido | La lista vieja va como un solo grupo con un solo mensaje: 2 de 497 volvieron (0,4 %) y Dani pide cambios a Juan > 3/mes. Usuario: Dani. O Q1 2027: lanza solo, por grupo, y sabe qué le trajo. NSM: campañas/mes que lanza solo con resultado medido (hoy 0). |
 | [Alcance](M6-Definicion/02-alcance.md) | ✅ definido | Los 11 Must (US1–US11 + tarea T1 guardar el género): grupo por género, sin definir, campaña, beneficio, tope, 1.er mail, vista previa, una a la vez, embudo, lo que dejó. |
 | [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ✅ definido | Fuera: Should (editar mails 2–4, Tanda 1, comparar, no repetir, descanso, pausa automática), Could (secuencia personalizada, textos por tono, ventanas), Won't (dos asuntos, otros filtros, clientes actuales), boundaries y la reserva desde el mail. |
-| [User stories](M6-Definicion/04-user-stories.md) | ✅ definido | US1–US11, una por Must (US11 cupo a la vista, sumada el 15 dic), todas 'Como Dani…'; T1 (guardar el género) es tarea, no historia. US3 es la grande: se divide en el refinamiento. |
+| [User stories](M6-Definicion/04-user-stories.md) | ✅ definido | US1–US11, una por Must (US11 cupo a la vista en mails, leído de Resend el 16 dic), todas 'Como Dani…'; T1 (guardar el género) es tarea, no historia. US3 es la grande: se divide en el refinamiento. |
 | [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | Dado/Cuando/Entonces de US1–US10, cada una con su caso borde (grupo vacío, sin nombre, prueba que no cuenta, embudo vacío, 'todavía no trajo a nadie'). Decididos: pausar frena todo (también recordatorios) · tope por persona; sin tope cargado no se prende. |
 | [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ✅ definido | Armar una campaña en una sentada (≤ 15 min) · cupo 90/día y 2.800/mes entre todas las campañas · contar grupo y embudo < 2 s · JWT y solo admin · mails enmascarados, sin exportar · 100 % con link de baja, baja corta todo en < 24 h · 0 mails duplicados al reintentar. |
 | [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | A) Nueva → grupo → beneficio → primer mail → prueba → prender = Activa (si algo falla, avisa y vuelve a ese paso) · B) embudo → lo que dejó → ¿se pagó sola? → Dani decide la siguiente. |
-| [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | 7 pendientes (Q2 resuelta el 15 dic en el M7): solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre). P9 (comisión) resuelta: va por el descuento existente. |
+| [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | 9 pendientes (Q2 resuelta el 15 dic en el M7): solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre, key de Resend en Railway, reserva si otro mail usa Resend). P9 (comisión) resuelta: va por el descuento existente. |
 
 ### M7 · Métricas · 100 %
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso

@@ -3,7 +3,7 @@ concepto: gherkin
 modulo: M6
 estado: ok
 resumen: "Dado/Cuando/Entonces de US1–US10, cada una con su caso borde (grupo vacío, sin nombre, prueba que no cuenta, embudo vacío, 'todavía no trajo a nadie'). Decididos: pausar frena todo (también recordatorios) · tope por persona; sin tope cargado no se prende."
-actualizado: 2026-12-15
+actualizado: 2026-12-16
 ---
 
 # Criterios Gherkin
@@ -20,8 +20,10 @@ actualizado: 2026-12-15
 - *Borde:* **dado** un grupo en el que no entra nadie, **cuando** quiero seguir, **entonces** no puedo avanzar **y** veo por qué.
 
 ### US11 · Cupo a la vista
-- **Dado** que me quedan 600 mails gratis este mes y armo un grupo de 800, **cuando** elijo el grupo, **entonces** veo "te quedan 600 · esta campaña tarda ~9 días y 200 salen el mes que viene" **y** puedo bajar el máximo a 600.
-- *Borde:* **dado** que no me queda cupo este mes, **entonces** puedo armarla igual **y** veo que arranca el día 1.
+- **Dado** que Resend dice 350 de 3.000 usados y se renueva el 23, **cuando** elijo un grupo de 800 con 1 recordatorio, **entonces** veo "te quedan 2.650 hasta el 23 · esta campaña usa hasta 1.600 · el primer mail tarda ~9 días" **y** puedo achicar el grupo.
+- *Borde:* **dado** que la campaña usa más de lo que queda, **entonces** veo cuántos mails pasan al ciclo que arranca el 23 **y** puedo armarla igual o achicarla.
+- *Borde:* **dado** que Resend no responde, **entonces** veo "no pude consultar el cupo" **y** puedo armarla igual (el tope de envíos ya construido sigue cuidando el límite).
+- *Cálculo:* te quedan = `monthly.limit − monthly.used` · se renueva = `monthly.resets_at` · días = mails del primer envío ÷ 90 (el día de Resend va de 21 h a 21 h de Argentina).
 
 ### US2 · Sin definir
 - **Dado** 40 contactos llamados "Andrea" sin género, **cuando** marco "Andrea" como mujer, **entonces** los 40 pasan a mujer **y** "Andrea" sale de la lista.

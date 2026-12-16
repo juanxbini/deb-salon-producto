@@ -17,7 +17,7 @@ actualizado: 2026-12-11
 
 | # | Requisito | Medida |
 |---|---|---|
-| NFR1 | Cupo de Resend | Nunca más de 90 mails por día ni 2.800 de campaña por mes, entre todas las campañas (límite ya hecho; margen sobre el gratis de 100 y 3.000) |
+| NFR1 | Cupo de Resend | Nunca más de 90 mails por día ni 2.800 de campaña por mes, entre todas las campañas (límite ya hecho; el margen sobre el gratis de 100 y 3.000 queda para las pruebas, porque Resend se usa solo para la lista vieja) |
 | NFR2 | Rapidez | Contar un grupo (US1) y abrir el embudo (US9) tardan < 2 s con ~2.500 contactos |
 | NFR3 | Seguridad | `empresa_id` siempre del JWT; solo el admin (Dani) crea, prende, pausa y fija el tope |
 | NFR4 | Privacidad | Mails enmascarados en pantalla; nada de la lista se exporta |

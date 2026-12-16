@@ -2,8 +2,8 @@
 concepto: abiertas
 modulo: M6
 estado: ok
-resumen: "7 pendientes (Q2 resuelta el 15 dic en el M7): solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre). P9 (comisión) resuelta: va por el descuento existente."
-actualizado: 2026-12-15
+resumen: "9 pendientes (Q2 resuelta el 15 dic en el M7): solo P8 (número del tope por persona, Dani) frena el primer uso; el resto no bloquea (nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre, key de Resend en Railway, reserva si otro mail usa Resend). P9 (comisión) resuelta: va por el descuento existente."
+actualizado: 2026-12-16
 ---
 
 # Preguntas abiertas
@@ -27,6 +27,8 @@ Juntadas de todos los conceptos del producto; quedan las vivas después del M6.
 | Q6 | **#28:** ¿la secuencia personalizada lleva un beneficio distinto por rama? | Juan | No (Later) |
 | Q7 | ¿Cuánto cuesta el plan pago de Resend y desde cuántos mails conviene? | Juan | No (fuera del Q1) |
 | Q8 | ¿Se renombra el producto a "Campañas de mails"? | Juan | No |
+| Q9 | **US11:** el backend necesita la key de Resend para llamar a `GET /usage` (hoy está solo en n8n): cargarla en Railway | Juan | No el desarrollo; sí que la US11 muestre el cupo real en prod |
+| Q10 | Si algún otro mail pasa a salir por Resend (turnos, cancelaciones), ¿cuánto se le reserva? `/usage` ya lo contaría; faltaría restar la reserva | Juan | No (hoy Resend es solo para la lista vieja) |
 
 **Resuelta:** P9 (comisión). El beneficio entra por el camino de descuento que ya existe (`descuentoPorcentaje` + `descuentoAplicarA`): las comisiones se comportan igual que con un descuento manual. Dependencia cumplida, sin requisito nuevo.
 
@@ -39,6 +41,8 @@ Juan, 11 dic 2026: quedan pendientes, con quién responde y si bloquean. Con est
 ## Evidencia
 
 P9: `backend/docs/mails-beneficios-spec.md` (Finanzas).
+
+Q9 y Q10: `GET /usage` de Resend probado el 16 dic 2026 (ver [User stories](04-user-stories.md)).
 
 ## Preguntas abiertas
 
