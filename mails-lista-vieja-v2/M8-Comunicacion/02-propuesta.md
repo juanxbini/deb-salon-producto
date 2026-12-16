@@ -59,6 +59,7 @@ Juan, 16 dic 2026: respuesta, argumentos y plan aprobados. **Sin precio aparte:*
 ## Evidencia
 
 - Now ~9,75 días de Juan en 2 sprints → [Backlog refinado](../M5-Priorizacion/05-backlog.md) · [Estimación](../M5-Priorizacion/07-estimacion.md).
+- **Presentación para Dani (PDF, 16 dic):** `doc/informes-reunion/2026-12-propuesta-campanias-mail.pdf` (fuente `.html` al lado; registrada en `doc/informes-reunion/registro.md`). Suma el proceso en 5 pasos y la diferencia entre tocar el botón y reservar.
 - Next y Later → [Roadmap](../M5-Priorizacion/04-roadmap.md) · qué no → [Boundaries](../M4-Estrategia/03-boundaries.md) · [Fuera de alcance](../M6-Definicion/03-fuera-de-alcance.md).
 
 ## Preguntas abiertas
