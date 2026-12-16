@@ -31,7 +31,7 @@ Descartadas: B "Que los clientes que dejaron de venir vuelvan, con campañas que
 |---|---|
 | **Situación** | DEB Salón tiene unos 2.500 clientes viejos que dejaron de venir. En noviembre les mandamos la primera tanda: el mismo mensaje y el mismo beneficio a 497 personas. |
 | **Fricción** | Volvieron 2 de 497 (0,4 %). Para hablarle a un grupo (mujeres, hombres) o cambiar un texto, Dani tiene que pedirlo, y lo pide más de 3 veces por mes. No hay forma de saber qué grupo responde mejor, porque todos reciben lo mismo. |
-| **Transformación** | Dani entra a la sección de campañas de DEB Salón y en una sentada de 15 minutos elige el grupo y ve a cuántos les llega, pone el beneficio (con un tope que no se puede pasar), escribe el mail, se manda una prueba y la prende. La campaña sale sola cada día y después ve quién volvió y cuánto dejó. |
+| **Transformación** | Dani entra a la sección de campañas de DEB Salón y en una sentada de 15 minutos elige el grupo y ve a cuántos les llega, pone el beneficio (sin repetírselo a quien lo usó hace poco), escribe el mail, se manda una prueba y la prende. La campaña sale sola cada día y después ve quién volvió y cuánto dejó. |
 | **Resultado** | Dani lanza sus campañas sin pedirlas (0 pedidos de cambio para marzo). Con la meta de 1 de cada 100, la lista vieja completa trae unas 25 personas de vuelta, contra ~10 al ritmo de hoy. Mandar cuesta $ 0 y el beneficio solo lo usa quien viene: cada campaña se paga sola. |
 
 **Lo que no se dice:** el "10 de cada 100" de Dani no se promete; el 1 % se presenta como personas que vuelven (~25), no como porcentaje → [Negociación](04-negociacion.md).

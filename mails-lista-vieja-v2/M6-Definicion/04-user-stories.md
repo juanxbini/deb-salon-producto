@@ -21,7 +21,7 @@ actualizado: 2026-12-16
 | **US2** | #3 | Como Dani, quiero marcar el género de los nombres que el sistema no pudo deducir, una vez por nombre, **para** que ese 15 % no quede afuera de mis grupos. |
 | **US3** | #1 | Como Dani, quiero crear una campaña con nombre, dejarla en marcha y pausarla cuando quiera, **para** que salga sola de a poco, sin pedírsela a nadie. |
 | **US4** | #4 | Como Dani, quiero elegir el beneficio de cada campaña de los que ya tengo cargados, **para** ofrecerle a cada grupo lo que le sirve y no lo mismo a todos. |
-| **US5** | #22 | Como Dani, quiero que una campaña no pueda salir si su beneficio supera el tope que fijé, **para** no regalar de más sin darme cuenta. |
+| **US5** | #22 | Como Dani, quiero que quien ya usó un beneficio no reciba otro hasta que pase el tiempo que fijé, **para** que mis clientes no se acostumbren a venir solo con descuento. |
 | **US6** | #5 | Como Dani, quiero escribir el asunto, el título, el texto y el botón del primer mail, con el nombre y el beneficio que se completan solos, **para** decirlo con mis palabras. |
 | **US7** | #6 | Como Dani, quiero ver cómo queda el mail y mandarme uno de prueba antes de prender la campaña, **para** no mandarle un error a cientos de personas. |
 | **US8** | #8 | Como Dani, quiero que una persona no reciba dos campañas a la vez, **para** no cansar a mis clientes ni que se den de baja. |
@@ -43,6 +43,8 @@ Juan, 10 dic 2026: aprobadas las 10 historias.
 Juan, 15 dic 2026 (refinamiento): suma la US11, idea suya ("una campaña adaptada al límite gratis, viendo cuánto me queda"). En el refinamiento la US3 se divide en US3a (crear y borrador), US3b (prender y lote diario) y US3c (pausar, reanudar y terminar).
 
 Juan, 16 dic 2026: la US11 se reescribe. Cuenta **mails** (primer mail + recordatorios), no personas, y el cupo sale directo de Resend (`GET /usage`), no de contar nuestros envíos. Sin reserva para otros mails: Resend se usa solo para la lista vieja.
+
+Juan, 16 dic 2026 (M8): la US5 deja de ser un tope de valor (Dani ya elige el beneficio, el tope lo frenaría a él mismo) y pasa a ser un **descanso entre beneficios por persona**: quien usó un código no recibe otro hasta que pase el tiempo que fija Dani (6 meses por defecto; P8). Ya no frena el primer uso.
 
 ## Evidencia
 

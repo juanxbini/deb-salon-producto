@@ -2,8 +2,8 @@
 concepto: must
 modulo: M5
 estado: ok
-resumen: "11 Must, 19,5 d (46 %): campaña y lote, grupo por género, sin definir, cupo a la vista, beneficio, 1.er mail, vista previa, embudo, una a la vez, lo que dejó (se pagó sola) y tope de beneficio."
-actualizado: 2026-12-15
+resumen: "11 Must, 19,5 d (46 %): campaña y lote, grupo por género, sin definir, cupo a la vista, beneficio, 1.er mail, vista previa, embudo, una a la vez, lo que dejó (se pagó sola) y descanso entre beneficios."
+actualizado: 2026-12-16
 ---
 
 # Must (≤ 60 %)
@@ -15,7 +15,7 @@ actualizado: 2026-12-15
 
 ## Desarrollo
 
-El MVP: con esto Dani arma una campaña para un grupo, con su beneficio y su texto, la manda sin pasarse del tope y ve qué le trajo. Es lo mínimo para mover el KR1 y medir la North Star.
+El MVP: con esto Dani arma una campaña para un grupo, con su beneficio y su texto, la manda sin regalarle otro beneficio a quien ya usó uno y ve qué le trajo. Es lo mínimo para mover el KR1 y medir la North Star.
 
 | # | Must | Cuelga de | Días |
 |---|---|---|---|
@@ -28,7 +28,7 @@ El MVP: con esto Dani arma una campaña para un grupo, con su beneficio y su tex
 | 7 | Embudo de la campaña | North Star | 2 |
 | 8 | Una persona en una sola campaña activa | Guardias | 0,5 |
 | 10 + 26 | Lo que dejó y si se pagó sola | Pilar 1, objetivo | 2 |
-| 22 | Tope de beneficio por campaña | Guardia de tope, boundary 6 | 1 |
+| 22 | Descanso entre beneficios por persona | Guardia de beneficios, boundary 6 | 1 |
 | 12 + 23 | Cupo a la vista al armar (US11, sumada el 15 dic) | Guardia de cupo, pilar 3, KR2 | 1,5 |
 
 **Total:** 19,5 días de 42,5 (**46 %**), estimación de Claude.
@@ -43,4 +43,4 @@ Juan, 10 dic 2026: aprobado con el MoSCoW.
 
 ## Preguntas abiertas
 
-- #22 necesita el número del tope (P8, se acuerda con Dani en el M8): se construye con el tope configurable.
+- #22 usa el tiempo de descanso que fija Dani (P8, M8): se construye configurable con 6 meses por defecto, así que no frena el primer uso.

@@ -2,7 +2,7 @@
 concepto: propuesta
 modulo: M8
 estado: ok
-resumen: "Respuesta: una sección de campañas en DEB Salón donde Dani arma solo, por grupo, y ve qué trajo cada una; ~2 semanas; cierra el trabajo de campañas que viene desde septiembre (sin precio aparte). Argumentos: impacto, riesgo de no hacerlo, factibilidad. Now 2 semanas · Next si funciona · Later según el veredicto. Qué no: otros canales, clientes actuales (aparte), diseño libre, la reserva, pasarse del tope."
+resumen: "Respuesta: una sección de campañas en DEB Salón donde Dani arma solo, por grupo, y ve qué trajo cada una; ~2 semanas; cierra el trabajo de campañas que viene desde septiembre (sin precio aparte). Argumentos: impacto, riesgo de no hacerlo, factibilidad. Now 2 semanas · Next si funciona · Later según el veredicto. Qué no: otros canales, clientes actuales (aparte), diseño libre, la reserva, pasarse del cupo."
 actualizado: 2026-12-16
 ---
 
@@ -40,7 +40,7 @@ actualizado: 2026-12-16
 - Campañas a los clientes actuales: otro trabajo, cotizado aparte.
 - Diseñar el mail a gusto: plantilla fija, Dani escribe el texto.
 - Arreglar la reserva desde el mail.
-- Pasarse del tope de beneficio o del cupo gratis de mails.
+- Pasarse del cupo gratis de mails.
 
 ### Next (si la primera funciona)
 

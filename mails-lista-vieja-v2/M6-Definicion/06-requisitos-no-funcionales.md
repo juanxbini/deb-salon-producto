@@ -3,7 +3,7 @@ concepto: nfr
 modulo: M6
 estado: ok
 resumen: "Armar una campaña en una sentada (≤ 15 min) · cupo 90/día y 2.800/mes entre todas las campañas · contar grupo y embudo < 2 s · JWT y solo admin · mails enmascarados, sin exportar · 100 % con link de baja, baja corta todo en < 24 h · 0 mails duplicados al reintentar."
-actualizado: 2026-12-11
+actualizado: 2026-12-16
 ---
 
 # Requisitos no funcionales
@@ -19,7 +19,7 @@ actualizado: 2026-12-11
 |---|---|---|
 | NFR1 | Cupo de Resend | Nunca más de 90 mails por día ni 2.800 de campaña por mes, entre todas las campañas (límite ya hecho; el margen sobre el gratis de 100 y 3.000 queda para las pruebas, porque Resend se usa solo para la lista vieja) |
 | NFR2 | Rapidez | Contar un grupo (US1) y abrir el embudo (US9) tardan < 2 s con ~2.500 contactos |
-| NFR3 | Seguridad | `empresa_id` siempre del JWT; solo el admin (Dani) crea, prende, pausa y fija el tope |
+| NFR3 | Seguridad | `empresa_id` siempre del JWT; solo el admin (Dani) crea, prende, pausa y fija el descanso entre beneficios |
 | NFR4 | Privacidad | Mails enmascarados en pantalla; nada de la lista se exporta |
 | NFR5 | Legal | 100 % de los mails (incluida la prueba) con link de baja; una baja corta todo lo pendiente en < 24 h |
 | NFR6 | Nada dos veces | Si Resend falla o el lote se corta, se reintenta sin duplicados: 0 personas reciben el mismo mail dos veces |

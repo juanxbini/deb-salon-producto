@@ -2,8 +2,8 @@
 concepto: boundaries
 modulo: M4
 estado: ok
-resumen: "No es multicanal (solo mail por Resend) · no es para clientes actuales por ahora · no es editor de diseño · no es CRM · no arregla la reserva · no se pasa del tope."
-actualizado: 2026-12-07
+resumen: "No es multicanal (solo mail por Resend) · no es para clientes actuales por ahora · no es editor de diseño · no es CRM · no arregla la reserva · no se pasa del cupo ni regala de más."
+actualizado: 2026-12-16
 ---
 
 # Boundaries
@@ -22,7 +22,7 @@ actualizado: 2026-12-07
 | 3 | **No es un editor de diseño de mails:** Dani elige grupo, tono, texto y beneficio; el diseño es fijo, con el estilo de DEB Salón | Mucho trabajo y riesgo de mails rotos, sin mover el outcome |
 | 4 | **No es un CRM:** de los contactos, Dani solo marca el género de los sin definir; no edita fichas ni carga contactos | La lista vieja es transitoria |
 | 5 | **No arregla la reserva:** lo que pasa después de tocar el botón es otro producto | [Reserva desde el mail](../../reserva-desde-mail/README.md) (R7) |
-| 6 | **No se pasa del tope:** si una campaña supera el tope de costo o el cupo, no sale | [Pilar 3](02-pilares.md) y guardia de costo |
+| 6 | **No se pasa del cupo ni regala de más:** no sale más que el cupo, y quien usó un beneficio no recibe otro dentro del descanso (antes: tope de costo, cambiado el 16 dic) | [Pilar 3](02-pilares.md) y guardias |
 
 ## Decisión
 

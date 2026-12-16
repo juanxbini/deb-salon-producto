@@ -3,7 +3,7 @@ concepto: roadmap
 modulo: M5
 estado: ok
 resumen: "Now: 11 Must por dependencias (género primero) → hito: 1.ª campaña de Dani solo (línea base NSM) · Next: Should, #13 adelantada como habilitante → hito: veredicto del concierge · Later: #28 o #27 según el veredicto, y el resto de Could."
-actualizado: 2026-12-15
+actualizado: 2026-12-16
 ---
 
 # Roadmap
@@ -23,7 +23,7 @@ Orden por dependencias:
 
 1. **Guardar el género** (tarea habilitante: hoy la columna no existe) → #3 sin definir → #2 grupo por género + #12+23 cupo a la vista (se ve al elegir el grupo)
 2. #1 la campaña y el lote diario
-3. #4 beneficio → #22 tope (configurable hasta tener el número de la P8)
+3. #4 beneficio → #22 descanso entre beneficios (configurable, 6 meses por defecto)
 4. #5 texto del 1.er mail → #6 vista previa y prueba
 5. #8 una sola campaña activa
 6. #7 embudo → #10+26 lo que dejó (sale del embudo)
@@ -52,7 +52,7 @@ Orden por dependencias:
                              └→ #5 → #6 ──┼→ #8 → #7 → #10+26 → 🏁 1.ª campaña de Dani
                                           │
 #13 Tanda 1 → #25 comparar   (Next)       │
-P8 tope (Dani) ··························→ #22 (frena el primer uso, no el desarrollo)
+P8 descanso (Dani) ······················→ #22 (no frena: 6 meses por defecto)
 🏁 veredicto concierge ··················→ Later (#28 o #27)
 ```
 

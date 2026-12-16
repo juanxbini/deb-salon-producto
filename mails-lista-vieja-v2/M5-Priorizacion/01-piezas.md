@@ -2,8 +2,8 @@
 concepto: piezas
 modulo: M5
 estado: ok
-resumen: "28 piezas: las 21 de la spec de tandas (como dato, sin su MoSCoW) + 6 de la estrategia v2 (tope, costo previo, no repetir, comparar, se pagó sola, textos por tono) + secuencia personalizada (idea de Juan)."
-actualizado: 2026-12-10
+resumen: "28 piezas: las 21 de la spec de tandas (como dato, sin su MoSCoW) + 6 de la estrategia v2 (descanso entre beneficios, costo previo, no repetir, comparar, se pagó sola, textos por tono) + secuencia personalizada (idea de Juan)."
+actualizado: 2026-12-16
 ---
 
 # Piezas candidatas
@@ -47,7 +47,7 @@ Todo lo que la sección podría tener, sin juzgarlo todavía. Las piezas de la v
 
 | # | Pieza | De dónde sale |
 |---|---|---|
-| 22 | Tope de beneficio por campaña: si se pasa, no sale y Dani ve qué bajar | Pilar 3, boundary 6, guardia "0 campañas sobre el tope" |
+| 22 | Descanso entre beneficios por persona: quien usó un código no recibe otro hasta pasado el tiempo que fija Dani (antes: tope de valor por campaña; cambiado el 16 dic) | Pilar 3, boundary 6, guardia de beneficios |
 | 23 | Costo visible antes de mandar (cupo de Resend + beneficio posible) | Pilar 3. Se superpone con la #12: se decide en el MoSCoW si se fusionan |
 | 24 | Grupo "no le llegó ninguna campaña" como criterio del grupo | Pilar 2 ("no repetir"); distinta del descanso de 30 días (#11) |
 | 25 | Comparar con la campaña anterior y con la vara de 1 de cada 100 | Criterio de éxito, KR3 |

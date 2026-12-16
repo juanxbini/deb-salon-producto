@@ -3,7 +3,7 @@ concepto: outcome
 modulo: M3
 estado: ok
 resumen: "Dani lanza sus propias campañas de mail sin pedirnos ayuda y decide la siguiente por los resultados, sin pasarse del costo. Número: campañas por mes que lanza solo (hoy 0)."
-actualizado: 2026-12-07
+actualizado: 2026-12-16
 ---
 
 # Outcome
@@ -21,7 +21,7 @@ Juan arrancó con "que Dani tenga un sistema de gestión de campañas de mails".
 
 Se mide con:
 - **Número principal:** campañas por mes que Dani lanza solo. Hoy: 0 (cada campaña pasa por nosotros). Meta: a definir (umbral y KR).
-- **Guardia:** campañas que se pasan del tope de costo. Debe ser 0.
+- **Guardia:** beneficios a quien ya usó otro dentro del descanso (antes: campañas sobre el tope de costo; cambiado el 16 dic en el M8). Debe ser 0.
 
 Lo que se descartó como outcome principal: "la lista vieja vuelve a reservar". No se pierde: puede ser la métrica de resultado de cada campaña, la que Dani mira para decidir la siguiente.
 

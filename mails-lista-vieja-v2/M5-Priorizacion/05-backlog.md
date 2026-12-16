@@ -3,7 +3,7 @@ concepto: backlog
 modulo: M5
 estado: ok
 resumen: "Épica MVP, 2 sprints de 1 semana (9,75 d de Juan). S1 (6 d): Dani arma una campaña para un grupo por género, a la medida del cupo, y se manda una prueba. S2 (3,75 d): la campaña sale sola y Dani ve qué le trajo. US3 dividida en 3a/3b/3c. DoR completa desde el 15 dic (eventos del M7)."
-actualizado: 2026-12-15
+actualizado: 2026-12-16
 ---
 
 # Backlog refinado
@@ -39,7 +39,7 @@ Los criterios Gherkin de la US3 se reparten: "sin grupo, beneficio o texto no se
 | 4 | US11 · Cupo a la vista | 0,75 | US1 · límite de mails (hecho) | ✅ |
 | 5 | US3a · Crear y guardar en borrador | 0,5 | US1 | ✅ |
 | 6 | US4 · Beneficio | 0,5 | US3a | ✅ |
-| 7 | US5 · Tope por persona | 0,5 | US4 · P8 (configurable) | ✅ desarrollo · ⚠️ primer uso |
+| 7 | US5 · Descanso entre beneficios | 0,5 | US4 · P8 (6 meses por defecto) | ✅ |
 | 8 | US6 · Primer mail | 1 | US3a | ✅ |
 | 9 | US7 · Vista previa y prueba | 0,75 | US6 | ✅ |
 | **Sprint 2** | *Objetivo: la campaña sale sola y Dani ve qué le trajo* | **3,75** | | |
@@ -52,7 +52,7 @@ Los criterios Gherkin de la US3 se reparten: "sin grupo, beneficio o texto no se
 
 **Lo que no cumple la DoR todavía:**
 - ~~US9 y US10: falta el evento que mide cada paso~~ → resuelto el 15 dic con el [evento por paso](../M7-Metricas/03-eventos.md). La US3a suma el id de campaña en cada envío.
-- US5: se construye (tope configurable), pero no se usa hasta que Dani dé el número (P8).
+- US5: se construye configurable con 6 meses por defecto; Dani lo ajusta cuando responda la P8 (no frena el primer uso).
 - La medición de cada historia sale del [evento por paso](../M7-Metricas/03-eventos.md).
 
 ## Decisión

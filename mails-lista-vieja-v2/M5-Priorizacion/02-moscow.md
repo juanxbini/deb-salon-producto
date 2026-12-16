@@ -3,7 +3,7 @@ concepto: moscow
 modulo: M5
 estado: ok
 resumen: "Must 19,5 d (46 %, con la US11 cupo a la vista) · Should 5,5 · Could 12 · Won't 5,5 · total 42,5 d (estimación de Claude). Fusionadas #10+#26 y #12+#23. #28 secuencia personalizada en Could; #9 en Should."
-actualizado: 2026-12-15
+actualizado: 2026-12-16
 ---
 
 # MoSCoW / RICE
@@ -30,7 +30,7 @@ Método: **MoSCoW**, con la regla de Must ≤ 60 % del esfuerzo. Cada pieza cuel
 | 7 | Embudo de la campaña | North Star | Sin resultado medido no hay North Star | 2 | **Must** |
 | 8 | Una persona en una sola campaña activa | Guardias (bajas, quejas) | Mails cruzados y cansancio | 0,5 | **Must** |
 | 10 + 26 | Lo que dejó y si se pagó sola (turnos, cobrado, costo del beneficio) | Pilar 1, objetivo ("sabe qué le trajo") | Dani no sabe qué le trajo: no decide la siguiente | 2 | **Must** |
-| 22 | Tope de beneficio por campaña: si se pasa, no sale | Guardia "0 sobre el tope", boundary 6 | Riesgo de regalar de más | 1 | **Must** |
+| 22 | Descanso entre beneficios por persona (antes: tope de valor) | Guardia de beneficios, boundary 6 | Riesgo de regalar de más (clientes que solo vienen con descuento) | 1 | **Must** |
 | 9 | Editar los mails 2 a 4 | KR2 | Salen con el texto de hoy; si Dani quiere cambiarlos, se lo pide a Juan | 1 | Should |
 | 11 | Descanso de 30 días entre campañas | Guardias | Cansancio, recién desde la 2.ª campaña | 0,5 | Should |
 | 12 + 23 | Cupo a la vista al armar: cuántos mails gratis quedan y cuántos días tarda (US11) | Pilar 3, guardia de cupo, KR2 | Dani arma un grupo que tarda semanas sin saberlo y le pregunta a Juan | 1,5 | **Must** (subida el 15 dic) |

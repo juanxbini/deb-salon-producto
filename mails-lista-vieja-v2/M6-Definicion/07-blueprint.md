@@ -3,7 +3,7 @@ concepto: blueprint
 modulo: M6
 estado: ok
 resumen: "A) Nueva → grupo → beneficio → primer mail → prueba → prender = Activa (si algo falla, avisa y vuelve a ese paso) · B) embudo → lo que dejó → ¿se pagó sola? → Dani decide la siguiente."
-actualizado: 2026-12-15
+actualizado: 2026-12-16
 ---
 
 # Blueprint
@@ -30,8 +30,7 @@ Menú "Campañas de mail"
             · los que están en otra campaña activa quedan afuera, y se ve cuántos (US8)
             · cupo a la vista: "te quedan N · tarda ~D días" (US11)
          2. Beneficio ── aviso: "N ya recibieron este beneficio"
-            ◇ ¿hay tope cargado? ── no → [ERROR] "Fijá el tope por persona"
-            ◇ ¿supera el tope? ── sí → [ERROR] "Bajalo a X o menos"
+            · descanso entre beneficios: los que usaron un código hace menos de X meses quedan afuera, y se ve cuántos (US5)
          3. Primer mail
             ◇ ¿campos completos y con {beneficio}? ── no → [ERROR] marca el campo
          4. Vista previa → "Mandarme una prueba"
@@ -59,7 +58,7 @@ Lista de campañas → una campaña
 ### Pregunta de oro (¿falta información en algún punto?)
 
 1. El género no existe todavía → T1, primera en el roadmap.
-2. El número del tope → P8 (Dani); mientras falte, el flujo frena con un error recuperable.
+2. Cada cuánto puede un cliente recibir otro beneficio → P8 (Dani); mientras falte, vale el de por defecto (6 meses) y no frena. (Antes: número del tope de valor; reemplazado el 16 dic.)
 3. "Vinieron" y "cobrado" se unen por el código de beneficio de un solo uso (C3): quien vuelve sin usarlo no se cuenta → pregunta abierta para el M7.
 
 Gate de la PE6: 2 errores + 1 carga o vacío ✔ (6 errores, 2 cargas, 2 vacíos); cada criterio Gherkin es un camino del flujo ✔.

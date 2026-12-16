@@ -3,7 +3,7 @@ concepto: prd-contexto
 modulo: M6
 estado: ok
 resumen: "La lista vieja va como un solo grupo con un solo mensaje: 2 de 497 volvieron (0,4 %) y Dani pide cambios a Juan > 3/mes. Usuario: Dani. O Q1 2027: lanza solo, por grupo, y sabe qué le trajo. NSM: campañas/mes que lanza solo con resultado medido (hoy 0)."
-actualizado: 2026-12-10
+actualizado: 2026-12-16
 ---
 
 # PRD: contexto
@@ -31,7 +31,7 @@ actualizado: 2026-12-10
 
 **North Star:** campañas por mes que Dani lanza solo y que terminan con su resultado medido. Hoy: 0.
 
-**Guardias:** quejas < 0,1 % · rebotes permanentes < 4 % · bajas < 1 % · dentro del cupo gratis de Resend · 0 campañas sobre el tope de beneficio.
+**Guardias:** quejas < 0,1 % · rebotes permanentes < 4 % · bajas < 1 % · dentro del cupo gratis de Resend · 0 beneficios a quien usó otro dentro del descanso.
 
 **Supuesto más riesgoso:** usabilidad — que Dani pueda armar una campaña entera solo ([veredicto](../M3-Validacion/06-veredicto.md) pendiente del concierge).
 
