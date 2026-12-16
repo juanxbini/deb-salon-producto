@@ -34,6 +34,8 @@ actualizado: 2026-12-16
 | 1 | Armar una campaña para mujeres u hombres, ver a cuántos les llega y cuántos mails gratis le quedan, poner el beneficio, escribir el mail y mandarse una prueba. |
 | 2 | Prenderla (sale sola cada día) y ver quién abrió, tocó, reservó y vino, y si la campaña se pagó sola. |
 
+**Con la primera versión:** un tutorial en PDF paso a paso para armar una campaña y leer qué le trajo (16 dic).
+
 ### Qué no incluye
 
 - WhatsApp u otros canales: solo mail.
