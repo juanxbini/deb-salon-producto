@@ -17,7 +17,7 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · número del tope de beneficio por persona (P8; sin tope no se prende ninguna campaña) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**88 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
+**90 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -106,12 +106,12 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✅ definido | B (clientes): tocar → reservar (10 %), causa interacción (F3 teléfono con error tapado, F2 ~10 toques), medido y fuera del alcance (Reserva desde el mail). A (Dani): texto, hipótesis de cognición o valor, se prueba en las 2 campañas del concierge. |
 | [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | Loop de aprendizaje (campaña → ve qué trajo → aprende → la siguiente mejor), no de crecimiento. La lista vieja es finita (~2.489) y se agota: después vienen los clientes actuales, trabajo futuro que Juan le cotiza aparte a Dani. Canal: mail propio, $ 0; riesgo: depender de Resend y de la reputación del dominio. |
 
-### M8 · Comunicación · 13 % · leer · **acá estamos**
+### M8 · Comunicación · 25 % · leer · **acá estamos**
 ¿Cómo lo hacemos pasar? → entrega: La propuesta y el sí
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Storytelling](M8-Comunicacion/01-storytelling.md) | ✏️ borrador | Pitch (A): tus campañas de mails, armadas por vos, para el grupo que elijas, y sabiendo cuántos clientes te trajo cada una. Historia: ~2.500 clientes viejos → 2 de 497 volvieron y cada cambio se pide (> 3/mes) → Dani arma la campaña solo en 15 min → 0 pedidos, ~25 personas de vuelta con la lista completa, se paga sola. |
+| [Storytelling](M8-Comunicacion/01-storytelling.md) | ✅ definido | Pitch (A): tus campañas de mails, armadas por vos, para el grupo que elijas, y sabiendo cuántos clientes te trajo cada una. Historia: ~2.500 clientes viejos → 2 de 497 volvieron y cada cambio se pide (> 3/mes) → Dani arma la campaña solo en 15 min → 0 pedidos, ~25 personas de vuelta con la lista completa, se paga sola. |
 | [Propuesta](M8-Comunicacion/02-propuesta.md) | ⬜ falta |  |
 | [Pedido al cliente](M8-Comunicacion/03-pedido-al-cliente.md) | ⬜ falta |  |
 | [Negociación y expectativas](M8-Comunicacion/04-negociacion.md) | ⬜ falta |  |

@@ -1,7 +1,7 @@
 ---
 concepto: historia
 modulo: M8
-estado: borrador
+estado: ok
 resumen: "Pitch (A): tus campañas de mails, armadas por vos, para el grupo que elijas, y sabiendo cuántos clientes te trajo cada una. Historia: ~2.500 clientes viejos → 2 de 497 volvieron y cada cambio se pide (> 3/mes) → Dani arma la campaña solo en 15 min → 0 pedidos, ~25 personas de vuelta con la lista completa, se paga sola."
 actualizado: 2026-12-16
 ---
@@ -38,7 +38,7 @@ Descartadas: B "Que los clientes que dejaron de venir vuelvan, con campañas que
 
 ## Decisión
 
-Juan, 16 dic 2026: pitch A. La historia en 4 pasos queda en borrador hasta su OK.
+Juan, 16 dic 2026: pitch A y la historia en 4 pasos aprobados, con el resultado contado como "unas 25 personas de vuelta con la lista completa" (no como porcentaje).
 
 ## Evidencia
 
@@ -50,4 +50,4 @@ Juan, 16 dic 2026: pitch A. La historia en 4 pasos queda en borrador hasta su OK
 
 ## Preguntas abiertas
 
-- ¿El resultado se cuenta como "unas 25 personas de vuelta con la lista completa"?
+Ninguna.
