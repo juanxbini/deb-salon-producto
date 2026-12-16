@@ -62,6 +62,7 @@ Juan, 15 dic 2026: suma la US11 (cupo a la vista) como Must en el sprint 1. Back
 ## Evidencia
 
 - **Backlog para Jira (16 dic):** [`jira/backlog.csv`](../jira/backlog.csv), 28 issues: épica del MVP (T1 + 14 historias, labels `mvp sprint-1` / `mvp sprint-2`, prioridad Highest, story points = días de Juan, 9,75) y épica "Después del MVP" (6 Should `next` y 6 Could `later`, sin criterios todavía).
+- **Importado en Jira (16 dic):** espacio "Campañas Mails DEB" (Scrum, gestionado por el equipo), clave `MAILS`. Épicas MAILS-1 (MVP) y MAILS-2 (después). Sprint 1: MAILS-3 a MAILS-11 (T1 → US7) · Sprint 2: MAILS-12 a MAILS-16 (US3b → US10) · Should y Could: MAILS-17 a MAILS-28.
 
 Límite de mails y medidor: `backend/docs/limite-mails-plan.md` (en `develop`, 3 dic 2026).
 
