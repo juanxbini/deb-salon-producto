@@ -2,8 +2,8 @@
 concepto: exito
 modulo: M2
 estado: ok
-resumen: "Autonomía: pedidos de cambio a Juan de > 3 por mes → 0. Grupos: ≥ 2 campañas con grupo y beneficio propios en 2 meses. Resultado de cada campaña: 1 de cada 100 vuelve (2,5× el 0,4 % medido; < 0,5 % se revisa). Se le muestra a Dani como turnos que deja y si se paga sola."
-actualizado: 2026-12-07
+resumen: "Autonomía: pedidos de cambio a Juan de > 3 por mes → 0. Grupos: ≥ 2 campañas con grupo y beneficio propios en 2 meses. Resultado de cada campaña: métrica que mira Dani (referencia 0,4 %); el 1 % dejó de ser meta el 16 dic porque depende de la campaña que arme. Se le muestra como turnos que deja y si se paga sola."
+actualizado: 2026-12-16
 ---
 
 # Criterio de éxito
@@ -43,7 +43,7 @@ Diferencia con el outcome: el criterio de éxito mira el problema ("¿dejó de p
 
 Aprobado por Juan el 7 dic 2026, en borrador: los números son provisorios hasta la entrevista.
 
-Actualizado el 7 dic 2026 con la entrevista (respondida por Juan): línea de base > 3 pedidos por mes y vara de Dani 10 %. Juan, 7 dic 2026: la vara de resultado por campaña es **1 de cada 100 que vuelve** (antes 10 y 5), con la lectura de "se paga sola" para hablarlo con Dani. Aprobado; se acuerda con Dani en el M8.
+Actualizado el 7 dic 2026 con la entrevista (respondida por Juan): línea de base > 3 pedidos por mes y vara de Dani 10 %. Juan, 7 dic 2026: la vara de resultado por campaña es **1 de cada 100 que vuelve** (antes 10 y 5), con la lectura de "se paga sola" para hablarlo con Dani. Aprobado; se acuerda con Dani en el M8. **16 dic 2026 (M8):** cuántos vuelven depende de la campaña que arma Dani, no de la sección: el 1 % deja de ser meta y pasa a ser una métrica que mira Dani en cada campaña, con el 0,4 % como referencia.
 
 ## Evidencia
 
@@ -53,6 +53,6 @@ Actualizado el 7 dic 2026 con la entrevista (respondida por Juan): línea de bas
 ## Preguntas abiertas
 
 - ¿"10 de cada 100" es que vuelvan, que toquen o que abran? Se asume "que vuelvan"; lo confirma Dani.
-- Acordar el 1 % con Dani (dijo 10 %), presentado como turnos y "se paga sola" → M8.
+- ~~Acordar el 1 % con Dani~~ → 16 dic: no se acuerda una meta; se trata en la negociación del M8 como expectativa (R6).
 - ¿Qué tiene que cambiar para pasar de 0,4 % a 1 %? Grupos y tono (este producto) y la reserva desde el mail (de 10 que tocaron, reservó 1) → hipótesis de valor (M3). La reserva quedó como producto aparte, problema a futuro: [Reserva desde el mail](../../reserva-desde-mail/README.md) (rama `reserva-desde-mail`).
 - La meta de campañas por mes sigue sin número (P7 contó pedidos, no campañas).

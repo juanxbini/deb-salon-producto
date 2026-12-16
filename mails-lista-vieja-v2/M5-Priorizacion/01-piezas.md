@@ -50,7 +50,7 @@ Todo lo que la sección podría tener, sin juzgarlo todavía. Las piezas de la v
 | 22 | Descanso entre beneficios por persona: quien usó un código no recibe otro hasta pasado el tiempo que fija Dani (antes: tope de valor por campaña; cambiado el 16 dic) | Pilar 3, boundary 6, guardia de beneficios |
 | 23 | Costo visible antes de mandar (cupo de Resend + beneficio posible) | Pilar 3. Se superpone con la #12: se decide en el MoSCoW si se fusionan |
 | 24 | Grupo "no le llegó ninguna campaña" como criterio del grupo | Pilar 2 ("no repetir"); distinta del descanso de 30 días (#11) |
-| 25 | Comparar con la campaña anterior y con la vara de 1 de cada 100 | Criterio de éxito, KR3 |
+| 25 | Comparar con la campaña anterior y con la referencia de hoy (0,4 %; antes "la vara de 1 de cada 100") | Criterio de éxito, métrica de resultado |
 | 26 | "Se pagó sola": turnos que dejó y plata, en palabras para Dani | Criterio de éxito; se superpone con la #10 |
 | 27 | Textos armados por tono para elegir | **Condicional:** solo si el veredicto del concierge da "ajustar" |
 

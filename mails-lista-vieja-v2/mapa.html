@@ -149,7 +149,7 @@ footer{color:var(--m);font-size:12px;margin-top:24px}
   </div><div class="c ok">
     <div class="ctop"><b>Criterio de éxito</b><span class="st ok">Definido</span></div>
     <div class="def">Cómo mide el usuario que se resolvió, en números. Semilla de la North Star.</div>
-    <div class="val">Autonomía: pedidos de cambio a Juan de &gt; 3 por mes → 0. Grupos: ≥ 2 campañas con grupo y beneficio propios en 2 meses. Resultado de cada campaña: 1 de cada 100 vuelve (2,5× el 0,4 % medido; &lt; 0,5 % se revisa). Se le muestra a Dani como turnos que deja y si se paga sola.</div>
+    <div class="val">Autonomía: pedidos de cambio a Juan de &gt; 3 por mes → 0. Grupos: ≥ 2 campañas con grupo y beneficio propios en 2 meses. Resultado de cada campaña: métrica que mira Dani (referencia 0,4 %); el 1 % dejó de ser meta el 16 dic porque depende de la campaña que arme. Se le muestra como turnos que deja y si se paga sola.</div>
   </div></div><div class="flecha">↓</div><div class="nivel"><div class="c ok">
     <div class="ctop"><b>Alternativas</b><span class="st ok">Definido</span></div>
     <div class="def">Competencia directa, indirecta y sustitutos. 'No hacer nada' suele ganar.</div>
@@ -225,7 +225,7 @@ footer{color:var(--m);font-size:12px;margin-top:24px}
   </div><div class="c ok">
     <div class="ctop"><b>Key Results (KR)</b><span class="st ok">Definido</span></div>
     <div class="def">Cómo sabemos que se logró: de X a Y. No son tareas.</div>
-    <div class="val">Q1 2027 · KR1: campañas que Dani lanza solo con grupo y resultado, 0 → 2 · KR2: pedidos de cambio a Juan, &gt; 3/mes → 0 en marzo · KR3: vuelven por campaña, 0,4 % → 1 %.</div>
+    <div class="val">Q1 2027 · KR1: campañas que Dani lanza solo con grupo y resultado, 0 → 2 · KR2: pedidos de cambio a Juan, &gt; 3/mes → 0 en marzo. El ex KR3 (vuelven por campaña) pasa a métrica que mira Dani, referencia 0,4 % (16 dic).</div>
   </div><div class="c ok">
     <div class="ctop"><b>KPI / guardias</b><span class="st ok">Definido</span></div>
     <div class="def">La salud que no se puede romper mientras avanzamos.</div>
@@ -305,7 +305,7 @@ footer{color:var(--m);font-size:12px;margin-top:24px}
   </div></div><div class="flecha">↓</div><div class="nivel"><div class="c ok">
     <div class="ctop"><b>Preguntas abiertas</b><span class="st ok">Definido</span></div>
     <div class="def">Quién responde y si bloquean. Incluye la pregunta de oro: ¿falta algún dato?</div>
-    <div class="val">9 pendientes (Q2 resuelta el 15 dic en el M7): ninguna frena el primer uso (P8, cada cuánto otro beneficio, arranca con 6 meses por defecto); pendientes: nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre, key de Resend en Railway, reserva si otro mail usa Resend). P9 (comisión) resuelta: va por el descuento existente.</div>
+    <div class="val">9 pendientes (Q2 resuelta el 15 dic en el M7): ninguna frena el primer uso (P8, cada cuánto otro beneficio, arranca con 6 meses por defecto); pendientes: nombres sin definir, si Dani no pide campañas, expectativa del 10 %, #28, Resend pago, nombre, key de Resend en Railway, reserva si otro mail usa Resend). P9 (comisión) resuelta: va por el descuento existente.</div>
   </div></div>
   </section>
   <section id="m7" class="">
@@ -317,11 +317,11 @@ footer{color:var(--m);font-size:12px;margin-top:24px}
     <div class="nivel"><div class="c ok">
     <div class="ctop"><b>AARRR</b><span class="st ok">Definido</span></div>
     <div class="def">Adquisición, activación, retención, revenue y referidos.</div>
-    <div class="val">Sobre Dani (usuario del producto), no sobre los clientes. Aha = ve el resultado de la primera campaña que armó solo. Retención = campañas por mes que lanza solo (NSM). Revenue = cobrado − costo del beneficio (KR3). Referidos no aplica: hay un loop de aprendizaje.</div>
+    <div class="val">Sobre Dani (usuario del producto), no sobre los clientes. Aha = ve el resultado de la primera campaña que armó solo. Retención = campañas por mes que lanza solo (NSM). Revenue = cobrado − costo del beneficio (métrica de resultado, ex KR3). Referidos no aplica: hay un loop de aprendizaje.</div>
   </div></div><div class="flecha">↓</div><div class="nivel"><div class="c ok">
     <div class="ctop"><b>Funnel del producto</b><span class="st ok">Definido</span></div>
     <div class="def">Los pasos propios, con conversión relativa entre cada uno.</div>
-    <div class="val">A) Dani, por campaña: crea → grupo → beneficio → texto → prende → termina → ve el resultado (aha); cuello esperado: texto. B) clientes: 497 recibieron → 10 tocaron (2 %) → 1 reservó (10 %, cuello en la reserva: otro producto, riesgo del KR3) → 2 vinieron; segmentado por grupo.</div>
+    <div class="val">A) Dani, por campaña: crea → grupo → beneficio → texto → prende → termina → ve el resultado (aha); cuello esperado: texto. B) clientes: 497 recibieron → 10 tocaron (2 %) → 1 reservó (10 %, cuello en la reserva: otro producto, riesgo del resultado) → 2 vinieron; segmentado por grupo.</div>
   </div></div><div class="flecha">↓</div><div class="nivel"><div class="c ok">
     <div class="ctop"><b>Evento por paso</b><span class="st ok">Definido</span></div>
     <div class="def">Qué se registra y dónde se ve. Si no se registra, el paso no existe.</div>
@@ -345,7 +345,7 @@ footer{color:var(--m);font-size:12px;margin-top:24px}
     <div class="nivel"><div class="c ok">
     <div class="ctop"><b>Storytelling</b><span class="st ok">Definido</span></div>
     <div class="def">El problema con números contado como historia, sin jerga.</div>
-    <div class="val">Pitch (A): tus campañas de mails, armadas por vos, para el grupo que elijas, y sabiendo cuántos clientes te trajo cada una. Historia: ~2.500 clientes viejos → 2 de 497 volvieron y cada cambio se pide (&gt; 3/mes) → Dani arma la campaña solo en 15 min → 0 pedidos, ~25 personas de vuelta con la lista completa, se paga sola.</div>
+    <div class="val">Pitch (A): tus campañas de mails, armadas por vos, para el grupo que elijas, y sabiendo cuántos clientes te trajo cada una. Historia: ~2.500 clientes viejos → 2 de 497 volvieron y cada cambio se pide (&gt; 3/mes) → Dani arma la campaña solo en 15 min → 0 pedidos y sabe qué le trajo cada campaña para armar mejor la siguiente; se paga sola.</div>
   </div></div><div class="flecha">↓</div><div class="nivel"><div class="c ok">
     <div class="ctop"><b>Propuesta</b><span class="st ok">Definido</span></div>
     <div class="def">Qué se construye, qué no y el plan Now/Next/Later.</div>
@@ -353,7 +353,7 @@ footer{color:var(--m);font-size:12px;margin-top:24px}
   </div></div><div class="flecha">↓</div><div class="nivel"><div class="c ok">
     <div class="ctop"><b>Pedido al cliente</b><span class="st ok">Definido</span></div>
     <div class="def">Las decisiones, los datos y el tiempo que hacen falta.</div>
-    <div class="val">Tres pedidos a Dani: 1) cada cuánto puede un cliente recibir otro beneficio (si no, 6 meses) · 2) acordar el éxito en 1 de cada 100 (~25 personas) · 3) marcar los nombres sin género (~15 %) al armar la primera. No se le pide tiempo de prueba: se le entrega un tutorial en PDF.</div>
+    <div class="val">Tres pedidos a Dani: 1) cada cuánto puede un cliente recibir otro beneficio (si no, 6 meses) · 2) acordar que el éxito es lanzar su primera campaña solo y ver qué le trajo · 3) marcar los nombres sin género (~15 %) al armar la primera. No se le pide tiempo de prueba: se le entrega un tutorial en PDF.</div>
   </div></div><div class="flecha">↓</div><div class="nivel"><div class="c fa">
     <div class="ctop"><b>Negociación y expectativas</b><span class="st fa">Falta</span></div>
     <div class="def">Liderar por influencia: acordar alcance y tiempos sin autoridad formal.</div>

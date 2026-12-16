@@ -2,7 +2,7 @@
 concepto: abiertas
 modulo: M6
 estado: ok
-resumen: "9 pendientes (Q2 resuelta el 15 dic en el M7): ninguna frena el primer uso (P8, cada cuánto otro beneficio, arranca con 6 meses por defecto); pendientes: nombres sin definir, si Dani no pide campañas, 1 %, #28, Resend pago, nombre, key de Resend en Railway, reserva si otro mail usa Resend). P9 (comisión) resuelta: va por el descuento existente."
+resumen: "9 pendientes (Q2 resuelta el 15 dic en el M7): ninguna frena el primer uso (P8, cada cuánto otro beneficio, arranca con 6 meses por defecto); pendientes: nombres sin definir, si Dani no pide campañas, expectativa del 10 %, #28, Resend pago, nombre, key de Resend en Railway, reserva si otro mail usa Resend). P9 (comisión) resuelta: va por el descuento existente."
 actualizado: 2026-12-16
 ---
 
@@ -23,7 +23,7 @@ Juntadas de todos los conceptos del producto; quedan las vivas después del M6.
 | ~~Q2~~ | ~~Quien vuelve sin usar el código, ¿cuenta como "vino"?~~ **Resuelta (15 dic, M7):** se cuenta aparte como "volvió por su cuenta", por mail o teléfono, ventana campaña + 15 días | Juan | — |
 | Q3 | ¿Cuántos nombres distintos hay entre los sin definir? | Juan (SQL de solo lectura) | No; dimensiona la US2 en el refinamiento |
 | Q4 | Si Dani no pide campañas en las próximas semanas, ¿Juan le propone una para no frenar el veredicto? | Juan | No frena el Now; frena decidir qué entra a Later |
-| Q5 | **P10:** ¿"10 de cada 100" era que vuelvan? Acordar el 1 % | Dani (M8) | No |
+| Q5 | **P10:** ¿"10 de cada 100" era que vuelvan? Ya no se acuerda un 1 % (16 dic): se trata como expectativa en la negociación del M8 | Dani (M8) | No |
 | Q6 | **#28:** ¿la secuencia personalizada lleva un beneficio distinto por rama? | Juan | No (Later) |
 | Q7 | ¿Cuánto cuesta el plan pago de Resend y desde cuántos mails conviene? | Juan | No (fuera del Q1) |
 | Q8 | ¿Se renombra el producto a "Campañas de mails"? | Juan | No |

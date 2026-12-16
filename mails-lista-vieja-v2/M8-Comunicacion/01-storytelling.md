@@ -2,7 +2,7 @@
 concepto: historia
 modulo: M8
 estado: ok
-resumen: "Pitch (A): tus campañas de mails, armadas por vos, para el grupo que elijas, y sabiendo cuántos clientes te trajo cada una. Historia: ~2.500 clientes viejos → 2 de 497 volvieron y cada cambio se pide (> 3/mes) → Dani arma la campaña solo en 15 min → 0 pedidos, ~25 personas de vuelta con la lista completa, se paga sola."
+resumen: "Pitch (A): tus campañas de mails, armadas por vos, para el grupo que elijas, y sabiendo cuántos clientes te trajo cada una. Historia: ~2.500 clientes viejos → 2 de 497 volvieron y cada cambio se pide (> 3/mes) → Dani arma la campaña solo en 15 min → 0 pedidos y sabe qué le trajo cada campaña para armar mejor la siguiente; se paga sola."
 actualizado: 2026-12-16
 ---
 
@@ -32,13 +32,15 @@ Descartadas: B "Que los clientes que dejaron de venir vuelvan, con campañas que
 | **Situación** | DEB Salón tiene unos 2.500 clientes viejos que dejaron de venir. En noviembre les mandamos la primera tanda: el mismo mensaje y el mismo beneficio a 497 personas. |
 | **Fricción** | Volvieron 2 de 497 (0,4 %). Para hablarle a un grupo (mujeres, hombres) o cambiar un texto, Dani tiene que pedirlo, y lo pide más de 3 veces por mes. No hay forma de saber qué grupo responde mejor, porque todos reciben lo mismo. |
 | **Transformación** | Dani entra a la sección de campañas de DEB Salón y en una sentada de 15 minutos elige el grupo y ve a cuántos les llega, pone el beneficio (sin repetírselo a quien lo usó hace poco), escribe el mail, se manda una prueba y la prende. La campaña sale sola cada día y después ve quién volvió y cuánto dejó. |
-| **Resultado** | Dani lanza sus campañas sin pedirlas (0 pedidos de cambio para marzo). Con la meta de 1 de cada 100, la lista vieja completa trae unas 25 personas de vuelta, contra ~10 al ritmo de hoy. Mandar cuesta $ 0 y el beneficio solo lo usa quien viene: cada campaña se paga sola. |
+| **Resultado** | Dani lanza sus campañas sin pedirlas (0 pedidos de cambio para marzo) y sabe qué le trajo cada una, así que la siguiente la arma mejor. Mandar cuesta $ 0 y el beneficio solo lo usa quien viene: cada campaña se paga sola. |
 
-**Lo que no se dice:** el "10 de cada 100" de Dani no se promete; el 1 % se presenta como personas que vuelven (~25), no como porcentaje → [Negociación](04-negociacion.md).
+**Lo que no se dice:** cuántas personas van a volver. Depende de la campaña que arme Dani, no de la sección; su "10 de cada 100" se trata como expectativa → [Negociación](04-negociacion.md).
 
 ## Decisión
 
-Juan, 16 dic 2026: pitch A y la historia en 4 pasos aprobados, con el resultado contado como "unas 25 personas de vuelta con la lista completa" (no como porcentaje).
+Juan, 16 dic 2026: pitch A y la historia en 4 pasos aprobados.
+
+Juan, 16 dic 2026 (más tarde): sale del resultado "unas 25 personas de vuelta con la lista completa". Cuántos vuelven depende de la campaña que diseña Dani, no del producto; el resultado de la historia es que lanza solo y sabe qué le trajo cada una.
 
 ## Evidencia
 
@@ -46,7 +48,7 @@ Juan, 16 dic 2026: pitch A y la historia en 4 pasos aprobados, con el resultado 
 - Pedidos de cambio > 3 por mes → [Criterio de éxito](../M2-Problema/05-criterio-exito.md).
 - Lista vieja cargada: ~2.489 contactos → [Loops / adquisición](../M7-Metricas/05-loops-adquisicion.md).
 - 15 minutos por campaña: NFR7 → [Requisitos no funcionales](../M6-Definicion/06-requisitos-no-funcionales.md).
-- KR2 y KR3 → [Key results](../M4-Estrategia/07-key-results.md).
+- KR2 → [Key results](../M4-Estrategia/07-key-results.md).
 
 ## Preguntas abiertas
 

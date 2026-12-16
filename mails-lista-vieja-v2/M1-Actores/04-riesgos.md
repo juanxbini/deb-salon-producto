@@ -23,7 +23,7 @@ actualizado: 2026-12-16
 | R4 | Negocio | La campaña cuesta más de lo pensado (cupo de Resend o beneficio que regala de más) | Beneficios a quien ya usó otro dentro del descanso (debe ser 0) · costo del beneficio por campaña |
 | R5 | Técnico | Resend frena los envíos por cupo o por rebotes | Envíos rechazados y rebotes por campaña |
 | R7 | Dependencia | Los mails traen gente al botón, pero la reserva la frena: de 10 que tocaron, reservó 1. Aunque grupos y tono funcionen, el 1 % no llega | Reservas sobre clics por campaña. Se resuelve en otro producto: [Reserva desde el mail](../../reserva-desde-mail/README.md) (problema a futuro) |
-| R6 | Expectativas | Dani espera 10 de cada 100 que vuelvan; la primera tanda dio 0,4 %. Si se mide contra su vara, toda campaña "fracasa" y Dani abandona el producto. **Mitigado:** la vara pasa a 1 % (atada a lo medido) y se le muestra como turnos y "se paga sola" | Que Dani acepte la vara del 1 % (M8) · vuelven sobre destinatarios por campaña |
+| R6 | Expectativas | Dani espera 10 de cada 100 que vuelvan; la primera tanda dio 0,4 %. Si se mide contra su vara, toda campaña "fracasa" y Dani abandona el producto. **Mitigado (16 dic, M8):** el éxito de la sección es que Dani lance su campaña solo y vea qué le trajo; cuántos vuelven depende de su campaña y se muestra como métrica con la referencia de hoy (2 de 497), sin meta prometida | Que Dani mida la sección por lanzarla solo y no por cuántos vuelven (M8) · vuelven sobre destinatarios por campaña |
 
 Cada actor de poder alto de la [matriz](03-poder-interes.md) trae un riesgo: Dani → R1, clientes → R2 y R3, Resend → R4 y R5.
 

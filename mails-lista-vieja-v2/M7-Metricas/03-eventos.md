@@ -3,7 +3,7 @@ concepto: eventos
 modulo: M7
 estado: ok
 resumen: "B (clientes): ya existen en email_envios y beneficio_codigos (entregado, abierto*, clic, reservado, usado); falta el id de campaña en cada envío (US3a). A (Dani): nacen con la sección; aha = primera vez que abre el resultado de una campaña terminada. Sin código: 'volvió por su cuenta' (mail o teléfono, ventana campaña + 15 días), aparte."
-actualizado: 2026-12-15
+actualizado: 2026-12-16
 ---
 
 # Evento por paso
@@ -44,11 +44,11 @@ actualizado: 2026-12-15
 
 - **KR1** (campañas que lanza solo con grupo y resultado): funnel A, pasos 5 y 7.
 - **KR2** (pedidos de cambio a Juan): no lo registra el sistema → registro manual de Juan (como el del concierge), una línea por pedido.
-- **KR3** (vuelven por campaña): funnel B, "vinieron" con el código + por su cuenta, sobre "recibieron".
+- **Métrica de resultado** (vuelven por campaña, ex KR3): funnel B, "vinieron" con el código + por su cuenta, sobre "recibieron".
 
 ## Decisión
 
-Juan, 15 dic 2026: aprobados. **Q2 resuelta (opción A):** quien vuelve sin el código se cuenta aparte como "volvió por su cuenta" (por mail o teléfono, ventana = campaña activa + 15 días); el KR3 suma los dos y Dani ve cada uno por su lado.
+Juan, 15 dic 2026: aprobados. **Q2 resuelta (opción A):** quien vuelve sin el código se cuenta aparte como "volvió por su cuenta" (por mail o teléfono, ventana = campaña activa + 15 días); la métrica de resultado suma los dos y Dani ve cada uno por su lado.
 
 ## Evidencia
 

@@ -27,7 +27,7 @@ actualizado: 2026-12-16
 **Objetivo (Q1 2027):** Dani lanza por su cuenta sus campañas a la lista vieja, por grupo, y sabe qué le trajo cada una.
 - KR1: campañas que lanza solo con grupo y resultado, 0 → 2.
 - KR2: pedidos de cambio a Juan, > 3/mes → 0 en marzo.
-- KR3: vuelven por campaña, 0,4 % → 1 %.
+- ~~KR3: vuelven por campaña, 0,4 % → 1 %~~ → métrica de resultado que mira Dani, referencia 0,4 % (16 dic, M8).
 
 **North Star:** campañas por mes que Dani lanza solo y que terminan con su resultado medido. Hoy: 0.
 

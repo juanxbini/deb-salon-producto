@@ -2,8 +2,8 @@
 concepto: funnel
 modulo: M7
 estado: ok
-resumen: "A) Dani, por campaña: crea → grupo → beneficio → texto → prende → termina → ve el resultado (aha); cuello esperado: texto. B) clientes: 497 recibieron → 10 tocaron (2 %) → 1 reservó (10 %, cuello en la reserva: otro producto, riesgo del KR3) → 2 vinieron; segmentado por grupo."
-actualizado: 2026-12-15
+resumen: "A) Dani, por campaña: crea → grupo → beneficio → texto → prende → termina → ve el resultado (aha); cuello esperado: texto. B) clientes: 497 recibieron → 10 tocaron (2 %) → 1 reservó (10 %, cuello en la reserva: otro producto, riesgo del resultado) → 2 vinieron; segmentado por grupo."
+actualizado: 2026-12-16
 ---
 
 # Funnel del producto
@@ -34,7 +34,7 @@ Un solo usuario: se cuenta **por campaña** (de las que Dani empieza, cuántas l
 - **Cuello esperado: el paso 4 (texto).** Si se confirma, el veredicto da "ajustar" y sube la #27 (textos por tono).
 - Con pocas campañas los porcentajes dicen poco: se lee campaña por campaña, junto con lo que diga Dani.
 
-### Funnel B · La campaña trae clientes (el resultado, KR3)
+### Funnel B · La campaña trae clientes (el resultado, métrica que mira Dani)
 
 Línea de base: primera tanda (17–29 nov 2026).
 
@@ -50,7 +50,7 @@ Línea de base: primera tanda (17–29 nov 2026).
 - **Se mide igual**, para que la caída se vea donde está y no se le cargue a la campaña.
 - **Segmentado por grupo** (género) y por campaña: sin segmentar, una buena y una mala se promedian.
 
-**Riesgo del KR3:** mientras la reserva siga igual, el 1 % depende de otro producto. Si Dani ve "trajo 2 turnos" y lo lee como que las campañas no sirven, es el riesgo R1 (deja de lanzarlas).
+**Riesgo del resultado:** mientras la reserva siga igual, lo que trae cada campaña depende también de otro producto. Si Dani ve "trajo 2 turnos" y lo lee como que las campañas no sirven, es el riesgo R1 (deja de lanzarlas).
 
 ## Decisión
 

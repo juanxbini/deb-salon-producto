@@ -23,7 +23,7 @@ actualizado: 2026-12-16
 
 ### Los argumentos
 
-1. **Impacto:** dejás de depender de nosotros para cada cambio y sabés qué grupo responde. Meta: ~25 personas de vuelta con la lista completa.
+1. **Impacto:** dejás de depender de nosotros para cada cambio y sabés qué grupo responde y cuánto te trajo cada campaña, para que la siguiente salga mejor.
 2. **Riesgo de no hacerlo:** seguimos mandando lo mismo a todos y la lista se gasta sin aprender nada (volvieron 2 de 497; son ~2.500 contactos que no se renuevan).
 3. **Factibilidad:** el envío, los códigos de beneficio y el límite de mails ya funcionan; falta la sección donde lo manejás vos.
 

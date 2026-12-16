@@ -34,10 +34,10 @@ Método: **MoSCoW**, con la regla de Must ≤ 60 % del esfuerzo. Cada pieza cuel
 | 9 | Editar los mails 2 a 4 | KR2 | Salen con el texto de hoy; si Dani quiere cambiarlos, se lo pide a Juan | 1 | Should |
 | 11 | Descanso de 30 días entre campañas | Guardias | Cansancio, recién desde la 2.ª campaña | 0,5 | Should |
 | 12 + 23 | Cupo a la vista al armar: cuántos mails gratis quedan y cuántos días tarda (US11) | Pilar 3, guardia de cupo, KR2 | Dani arma un grupo que tarda semanas sin saberlo y le pregunta a Juan | 1,5 | **Must** (subida el 15 dic) |
-| 13 | Lo enviado hasta hoy como "Tanda 1" | KR3 (línea base) | No hay con qué comparar la primera | 1 | Should |
+| 13 | Lo enviado hasta hoy como "Tanda 1" | Métrica de resultado (referencia) | No hay con qué comparar la primera | 1 | Should |
 | 14 | Pausa automática por rebotes o quejas | Guardias | Lo vigila Juan a mano | 1 | Should |
 | 24 | Grupo "no le llegó ninguna campaña" | Pilar 2 (no repetir) | Se repite gente entre campañas | 1 | Should |
-| 25 | Comparar con la anterior y con la vara de 1 de cada 100 | KR3, criterio de éxito | Se compara a mano las primeras veces | 1 | Should |
+| 25 | Comparar con la anterior y con la referencia (0,4 %) | Métrica de resultado, criterio de éxito | Se compara a mano las primeras veces | 1 | Should |
 | 15 | Resultados por grupo | Aprendizaje | Se compara campaña contra campaña | 1 | Could |
 | 16 | Ventana "A quiénes les llega", con sacar personas | KR1 | Dani confía en el filtro | 2 | Could |
 | 18 | Resto de la ventana (reservas por día, "Para seguir", Personas) | Aprendizaje | Se ve en la agenda | 2,5 | Could |
