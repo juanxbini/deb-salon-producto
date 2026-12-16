@@ -12,7 +12,7 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** M8 completo (16 dic). Sigue: el material para la reunión con Dani (deck o informe, con /reunion) y el tutorial en PDF; después el CSV para Jira. **Pendiente:** decidir si el veredicto del [experimento concierge](M3-Validacion/05-experimento.md) sale del funnel A (Dani ya no arma las 2 campañas por chat).
+**Próximo paso:** producto definido (M1–M8) y backlog listo para importar en Jira ([`jira/backlog.csv`](jira/backlog.csv), 16 dic). Sigue: importarlo, presentarle la propuesta a Dani ([PDF](../../doc/informes-reunion/2026-12-propuesta-campanias-mail.pdf)) y arrancar el desarrollo. **Pendiente:** decidir si el veredicto del [experimento concierge](M3-Validacion/05-experimento.md) sale del funnel A (Dani ya no arma las 2 campañas por chat).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · cada cuánto puede un cliente recibir otro beneficio (P8; 6 meses por defecto, no frena) · "10 de cada 100" de qué (P10, riesgo R6).
 

@@ -1,0 +1,172 @@
+Issue Type,Summary,Description,Epic Name,Epic Link,Story Points,Priority,Labels
+Epic,MVP · Campañas de mail a la lista vieja,"Sección de campañas de mail dentro de DEB Salón: Dani arma, manda y mide sus campañas a la lista vieja, solo y por grupo.
+
+Objetivo Q1 2027: Dani lanza por su cuenta sus campañas a la lista vieja, por grupo, y sabe qué le trajo cada una.
+KR1: campañas que lanza solo con grupo y resultado, 0 → 2. KR2: pedidos de cambio, > 3/mes → 0 en marzo.
+North Star: campañas por mes que Dani lanza solo y que terminan con su resultado medido (hoy 0).
+
+11 Must en 2 sprints de 1 semana (9,75 días de Juan). Incluye un tutorial en PDF para Dani.",MVP · Campañas de mail a la lista vieja,,,Highest,mvp
+Epic,Después del MVP · Campañas de mail,Should y Could de la priorización (MoSCoW): lo que sigue si la primera versión funciona (Next) y lo que se decide con el veredicto de las primeras campañas de Dani (Later). Sin historia ni criterios todavía: se escriben al subir al Now.,Después del MVP · Campañas de mail,,,High,next later
+Task,T1 · Guardar el género en el contacto,"Guardar el género de cada contacto de la lista vieja: deducido del nombre en una primera pasada (71 % mujer / 14 % hombre / 15 % sin definir) y editable a mano. Habilita US1 y US2.
+
+Depende de: —
+Estimación: 0,5 días de Juan.",,MVP · Campañas de mail a la lista vieja,0.5,Highest,mvp sprint-1
+Story,US2 · Marcar los sin definir,"Como Dani, quiero marcar el género de los nombres que el sistema no pudo deducir, una vez por nombre, para que ese 15 % no quede afuera de mis grupos.
+
+Criterios de aceptación:
+- Dado 40 contactos llamados ""Andrea"" sin género, cuando marco ""Andrea"" como mujer, entonces los 40 pasan a mujer y ""Andrea"" sale de la lista.
+- Borde: dado un nombre ya marcado, cuando lo cambio, entonces cambia en todos los que lo comparten.
+
+Depende de: T1
+Estimación: 0,5 días de Juan.",,MVP · Campañas de mail a la lista vieja,0.5,Highest,mvp sprint-1
+Story,US1 · Grupo por género,"Como Dani, quiero elegir el grupo de la lista vieja por género y ponerle un máximo de personas, para hablarle a cada grupo con su tono y probar de a poco.
+
+Criterios de aceptación:
+- Dado que entran 350 mujeres y puse un máximo de 200, cuando guardo, entonces la campaña toma 200 y veo ""350 entran · 200 van · N sin género quedan afuera"".
+- Borde: dado un grupo en el que no entra nadie, cuando quiero seguir, entonces no puedo avanzar y veo por qué.
+
+Depende de: T1
+Estimación: 1 día de Juan.",,MVP · Campañas de mail a la lista vieja,1,Highest,mvp sprint-1
+Story,US11 · Cupo a la vista,"Como Dani, quiero ver cuántos mails gratis me quedan hasta que se renueva el cupo y cuántos va a usar mi campaña (con sus recordatorios), para armarla a la medida del límite sin pagar.
+
+Criterios de aceptación:
+- Dado que Resend dice 350 de 3.000 usados y se renueva el 23, cuando elijo un grupo de 800 con 1 recordatorio, entonces veo ""te quedan 2.650 hasta el 23 · esta campaña usa hasta 1.600 · el primer mail tarda ~9 días"" y puedo achicar el grupo.
+- Borde: dado que la campaña usa más de lo que queda, entonces veo cuántos mails pasan al ciclo que arranca el 23 y puedo armarla igual o achicarla.
+- Borde: dado que Resend no responde, entonces veo ""no pude consultar el cupo"" y puedo armarla igual (el tope de envíos ya construido sigue cuidando el límite).
+- Cálculo: te quedan = monthly.limit − monthly.used · se renueva = monthly.resets_at · días = mails del primer envío ÷ 90 (el día de Resend va de 21 h a 21 h de Argentina).
+
+Fuente: GET https://api.resend.com/usage (emails.monthly y emails.daily). Necesita la key de Resend cargada en Railway (Q9).
+
+Depende de: US1 · límite de mails (ya hecho)
+Estimación: 0,75 días de Juan.",,MVP · Campañas de mail a la lista vieja,0.75,Highest,mvp sprint-1
+Story,US3a · Crear y guardar en borrador,"Como Dani, quiero crear una campaña con nombre y guardarla aunque no esté completa, para armarla en una o dos sentadas.
+
+Criterios de aceptación:
+- Dado que creo una campaña con nombre, cuando salgo sin completarla, entonces queda en borrador y la retomo donde la dejé.
+
+Cada envío guarda el id de la campaña (lo necesitan US9 y US10).
+
+Depende de: US1
+Estimación: 0,5 días de Juan.",,MVP · Campañas de mail a la lista vieja,0.5,Highest,mvp sprint-1
+Story,US4 · Beneficio,"Como Dani, quiero elegir el beneficio de cada campaña de los que ya tengo cargados, para ofrecerle a cada grupo lo que le sirve y no lo mismo a todos.
+
+Criterios de aceptación:
+- Dado mis beneficios cargados, cuando elijo uno, entonces queda atado a la campaña y cada persona recibe un código de un solo uso.
+- Borde: dado que alguien del grupo ya recibió ese mismo beneficio, entonces me avisa cuántos son.
+
+Depende de: US3a
+Estimación: 0,5 días de Juan.",,MVP · Campañas de mail a la lista vieja,0.5,Highest,mvp sprint-1
+Story,US5 · Descanso entre beneficios,"Como Dani, quiero que quien ya usó un beneficio no reciba otro hasta que pase el tiempo que fijé, para que mis clientes no se acostumbren a venir solo con descuento.
+
+Criterios de aceptación:
+- Dado que fijé 6 meses entre beneficios y alguien del grupo usó un código hace 2 meses, cuando elijo el grupo, entonces esa persona queda afuera y veo cuántos quedaron afuera por eso.
+- Borde: dado que no cambié el tiempo, entonces vale el de por defecto (6 meses) y la campaña se puede prender igual.
+- Borde: dado que alguien recibió un código y no lo usó, entonces no queda afuera (cuenta solo el beneficio usado).
+
+Depende de: US4 · P8 (6 meses por defecto)
+Estimación: 0,5 días de Juan.",,MVP · Campañas de mail a la lista vieja,0.5,Highest,mvp sprint-1
+Story,US6 · Primer mail,"Como Dani, quiero escribir el asunto, el título, el texto y el botón del primer mail, con el nombre y el beneficio que se completan solos, para decirlo con mis palabras.
+
+Criterios de aceptación:
+- Dado que escribo asunto, título, texto y botón, cuando guardo, entonces el nombre y el beneficio se completan solos en cada mail.
+- Borde: dado un contacto sin nombre, entonces el saludo sale genérico (nunca ""Hola undefined"").
+- Borde: dado un campo vacío o un texto sin {beneficio}, entonces no se guarda y marca el campo.
+
+Depende de: US3a
+Estimación: 1 día de Juan.",,MVP · Campañas de mail a la lista vieja,1,Highest,mvp sprint-1
+Story,US7 · Vista previa y prueba,"Como Dani, quiero ver cómo queda el mail y mandarme uno de prueba antes de prender la campaña, para no mandarle un error a cientos de personas.
+
+Criterios de aceptación:
+- Dado el mail armado, cuando toco ""Mandarme una prueba"", entonces me llega con datos de ejemplo y ""PRUEBA"" en el asunto.
+- Borde: la prueba no cuenta en el embudo, no gasta un código de beneficio ni el cupo de la campaña.
+
+Depende de: US6
+Estimación: 0,75 días de Juan.",,MVP · Campañas de mail a la lista vieja,0.75,Highest,mvp sprint-1
+Story,US3b · Prender y lote diario,"Como Dani, quiero prenderla y que salga sola de a un lote por día, para no tener que mandar nada a mano.
+
+Criterios de aceptación:
+- Dado una campaña completa en borrador, cuando la prendo, entonces pasa a ""activa"" y cada día sale un lote, sin pasar el cupo diario.
+- Borde: dado una campaña sin grupo, beneficio o texto, cuando la quiero prender, entonces no puedo y veo qué falta.
+
+NFR1: nunca más de 90 mails por día ni 2.800 por mes entre todas las campañas. NFR6: si Resend falla o el lote se corta, se reintenta sin duplicados.
+
+Depende de: Sprint 1
+Estimación: 1 día de Juan.",,MVP · Campañas de mail a la lista vieja,1,Highest,mvp sprint-2
+Story,"US3c · Pausar, reanudar y terminar","Como Dani, quiero pausarla cuando quiera (se frena todo) y reanudarla, para tener el control si algo no me cierra.
+
+Criterios de aceptación:
+- Borde: dado una campaña activa, cuando la pauso, entonces no sale ningún mail más (tampoco recordatorios) hasta que la reanude.
+
+Depende de: US3b
+Estimación: 0,5 días de Juan.",,MVP · Campañas de mail a la lista vieja,0.5,Highest,mvp sprint-2
+Story,US8 · Una a la vez,"Como Dani, quiero que una persona no reciba dos campañas a la vez, para no cansar a mis clientes ni que se den de baja.
+
+Criterios de aceptación:
+- Dado que alguien está en la campaña A activa, cuando armo la B con un grupo que lo incluye, entonces la B lo deja afuera y veo cuántos quedaron afuera por eso.
+- Borde: cuando la A termina, esa persona vuelve a estar disponible.
+
+Depende de: US3b
+Estimación: 0,25 días de Juan.",,MVP · Campañas de mail a la lista vieja,0.25,Highest,mvp sprint-2
+Story,US9 · Embudo,"Como Dani, quiero ver cuántos recibieron, abrieron, tocaron, reservaron y vinieron, para saber en qué paso se me cae la campaña.
+
+Criterios de aceptación:
+- Dado una campaña activa, cuando la abro, entonces veo recibieron → abrieron → tocaron → reservaron → vinieron, con números y porcentajes.
+- Borde: dado que todavía no salió ningún mail, entonces veo ""todavía no salió ningún mail"", no un embudo en cero.
+
+Eventos: email_envios y beneficio_codigos (entregado, abierto, clic, reservado, usado), por id de campaña.
+
+Depende de: US3b
+Estimación: 1 día de Juan.",,MVP · Campañas de mail a la lista vieja,1,Highest,mvp sprint-2
+Story,US10 · Lo que dejó,"Como Dani, quiero ver cuántos turnos y cuánta plata dejó la campaña y si se pagó sola, para decidir si repito o cambio grupo, tono o beneficio.
+
+Criterios de aceptación:
+- Dado que 2 personas vinieron y se cobraron sus turnos, cuando abro el resultado, entonces veo turnos, lo cobrado, lo que costó el beneficio y ""se pagó sola: sí"".
+- Borde: dado una campaña activa en la que todavía no volvió nadie, entonces veo ""todavía no trajo a nadie"", no ""no se pagó""; el veredicto aparece cuando la campaña termina.
+- Borde: dado que alguien que recibió la campaña sacó un turno sin el código dentro de la ventana (campaña activa + 15 días), entonces lo veo como ""volvió por su cuenta"", separado de ""volvió con el código"" (Q2, 15 dic).
+
+Depende de: US9
+Estimación: 1 día de Juan.",,MVP · Campañas de mail a la lista vieja,1,Highest,mvp sprint-2
+Story,#9 · Editar los mails 2 a 4,"Pieza #9 de la priorización (MoSCoW: Should). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Sube si Dani pide cambiar un recordatorio.
+
+Estimación: ~0,5 días de Juan (la mitad de la de Claude, 1 d).",,Después del MVP · Campañas de mail,0.5,High,next
+Story,#11 · Descanso de 30 días entre campañas,"Pieza #11 de la priorización (MoSCoW: Should). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Estimación: ~0,25 días de Juan (la mitad de la de Claude, 0,5 d).",,Después del MVP · Campañas de mail,0.25,High,next
+Story,"#13 · Lo enviado hasta hoy como ""Tanda 1""","Pieza #13 de la priorización (MoSCoW: Should). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Habilitante: adelantada al Next para tener con qué comparar la primera campaña.
+
+Estimación: ~0,5 días de Juan (la mitad de la de Claude, 1 d).",,Después del MVP · Campañas de mail,0.5,High,next
+Story,#14 · Pausa automática por rebotes o quejas,"Pieza #14 de la priorización (MoSCoW: Should). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Estimación: ~0,5 días de Juan (la mitad de la de Claude, 1 d).",,Después del MVP · Campañas de mail,0.5,High,next
+Story,"#24 · Grupo ""no le llegó ninguna campaña""","Pieza #24 de la priorización (MoSCoW: Should). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Estimación: ~0,5 días de Juan (la mitad de la de Claude, 1 d).",,Después del MVP · Campañas de mail,0.5,High,next
+Story,"#25 · Comparar con la anterior y con la referencia (0,4 %)","Pieza #25 de la priorización (MoSCoW: Should). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Estimación: ~0,5 días de Juan (la mitad de la de Claude, 1 d).",,Después del MVP · Campañas de mail,0.5,High,next
+Story,#15 · Resultados por grupo,"Pieza #15 de la priorización (MoSCoW: Could). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Estimación: ~0,5 días de Juan (la mitad de la de Claude, 1 d).",,Después del MVP · Campañas de mail,0.5,Medium,later
+Story,"#16 · Ventana ""A quiénes les llega"", con sacar personas","Pieza #16 de la priorización (MoSCoW: Could). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Estimación: ~1 días de Juan (la mitad de la de Claude, 2 d).",,Después del MVP · Campañas de mail,1,Medium,later
+Story,"#18 · Resto de la ventana (reservas por día, Para seguir, Personas)","Pieza #18 de la priorización (MoSCoW: Could). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Estimación: ~1,25 días de Juan (la mitad de la de Claude, 2,5 d).",,Después del MVP · Campañas de mail,1.25,Medium,later
+Story,#19 · El 2.º rebote blando cuenta como permanente,"Pieza #19 de la priorización (MoSCoW: Could). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Estimación: ~0,25 días de Juan (la mitad de la de Claude, 0,5 d).",,Después del MVP · Campañas de mail,0.25,Medium,later
+Story,#27 · Textos por tono para elegir,"Pieza #27 de la priorización (MoSCoW: Could). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Sube a Must si el veredicto de las primeras campañas da ""ajustar"" (Dani completa todo menos el texto).
+
+Estimación: ~1 días de Juan (la mitad de la de Claude, 2 d).",,Después del MVP · Campañas de mail,1,Medium,later
+Story,#28 · Secuencia personalizada (estándar por defecto),"Pieza #28 de la priorización (MoSCoW: Could). Sin historia ni criterios todavía: se escriben al subir al Now.
+
+Primera candidata a subir si el veredicto da ""seguir"".
+
+Estimación: ~2 días de Juan (la mitad de la de Claude, 4 d).",,Después del MVP · Campañas de mail,2,Medium,later
