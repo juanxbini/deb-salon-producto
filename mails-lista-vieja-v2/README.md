@@ -4,7 +4,7 @@ una_linea: "Una sección de campañas de mails dentro de DEB Salón para que Dan
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m7
-modulo_actual: m8
+modulo_actual: jira
 actualizado: 2026-12-16
 artifact_slug: "4d61f285-f5c2-480d-bbb3-a5c0388b6207"
 artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
@@ -12,12 +12,12 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 
 # Mails a la lista vieja (v2)
 
-**Próximo paso:** M8 · [negociación](M8-Comunicacion/04-negociacion.md) (la expectativa de "10 de cada 100" de Dani, el descanso entre beneficios); después el material para la reunión y el CSV para Jira. Storytelling, propuesta y pedido al cliente aprobados (16 dic). **Pendiente:** decidir si el veredicto del [experimento concierge](M3-Validacion/05-experimento.md) sale del funnel A (Dani ya no arma las 2 campañas por chat).
+**Próximo paso:** M8 completo (16 dic). Sigue: el material para la reunión con Dani (deck o informe, con /reunion) y el tutorial en PDF; después el CSV para Jira. **Pendiente:** decidir si el veredicto del [experimento concierge](M3-Validacion/05-experimento.md) sale del funnel A (Dani ya no arma las 2 campañas por chat).
 
 **Pendientes de la entrevista:** qué datos tienen los contactos del sistema viejo (P11, lo averigua Juan) · cada cuánto puede un cliente recibir otro beneficio (P8; 6 meses por defecto, no frena) · "10 de cada 100" de qué (P10, riesgo R6).
 
 <!-- indice:inicio -->
-**96 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
+**99 % definido** · mapa: https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -106,7 +106,7 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✅ definido | B (clientes): tocar → reservar (10 %), causa interacción (F3 teléfono con error tapado, F2 ~10 toques), medido y fuera del alcance (Reserva desde el mail). A (Dani): texto, hipótesis de cognición o valor, se prueba en las 2 campañas del concierge. |
 | [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | Loop de aprendizaje (campaña → ve qué trajo → aprende → la siguiente mejor), no de crecimiento. La lista vieja es finita (~2.489) y se agota: después vienen los clientes actuales, trabajo futuro que Juan le cotiza aparte a Dani. Canal: mail propio, $ 0; riesgo: depender de Resend y de la reputación del dominio. |
 
-### M8 · Comunicación · 75 % · leer · **acá estamos**
+### M8 · Comunicación · 100 % · leer
 ¿Cómo lo hacemos pasar? → entrega: La propuesta y el sí
 
 | Concepto | Estado | Resumen |
@@ -114,5 +114,5 @@ artifact_url: "https://claude.ai/artifact/AZDpPVmJnHqRSgpE9hFgvS"
 | [Storytelling](M8-Comunicacion/01-storytelling.md) | ✅ definido | Pitch (A): tus campañas de mails, armadas por vos, para el grupo que elijas, y sabiendo cuántos clientes te trajo cada una. Historia: ~2.500 clientes viejos → 2 de 497 volvieron y cada cambio se pide (> 3/mes) → Dani arma la campaña solo en 15 min → 0 pedidos y sabe qué le trajo cada campaña para armar mejor la siguiente; se paga sola. |
 | [Propuesta](M8-Comunicacion/02-propuesta.md) | ✅ definido | Respuesta: una sección de campañas en DEB Salón donde Dani arma solo, por grupo, y ve qué trajo cada una; ~2 semanas; cierra el trabajo de campañas que viene desde septiembre (sin precio aparte). Argumentos: impacto, riesgo de no hacerlo, factibilidad. Now 2 semanas · Next si funciona · Later según el veredicto. Qué no: otros canales, clientes actuales (aparte), diseño libre, la reserva, pasarse del cupo. |
 | [Pedido al cliente](M8-Comunicacion/03-pedido-al-cliente.md) | ✅ definido | Tres pedidos a Dani: 1) cada cuánto puede un cliente recibir otro beneficio (si no, 6 meses) · 2) acordar que el éxito es lanzar su primera campaña solo y ver qué le trajo · 3) marcar los nombres sin género (~15 %) al armar la primera. No se le pide tiempo de prueba: se le entrega un tutorial en PDF. |
-| [Negociación y expectativas](M8-Comunicacion/04-negociacion.md) | ⬜ falta |  |
+| [Negociación y expectativas](M8-Comunicacion/04-negociacion.md) | ✅ definido | Decide Dani, influyen las profesionales, ejecuta Juan, puede bloquear Resend (cupo). BATNA de Juan: seguir armando a mano; de Dani: mailing externo que no se integra con su sistema ni sus clientes. Dos temas: el '10 de cada 100' (interés: que valga la pena → ve turnos y si se pagó sola) y el descanso entre beneficios (meses flexibles). Innegociables: link de baja, no exportar mails, cupo, no prometer cuántos vuelven. Recap por WhatsApp. |
 <!-- indice:fin -->
