@@ -71,3 +71,4 @@
 - **2026-12-16:** backlog para Jira en `jira/backlog.csv` (28 issues: 2 épicas, T1 + 14 historias del MVP con criterios, 12 piezas Should/Could sin criterios; story points = días de Juan). Próximo paso: importarlo en Jira y presentarle la propuesta a Dani.
 - **2026-12-16:** backlog importado en Jira (espacio "Campañas Mails DEB", clave MAILS, 28 actividades con épica y story points). Sprint 1 = MAILS-3 a 11, sprint 2 = MAILS-12 a 16.
 - **2026-12-16:** sprints armados en Jira con el conector de Atlassian (tablero 34): Sprint 1 (id 1, "Armar y probar") = MAILS-3 a 11; Sprint 2 (id 2, "Mandar y medir") = MAILS-12 a 16. Ninguno iniciado.
+- **2026-12-16:** Juan le mandó a Dani el PDF de la propuesta por WhatsApp. Se espera su respuesta sobre A, B y C (cada cuánto otro beneficio, qué es el éxito, marcar los sin género).
