@@ -12,7 +12,7 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan elige el outcome (A, B o C) en [M3-Validacion/01-outcome.md](M3-Validacion/01-outcome.md). Después: la consulta de solo lectura en prod para la línea de base del primer aviso (conversión, bajas y cuántos son los ~300).
+**Próximo paso:** consulta de solo lectura en prod para la línea de base del primer aviso (conversión, bajas y cuántos son los ~300) → fijar el número del nivel de negocio y cerrar el gate del outcome. Después, el M1 (actores). **Para Dani:** «¿para qué querés que vuelvan a entrar?» (control de la campaña o recuperar clientes).
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
@@ -47,7 +47,7 @@ artifact_url: ""
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Outcome](M3-Validacion/01-outcome.md) | ✏️ borrador | Que vuelvan los inactivos que ya recibieron un aviso y no reservaron (número a fijar con la línea de base del primer aviso) |
+| [Outcome](M3-Validacion/01-outcome.md) | ✏️ borrador | Producto: Dani entiende y controla a quién se le vuelve a avisar · negocio, al lado: vuelven los que no respondieron al primer aviso |
 | [Hipótesis de valor](M3-Validacion/02-hipotesis.md) | ⬜ falta |  |
 | [Supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) | ⬜ falta |  |
 | [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ⬜ falta |  |
