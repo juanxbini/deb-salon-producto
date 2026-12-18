@@ -2,7 +2,7 @@
 concepto: porques
 modulo: M2
 estado: borrador
-resumen: "Porqué 1: no hay campaña para el que se fue · porqué 2 (dato calibrado): ~86 % vio el aviso y no le alcanzó; solo ~7 % no lo vio y 7 % clic sin reserva"
+resumen: "Porqués 1–3: no hay campaña para el que se fue · ~86 % vio el aviso y no volvió · porque postergan (a) o no tienen un motivo (b) · falta 4 y 5"
 actualizado: 2026-12-18
 ---
 
@@ -67,6 +67,12 @@ Se hace como diálogo, un porqué por vez. Cada respuesta se marca: **hipótesis
 - Si el grupo 1 es **40 % o más** de los trabados, el primer problema es que el aviso no se ve, y un segundo envío igual vale como «primer aviso real».
 - Si el grupo 2 es **10 % o más**, hay una fricción en la reserva que se mira aparte.
 
+
+3. **¿Por qué ver el aviso no les alcanzó para volver?** Por dos razones, según el tiempo desde el aviso: *(hipótesis de Juan, 18 dic; los datos no las separan)*
+   - **(a) No era el momento: postergan.** Sobre todo los ~100 avisados hace 60 días o menos. Lo apoya el dato de que el 31 % de los que no reservan vuelve solo más tarde.
+   - **(b) El mensaje no les da un motivo: solo recuerda.** Sobre todo los ~173 avisados hace 61–90 días, para quienes recordar no alcanzó.
+   - Descartada como principal: **(c) algo los alejó** (precio, experiencia, otro salón). No se puede medir con el sistema; si pesa, lo va a mostrar un nuevo contacto que no convierte.
+4. **¿Por qué el sistema no les da otro momento ni un motivo?** *(pendiente)*
 ## Decisión
 
 En curso.
