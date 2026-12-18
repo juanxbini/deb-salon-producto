@@ -1,7 +1,7 @@
 ---
 concepto: dependencias
 modulo: M5
-estado: borrador
+estado: ok
 resumen: "Código: el número de mensaje va antes que todo. Terceros: Meta aprueba la plantilla de regreso. Cliente: beneficio, días y tope. Datos: ver si el límite de antigüedad está cargado en prod"
 actualizado: 2026-12-18
 ---
@@ -28,7 +28,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

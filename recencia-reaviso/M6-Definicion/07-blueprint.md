@@ -1,8 +1,8 @@
 ---
 concepto: blueprint
 modulo: M6
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "A) Dani ve a cuántos les toca → elige el plazo → prende · B) cada día: ¿volvió? → ¿excluido? → ¿hay lugar? → sale el recordatorio · C) resultados por mensaje"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,35 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+### A. Dani lo prende
+
+1. Abre la configuración de «Ya te toca volver». **CARGA:** se ve el esqueleto de la pantalla. **ERROR:** «No se pudo cargar», con reintentar.
+2. Elige los días (propuesta: 60) y ve a cuántos les tocaría ahora. **VACÍO:** «Hoy no hay nadie para recordar».
+3. Guarda. **ERROR:** plazo menor al mínimo → le dice cuál es y vuelve al paso 2. **ERROR:** sin conexión → conserva lo escrito y vuelve al paso 3.
+4. **ÉXITO:** queda prendido y sale desde el próximo envío.
+
+### B. Cada día, solo
+
+1. ¿Recibió el aviso y se cumplió el plazo? No → espera.
+2. ¿Volvió o tiene turno? Sí → no recibe; arranca de cero cuando le toque.
+3. ¿Ya recibió el recordatorio? Sí → no recibe.
+4. ¿Tiene alguna exclusión? Sí → no recibe, y se ve el motivo.
+5. ¿Queda lugar en el máximo del día, después de los avisos? No → espera a mañana.
+6. Sale. **ERROR:** falló el envío → se reintenta con las reglas de hoy.
+
+### C. Resultados
+
+1. Dani elige el mes. **CARGA** mientras busca.
+2. Ve aviso y recordatorio por separado, y los recuperados. **VACÍO:** «Todavía no salió ningún recordatorio».
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- Criterios Gherkin. El tablero de FigJam se dibuja cuando Juan apruebe el texto.
+
 ## Preguntas abiertas
+
+- Ninguna.

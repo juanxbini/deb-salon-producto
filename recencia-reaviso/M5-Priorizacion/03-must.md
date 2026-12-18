@@ -1,7 +1,7 @@
 ---
 concepto: must
 modulo: M5
-estado: borrador
+estado: ok
 resumen: "El recordatorio completo, con el plazo que elija Dani: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse"
 actualizado: 2026-12-18
 ---
@@ -30,7 +30,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

@@ -1,7 +1,7 @@
 ---
 concepto: piezas
 modulo: M5
-estado: borrador
+estado: ok
 resumen: "17 piezas: recordatorio (1 a 6), mensaje de regreso (7 a 12) e ideas sueltas (13 a 17). Aparte: los 23 que tocaron el botón y no reservaron"
 actualizado: 2026-12-18
 ---
@@ -39,7 +39,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

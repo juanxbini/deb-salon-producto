@@ -4,7 +4,7 @@ una_linea: "Que «Ya te toca volver» pueda volver a avisarle, con tope, a quien
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m8
-modulo_actual: m5
+modulo_actual: m6
 actualizado: 2026-12-18
 artifact_slug: "a0b9d841-d669-4736-9943-ae2810f99a55"
 artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
@@ -12,12 +12,12 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan aprueba el orden del M5 (primero el recordatorio, después el mensaje de regreso). El plazo del recordatorio lo elige Dani (propuesta: 2 meses). Después, M6 (PRD y user stories). El PDF para Dani queda en **borrador**: no se manda hasta que Juan lo diga.
+**Próximo paso:** Juan aprueba el PRD del recordatorio (M6). Después: blueprint en FigJam, refinamiento del backlog con la estimación de Juan, y M7 (métricas). El PDF para Dani queda en **borrador**: no se manda hasta que Juan lo diga.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**54 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
+**64 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -68,32 +68,32 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 | [Key Results (KR)](M4-Estrategia/07-key-results.md) | ✅ definido | Q1 2027 · KR1: clientes recuperados, 0 → 30 · KR2: de los que cumplieron 2 meses sin volver, a cuántos se les volvió a escribir, 0 % → 90 % |
 | [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✅ definido | Bajas ≤ 4,2 % por mensaje · calidad del número en verde · máximo 3 mensajes por cliente · exclusiones intactas · costo dentro de USD 30–45 por mes |
 
-### M5 · Priorización · 43 % · **acá estamos**
+### M5 · Priorización · 79 %
 ¿Qué va primero? → entrega: Must y su orden
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ✏️ borrador | 17 piezas: recordatorio (1 a 6), mensaje de regreso (7 a 12) e ideas sueltas (13 a 17). Aparte: los 23 que tocaron el botón y no reservaron |
-| [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✏️ borrador | Must 6,5 d (38 % del alcance) · Should 8 · Could 2,5 · Won't 5,5 (estimación de Claude). El recordatorio es Must; el mensaje de regreso, Should |
-| [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✏️ borrador | El recordatorio completo, con el plazo que elija Dani: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse |
-| [Roadmap](M5-Priorizacion/04-roadmap.md) | ✏️ borrador | Now: recordatorio (+ preparar plantilla y beneficio) → hito: primeros recuperados · Next: mensaje de regreso con beneficio y tope 3 · Later: regreso sin beneficio, texto propio, alerta |
+| [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ✅ definido | 17 piezas: recordatorio (1 a 6), mensaje de regreso (7 a 12) e ideas sueltas (13 a 17). Aparte: los 23 que tocaron el botón y no reservaron |
+| [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | Must 6,5 d (38 % del alcance) · Should 8 · Could 2,5 · Won't 5,5 (estimación de Claude). El recordatorio es Must; el mensaje de regreso, Should |
+| [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | El recordatorio completo, con el plazo que elija Dani: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse |
+| [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: recordatorio (+ preparar plantilla y beneficio) → hito: primeros recuperados · Next: mensaje de regreso con beneficio y tope 3 · Later: regreso sin beneficio, texto propio, alerta |
 | [Backlog refinado](M5-Priorizacion/05-backlog.md) | ⬜ falta |  |
-| [Dependencias](M5-Priorizacion/06-dependencias.md) | ✏️ borrador | Código: el número de mensaje va antes que todo. Terceros: Meta aprueba la plantilla de regreso. Cliente: beneficio, días y tope. Datos: ver si el límite de antigüedad está cargado en prod |
+| [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: el número de mensaje va antes que todo. Terceros: Meta aprueba la plantilla de regreso. Cliente: beneficio, días y tope. Datos: ver si el límite de antigüedad está cargado en prod |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✏️ borrador | Claude: Now 6,5 d · Next 8 · Later 2,5. Falta la de Juan; con la mitad, el Now daría unos 3,25 días |
 
-### M6 · Definición · 0 %
+### M6 · Definición · 50 % · **acá estamos**
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [PRD: contexto](M6-Definicion/01-prd-contexto.md) | ⬜ falta |  |
-| [Alcance](M6-Definicion/02-alcance.md) | ⬜ falta |  |
-| [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ⬜ falta |  |
-| [User stories](M6-Definicion/04-user-stories.md) | ⬜ falta |  |
-| [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ⬜ falta |  |
-| [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ⬜ falta |  |
-| [Blueprint](M6-Definicion/07-blueprint.md) | ⬜ falta |  |
-| [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ⬜ falta |  |
+| [PRD: contexto](M6-Definicion/01-prd-contexto.md) | ✏️ borrador | 319 clientes recibieron el aviso, no volvieron y el sistema no los busca más; se suman unos 50–65 por mes. Usuario: Dani. KR1 0 → 30 recuperados, KR2 0 → 90 % |
+| [Alcance](M6-Definicion/02-alcance.md) | ✏️ borrador | El recordatorio completo: T1 + US1 a US5 (regla, ajuste, primera tanda, textos claros y resultados por mensaje) |
+| [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ✏️ borrador | Fuera: mensaje de regreso con beneficio (tramo siguiente), texto propio, alertas, editar textos, más de un recordatorio, mail, ROI y la reserva |
+| [User stories](M6-Definicion/04-user-stories.md) | ✏️ borrador | 5 historias de Dani: que salga solo, elegir el plazo, que salga de a poco, entender quién recibe y ver qué trajo cada mensaje. T1 es tarea |
+| [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✏️ borrador | Criterios de US1 a US5 con casos borde: volvió por otro servicio, reservó y canceló, varios servicios, plazo menor al mínimo, tope lleno, mes sin recordatorios |
+| [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ✏️ borrador | 0 duplicados · 0 mensajes a excluidos · un solo máximo diario para los dos mensajes · lista < 2 s · apagado corta el próximo envío · resultados viejos sin cambios · solo quien hoy entra a Campañas |
+| [Blueprint](M6-Definicion/07-blueprint.md) | ✏️ borrador | A) Dani ve a cuántos les toca → elige el plazo → prende · B) cada día: ¿volvió? → ¿excluido? → ¿hay lugar? → sale el recordatorio · C) resultados por mensaje |
+| [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✏️ borrador | Ninguna frena la construcción. Antes de prenderlo: Dani confirma el plazo; Juan mira el límite de antigüedad y la calidad del número |
 
 ### M7 · Métricas · 0 %
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso

@@ -1,7 +1,7 @@
 ---
 concepto: moscow
 modulo: M5
-estado: borrador
+estado: ok
 resumen: "Must 6,5 d (38 % del alcance) · Should 8 · Could 2,5 · Won't 5,5 (estimación de Claude). El recordatorio es Must; el mensaje de regreso, Should"
 actualizado: 2026-12-18
 ---
@@ -41,7 +41,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

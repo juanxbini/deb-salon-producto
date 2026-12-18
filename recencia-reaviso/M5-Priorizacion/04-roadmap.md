@@ -1,7 +1,7 @@
 ---
 concepto: roadmap
 modulo: M5
-estado: borrador
+estado: ok
 resumen: "Now: recordatorio (+ preparar plantilla y beneficio) → hito: primeros recuperados · Next: mensaje de regreso con beneficio y tope 3 · Later: regreso sin beneficio, texto propio, alerta"
 actualizado: 2026-12-18
 ---
@@ -41,7 +41,7 @@ beneficio (Dani) ─→ 9 beneficio ─┼→ 8 regla → 10 tope → 11 n8n →
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

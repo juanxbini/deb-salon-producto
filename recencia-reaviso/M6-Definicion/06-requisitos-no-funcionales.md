@@ -1,8 +1,8 @@
 ---
 concepto: nfr
 modulo: M6
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "0 duplicados · 0 mensajes a excluidos · un solo máximo diario para los dos mensajes · lista < 2 s · apagado corta el próximo envío · resultados viejos sin cambios · solo quien hoy entra a Campañas"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,24 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+| Requisito | Medida |
+|---|---|
+| Sin duplicados | 0 clientes con dos recordatorios por la misma ausencia, aunque n8n reintente (lo garantiza la base) |
+| Exclusiones | 0 mensajes a alguien con baja, sin permiso o con turno |
+| Cuidado del número | Avisos y recordatorios comparten el mismo máximo diario |
+| Rendimiento | Calcular a quién le toca, en menos de 2 s con los datos de producción |
+| Apagado | Al apagarlo, el próximo envío diario ya no lleva recordatorios |
+| Histórico | Los resultados de octubre a diciembre dan lo mismo antes y después |
+| Acceso | Solo quien hoy puede entrar a Campañas; la empresa sale de la sesión |
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- Reglas del proyecto y mediciones de rendimiento de la campaña (tramo B).
+
 ## Preguntas abiertas
+
+- Ninguna.
