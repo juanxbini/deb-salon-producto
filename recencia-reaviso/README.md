@@ -6,8 +6,8 @@ modo: funcionalidad
 cursado_hasta: m8
 modulo_actual: m3
 actualizado: 2026-12-18
-artifact_slug: ""
-artifact_url: ""
+artifact_slug: "a0b9d841-d669-4736-9943-ae2810f99a55"
+artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 ---
 
 # Ya te toca volver: segundo aviso
@@ -17,7 +17,7 @@ artifact_url: ""
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**36 % definido** · mapa: `mapa.html`
+**36 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
