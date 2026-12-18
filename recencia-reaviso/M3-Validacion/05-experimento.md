@@ -2,7 +2,7 @@
 concepto: experimento
 modulo: M3
 estado: borrador
-resumen: "Propuesto: concierge con la plantilla aprobada de recencia a 100 trabados al azar; envío puntual, medición con SQL a los 14 días"
+resumen: "Elegido A: concierge con la plantilla aprobada de recencia a 100 trabados al azar; envío puntual, medición con SQL a los 14 días"
 actualizado: 2026-12-18
 ---
 
@@ -32,7 +32,7 @@ Experimento barato para probar S1 (quien vio el aviso y no volvió responde a un
 
 ## Decisión
 
-Pendiente del OK de Juan.
+**18 dic 2026, Juan: opción A.** Concierge con la plantilla actual a 100 trabados al azar. Pendiente: armar la lista (SQL), el envío (n8n) y la fecha.
 
 ## Evidencia
 
@@ -41,5 +41,7 @@ Pendiente del OK de Juan.
 
 ## Preguntas abiertas
 
-- ¿Quién hace el envío y cuándo? Juan, en n8n. Fecha a definir (evitar fiestas de fin de año, que pueden bajar las reservas).
+- **Fecha:** evitar las fiestas. Propuesta: primera semana hábil de enero (lunes 4 o martes 5 de enero de 2027); la medición cierra 14 días después.
+- **Exclusiones:** la lista tiene que respetar todas las de hoy (baja y turno próximo de cualquier ficha del mismo número, permiso, teléfono válido, vino hace poco, fallos, silencio por turno cancelado). Se saca el mismo día del envío, no antes.
+- **Mensajes reales a clientes:** es un envío en producción a nombre del salón; Juan lo corre con su OK explícito el día del envío.
 - El envío puntual no queda en `campania_envios`: la pantalla de Campañas no lo va a mostrar. Se mide solo con la SQL.

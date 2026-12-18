@@ -1,7 +1,7 @@
 ---
 concepto: umbral
 modulo: M3
-estado: borrador
+estado: ok
 resumen: "≥ 10 % de reservas a 14 días → seguir · 5–10 % → ajustar momento o motivo y repetir · < 5 % → pivotar · bajas > 4,2 % → frenar siempre"
 actualizado: 2026-12-18
 ---
@@ -28,7 +28,7 @@ Fijado **antes** de mandar nada (línea en la arena). Se mide sobre la tanda del
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026, antes de mandar nada.
 
 ## Evidencia
 

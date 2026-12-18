@@ -24,3 +24,4 @@
 - **2026-12-18:** alternativas aprobadas. Borrador de la propuesta de valor (último concepto del M2).
 - **2026-12-18:** M2 cerrado (propuesta de valor aprobada; problema raíz como riesgo aceptado). Arranca el M3: borradores de hipótesis de valor y supuesto más riesgoso (S1: quien ignoró un aviso responde a un segundo; sin datos → experimento).
 - **2026-12-18:** hipótesis y supuesto más riesgoso aprobados. Borradores del umbral (≥ 10 % seguir · 5–10 % ajustar · < 5 % pivotar · bajas > 4,2 % frenar) y del experimento (recomendado A: concierge con la plantilla actual a 100 trabados al azar).
+- **2026-12-18:** umbral aprobado antes de mandar nada. Experimento elegido: **A** (concierge con la plantilla actual a 100 trabados al azar). Fecha propuesta: primera semana hábil de enero.
