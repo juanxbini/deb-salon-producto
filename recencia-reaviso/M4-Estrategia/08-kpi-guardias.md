@@ -1,7 +1,7 @@
 ---
 concepto: kpi
 modulo: M4
-estado: borrador
+estado: ok
 resumen: "Bajas ≤ 4,2 % por mensaje · calidad del número en verde · máximo 3 mensajes por cliente · exclusiones intactas · costo dentro de USD 30–45 por mes"
 actualizado: 2026-12-18
 ---
@@ -27,7 +27,7 @@ Son alertas para revisar, no una regla que apaga la campaña sola.
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

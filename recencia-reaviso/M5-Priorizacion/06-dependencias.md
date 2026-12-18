@@ -1,8 +1,8 @@
 ---
 concepto: dependencias
 modulo: M5
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "Código: el número de mensaje va antes que todo. Terceros: Meta aprueba la plantilla de regreso. Cliente: beneficio, días y tope. Datos: ver si el límite de antigüedad está cargado en prod"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,25 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+| Tipo | Qué | Bloquea | Quién |
+|---|---|---|---|
+| Código | Guardar el número de mensaje (1) | Todo el recordatorio | Juan |
+| Producción | Migración nueva, probada antes en local y con backup | Salida del Now | Juan |
+| Datos | Si «No escribirle a quien no viene hace más de…» tiene un valor, puede dejar afuera a los trabados | Cuántos reciben el recordatorio | Juan lo mira en la pantalla |
+| Cliente | Confirmar los 2 meses y el tope de 3 | Prender el Now (no construirlo) | Dani |
+| Cliente | Beneficio del regreso | Next (9) | Dani |
+| Terceros | Aprobación de la plantilla de regreso | Next (8 y 11) | Meta |
+
+**Un solo beneficio activo a la vez.** Hoy el sistema no admite dos. Si el regreso usa el mismo de la lista vieja, no hay que tocar nada; si Dani quiere otro, se suma trabajo.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- `idx_beneficios_un_activo` (migración 023) y regla `visita_muy_antigua` en `ElegibilidadRecenciaService.ts`.
+
 ## Preguntas abiertas
+
+- Valor actual de `antiguedad_max_dias` en producción.

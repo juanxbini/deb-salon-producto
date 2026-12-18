@@ -1,7 +1,7 @@
 ---
 concepto: vision
 modulo: M4
-estado: borrador
+estado: ok
 resumen: "Que DEB Salón no pierda a ningún cliente sin haberlo vuelto a buscar, en el momento justo y con un motivo"
 actualizado: 2026-12-18
 ---
@@ -19,7 +19,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

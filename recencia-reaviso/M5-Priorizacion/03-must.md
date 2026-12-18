@@ -1,8 +1,8 @@
 ---
 concepto: must
 modulo: M5
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "El recordatorio de los 2 meses, completo: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,27 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+**El MVP es el recordatorio de los 2 meses, funcionando solo.**
+
+1. Guardar qué número de mensaje es cada envío (migración).
+2. Regla del recordatorio: a los 2 meses del aviso, uno solo, con las exclusiones de hoy.
+3. Repartir la primera tanda con el tope diario, sin frenar los avisos nuevos.
+4. Ajuste en la pantalla: prender el recordatorio y a los cuántos días.
+5. Textos claros: por qué alguien no recibe y qué es «Días mínimos entre dos avisos».
+6. Resultados por mensaje: enviados, reservas, bajas y recuperados por mes.
+
+- Usa la plantilla de «Ya te toca volver», que ya está aprobada.
+- Deja afuera a los mismos de hoy: bajas, sin permiso, con turno, problemas de envío.
+- Es el pedido de Dani: que vuelvan a ser elegibles, con un máximo.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- Pedido de Dani y escalera acordada el 18 dic 2026.
+
 ## Preguntas abiertas
+
+- Días exactos (propuesta: 60 desde el aviso): PRD, con el OK de Dani.

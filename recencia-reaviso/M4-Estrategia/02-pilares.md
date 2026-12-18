@@ -1,7 +1,7 @@
 ---
 concepto: pilares
 modulo: M4
-estado: borrador
+estado: ok
 resumen: "1) Sabe cuándo le toca a cada uno · 2) Cambia el mensaje según el tiempo sin volver · 3) Cuida al cliente y al número"
 actualizado: 2026-12-18
 ---
@@ -21,7 +21,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

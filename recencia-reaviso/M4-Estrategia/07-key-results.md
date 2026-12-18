@@ -1,7 +1,7 @@
 ---
 concepto: kr
 modulo: M4
-estado: borrador
+estado: ok
 resumen: "Q1 2027 · KR1: clientes recuperados, 0 → 30 · KR2: de los que cumplieron 2 meses sin volver, a cuántos se les volvió a escribir, 0 % → 90 %"
 actualizado: 2026-12-18
 ---
@@ -26,7 +26,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

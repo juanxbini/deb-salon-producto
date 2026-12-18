@@ -1,7 +1,7 @@
 ---
 concepto: objetivo
 modulo: M4
-estado: borrador
+estado: ok
 resumen: "Q1 2027: que nadie quede perdido después del primer aviso"
 actualizado: 2026-12-18
 ---
@@ -19,7 +19,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

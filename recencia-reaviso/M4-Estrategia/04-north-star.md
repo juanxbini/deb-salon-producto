@@ -1,7 +1,7 @@
 ---
 concepto: nsm
 modulo: M4
-estado: borrador
+estado: ok
 resumen: "Clientes recuperados por mes: reservan dentro de los 14 días del recordatorio o del mensaje de regreso · hoy 0"
 actualizado: 2026-12-18
 ---
@@ -25,7 +25,7 @@ Un cliente recuperado es quien no volvió con el primer aviso y **reserva dentro
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

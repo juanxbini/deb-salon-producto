@@ -1,7 +1,7 @@
 ---
 concepto: inputs
 modulo: M4
-estado: borrador
+estado: ok
 resumen: "Amplitud: a cuántos de los que les toca se les escribe (0) · profundidad: % que reserva (0; el primer aviso, 19,3 %) · frecuencia: mensajes por cliente (1) · eficiencia: bajas (2,1 % en el primero)"
 actualizado: 2026-12-18
 ---
@@ -24,7 +24,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

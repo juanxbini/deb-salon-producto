@@ -1,7 +1,7 @@
 ---
 concepto: boundaries
 modulo: M4
-estado: borrador
+estado: ok
 resumen: "No es para la lista vieja ni por mail · no son promos masivas · no es más de 3 mensajes · no arregla la reserva · no mide ROI"
 actualizado: 2026-12-18
 ---
@@ -23,7 +23,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 
