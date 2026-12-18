@@ -1,7 +1,7 @@
 ---
 concepto: alternativas
 modulo: M2
-estado: borrador
+estado: ok
 resumen: "No hacer nada (31 % vuelve solo) · repetir el mismo aviso (pedido) · win-back con beneficio · Dani escribe a mano · otros salones que insisten"
 actualizado: 2026-12-18
 ---
@@ -32,7 +32,7 @@ Qué hacen hoy (o podrían hacer) Dani y el cliente en lugar de esto.
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobadas por Juan el 18 dic 2026.
 
 ## Evidencia
 
