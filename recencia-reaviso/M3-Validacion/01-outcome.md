@@ -69,6 +69,8 @@ El nivel de producto no tiene un número de conversión. Se valida con Dani: que
 ## Preguntas abiertas
 
 - **Para Dani: «¿Para qué querés que vuelvan a entrar?»** ¿Le molesta que la campaña no respete lo que configuró, o le preocupa perder a esos clientes? La responde Dani (la lleva Juan). No bloquea seguir, pero puede cambiar cuál nivel es el principal.
+  - **Hipótesis de Juan (18 dic 2026, no es respuesta de Dani):** lo pide porque el freno «un solo aviso por visita» deja afuera a potenciales clientes que hace meses no vuelven. A esa gente la tendría que tocar el **win-back** (cliente perdido), que nunca se desarrolló: está en el roadmap de campañas (diseño §3.2, textos `winback_regreso` / `winback_simple`), postergado el 10 oct «para cuando se trabaje la base vieja», con la nota «definir cómo convive con recencia (mismo eje, excluyentes)».
+  - **Si se confirma:** pesa más el nivel de **negocio** (recuperar clientes perdidos) que el de control. Y Dani estaría usando recencia para tapar el hueco del win-back: un «ya te toca volver» a alguien que se fue hace meses puede rendir menos que un mensaje de regreso con beneficio (los beneficios ya existen desde C3). La solución pasa a tener **dos candidatas** que se comparan en Alternativas y Estrategia: reaviso de recencia con tope, o win-back sobre los ya avisados que no volvieron.
 - **Línea de base del primer aviso:** conversión en la ventana y tasa de BAJA. Sale de una consulta de solo lectura en prod que corre Juan. Bloquea fijar el número del nivel de negocio.
 - **Los ~300:** cuántos son de verdad, y hace cuánto se les avisó. Misma consulta.
 - **Texto de la pantalla:** que «Días mínimos entre dos avisos» diga lo que hace. Se puede arreglar aparte del segundo aviso. ¿Ahora o queda como pendiente?

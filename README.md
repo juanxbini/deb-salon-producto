@@ -71,3 +71,4 @@ Cada producto tiene su rama; `main` guarda la v1 para comparar.
 - [`mails-lista-vieja-v2`](https://github.com/juanxbini/deb-salon-producto/tree/mails-lista-vieja-v2): campañas de mails (v2).
 - [`reserva-desde-mail`](https://github.com/juanxbini/deb-salon-producto/tree/reserva-desde-mail): reserva desde el mail.
 - [`main`](https://github.com/juanxbini/deb-salon-producto/tree/main): v1 de las tandas.
+- [Ya te toca volver: segundo aviso](recencia-reaviso/README.md)
