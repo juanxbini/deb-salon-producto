@@ -12,7 +12,7 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** consulta de solo lectura en prod para la línea de base del primer aviso (conversión, bajas y cuántos son los ~300) → fijar el número del nivel de negocio y cerrar el gate del outcome. Después, el M1 (actores). **Para Dani:** «¿para qué querés que vuelvan a entrar?» (control de la campaña o recuperar clientes).
+**Próximo paso:** consulta de solo lectura en prod para la línea de base del primer aviso (conversión, bajas y cuántos son los ~300) → fijar el número del nivel de negocio y cerrar el gate del outcome. Después, el M1 (actores). 
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
@@ -47,7 +47,7 @@ artifact_url: ""
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Outcome](M3-Validacion/01-outcome.md) | ✏️ borrador | Principal (negocio, provisorio): vuelven los clientes ya avisados que siguen sin volver · al lado: Dani entiende y controla a quién se le vuelve a escribir |
+| [Outcome](M3-Validacion/01-outcome.md) | ✏️ borrador | Principal (negocio): vuelven los clientes ya avisados que siguen sin volver · al lado: Dani entiende y controla a quién se le vuelve a escribir |
 | [Hipótesis de valor](M3-Validacion/02-hipotesis.md) | ⬜ falta |  |
 | [Supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) | ⬜ falta |  |
 | [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ⬜ falta |  |

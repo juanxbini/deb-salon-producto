@@ -2,7 +2,7 @@
 concepto: outcome
 modulo: M3
 estado: borrador
-resumen: "Principal (negocio, provisorio): vuelven los clientes ya avisados que siguen sin volver · al lado: Dani entiende y controla a quién se le vuelve a escribir"
+resumen: "Principal (negocio): vuelven los clientes ya avisados que siguen sin volver · al lado: Dani entiende y controla a quién se le vuelve a escribir"
 actualizado: 2026-12-18
 ---
 
@@ -22,19 +22,18 @@ actualizado: 2026-12-18
 - El parámetro «Días mínimos entre dos avisos a la misma persona» (`cooldown_dias`, hoy 30) solo separa avisos de visitas o servicios distintos. Dani lo lee como «a los 30 días le llega otro», y eso no pasa: **la pantalla promete algo que la regla no hace.**
 - Las exclusiones que Dani quiere mantener ya andan por separado y no dependen de `ya_avisado`.
 
-**Pedido vs. outcome.** «Que vuelvan a ser elegibles» es una **solución** (output): se cumple el día del deploy, aunque no vuelva nadie. Para llegar al outcome, la pregunta es **para qué** lo quiere Dani. Hay dos lecturas, y las dos valen:
+**Pedido vs. outcome.** «Que vuelvan a ser elegibles» es una **solución** (output): se cumple el día del deploy, aunque no vuelva nadie. El **para qué** es que vuelvan clientes (Juan, 18 dic: no hace falta preguntárselo a Dani). El freno «un solo aviso por visita» deja afuera a clientes que hace meses no vuelven: hoy quedan perdidos para la campaña hasta que vuelvan solos.
 
-1. **Para que la campaña haga lo que él configuró.** Dani cargó un «tiempo mínimo desde el último aviso» y siente que el sistema no lo respeta. El usuario es **él**, y el problema es de control y confianza en la herramienta. (Lo mismo pasó en la lista vieja: el usuario terminó siendo el dueño que arma sus campañas.)
-2. **Para que vuelvan esos clientes.** Es el resultado de negocio: el cliente inactivo que no respondió al primer aviso hoy queda perdido para la campaña hasta que vuelva solo.
+**El hueco del win-back.** A esa gente la tendría que tocar el **win-back** (cliente perdido), que nunca se desarrolló: está en el roadmap de campañas (diseño §3.2, textos `winback_regreso` / `winback_simple`), postergado el 10 oct «para cuando se trabaje la base vieja», con la nota «definir cómo convive con recencia (mismo eje, excluyentes)». Dani está usando recencia para tapar ese hueco. Un «ya te toca volver» a alguien que se fue hace meses puede rendir menos que un mensaje de regreso con beneficio (los beneficios ya existen desde C3). Por eso la solución tiene **dos candidatas**, que se comparan en Alternativas y Estrategia: reaviso de recencia con tope, o win-back sobre los ya avisados que no volvieron.
+
+**El lado de Dani.** También hay un problema de control: Dani cargó un «tiempo mínimo desde el último aviso» y siente que el sistema no lo respeta. No es el outcome, pero se mira al lado.
 
 **Los dos niveles:**
 
 | Nivel | Outcome | Cómo se mide |
 |---|---|---|
-| **Negocio (principal, provisorio)** | **Vuelven los clientes que no respondieron al primer aviso y siguen sin volver** | % de clientes ya avisados una vez, sin volver, que reservan dentro de la ventana de atribución después de un nuevo contacto (reaviso de recencia o win-back) · turnos recuperados por mes |
+| **Negocio (principal)** | **Vuelven los clientes que no respondieron al primer aviso y siguen sin volver** | % de clientes ya avisados una vez, sin volver, que reservan dentro de la ventana de atribución después de un nuevo contacto (reaviso de recencia o win-back) · turnos recuperados por mes |
 | **Producto (al lado)** | **Dani entiende y controla a quién se le vuelve a escribir, y la campaña hace lo que él configuró** | Dani predice bien quién sale y quién no (lo que espera coincide con lo que ve en la vista previa) · deja de reportar «gente trabada» · ajusta él mismo el reaviso, sin pedirnos cambios |
-
-**Por qué el de negocio es el principal** (18 dic, provisorio): la hipótesis de Juan (ver Preguntas abiertas) es que el problema de fondo son clientes perdidos que ninguna campaña toca, no una pantalla confusa. Lo confirma Dani.
 
 **Por qué separarlos.**
 - El problema de Dani puede resolverse en buena parte con una pantalla que explique bien la regla y un control claro del tipo «volver a avisar a los X días, máximo N veces».
@@ -59,20 +58,16 @@ El nivel de producto no tiene un número de conversión. Se valida con Dani: que
 
 ## Decisión
 
-**18 dic 2026, Juan:** dos niveles. Primero quedó como principal el de producto (Dani entiende y controla el reaviso). Ese mismo día, con la hipótesis del hueco del win-back, Juan pasa a principal el de **negocio** (vuelven los ya avisados que siguen sin volver) y deja el de control al lado, con las guardias. Es **provisorio** hasta que Dani responda el «para qué». El outcome mide la vuelta, no el canal: sirve para comparar el reaviso de recencia con el win-back.
+**18 dic 2026, Juan:** el outcome es que **vuelvan clientes**: los ya avisados que siguen sin volver. El control de Dani se mira al lado, con las guardias. No se le pregunta a Dani el «para qué». El outcome mide la vuelta, no el canal: sirve para comparar el reaviso de recencia con el win-back. Falta el número.
 
 ## Evidencia
 
 - Código: un aviso por visita, `ya_avisado` por turno de origen (verificado el 18 dic 2026).
 - Spec de campañas, §2.3: «ya_avisado» con el texto que ve Dani; riesgo de calidad del número en Meta.
-- El pedido de Dani dice «cuando cumplan las condiciones **configuradas**»: apoya la lectura de control.
 - Unos 300 clientes con ese motivo: lo dice Dani, que lo vio en la pantalla. **No está verificado con datos todavía.**
 
 ## Preguntas abiertas
 
-- **Para Dani: «¿Para qué querés que vuelvan a entrar?»** ¿Le molesta que la campaña no respete lo que configuró, o le preocupa perder a esos clientes? La responde Dani (la lleva Juan). No bloquea seguir, pero puede cambiar cuál nivel es el principal.
-  - **Hipótesis de Juan (18 dic 2026, no es respuesta de Dani):** lo pide porque el freno «un solo aviso por visita» deja afuera a potenciales clientes que hace meses no vuelven. A esa gente la tendría que tocar el **win-back** (cliente perdido), que nunca se desarrolló: está en el roadmap de campañas (diseño §3.2, textos `winback_regreso` / `winback_simple`), postergado el 10 oct «para cuando se trabaje la base vieja», con la nota «definir cómo convive con recencia (mismo eje, excluyentes)».
-  - **Si se confirma:** pesa más el nivel de **negocio** (recuperar clientes perdidos) que el de control. Y Dani estaría usando recencia para tapar el hueco del win-back: un «ya te toca volver» a alguien que se fue hace meses puede rendir menos que un mensaje de regreso con beneficio (los beneficios ya existen desde C3). La solución pasa a tener **dos candidatas** que se comparan en Alternativas y Estrategia: reaviso de recencia con tope, o win-back sobre los ya avisados que no volvieron.
 - **Línea de base del primer aviso:** conversión en la ventana y tasa de BAJA. Sale de una consulta de solo lectura en prod que corre Juan. Bloquea fijar el número del nivel de negocio.
 - **Los ~300:** cuántos son de verdad, y hace cuánto se les avisó. Misma consulta.
 - **Texto de la pantalla:** que «Días mínimos entre dos avisos» diga lo que hace. Se puede arreglar aparte del segundo aviso. ¿Ahora o queda como pendiente?
