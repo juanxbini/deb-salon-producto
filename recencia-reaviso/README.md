@@ -12,12 +12,12 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan aprueba el PRD del recordatorio (M6). Después: blueprint en FigJam, refinamiento del backlog con la estimación de Juan, y M7 (métricas). El PDF para Dani queda en **borrador**: no se manda hasta que Juan lo diga.
+**Próximo paso:** Juan aprueba la [definición del mensaje de regreso](M6-Definicion/regreso/definicion.md) (borrador). El recordatorio ya está definido. Después: flujos en FigJam y M7 (métricas). La estimación y el orden de construcción se ven al pasar al desarrollo. El PDF para Dani queda en **borrador**: no se manda hasta que Juan lo diga.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**64 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
+**71 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -81,19 +81,19 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: el número de mensaje va antes que todo. Terceros: Meta aprueba la plantilla de regreso. Cliente: beneficio, días y tope. Datos: ver si el límite de antigüedad está cargado en prod |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✏️ borrador | Claude: Now 6,5 d · Next 8 · Later 2,5. Falta la de Juan; con la mitad, el Now daría unos 3,25 días |
 
-### M6 · Definición · 50 % · **acá estamos**
+### M6 · Definición · 100 % · **acá estamos**
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [PRD: contexto](M6-Definicion/01-prd-contexto.md) | ✏️ borrador | 319 clientes recibieron el aviso, no volvieron y el sistema no los busca más; se suman unos 50–65 por mes. Usuario: Dani. KR1 0 → 30 recuperados, KR2 0 → 90 % |
-| [Alcance](M6-Definicion/02-alcance.md) | ✏️ borrador | El recordatorio completo: T1 + US1 a US5 (regla, ajuste, primera tanda, textos claros y resultados por mensaje) |
-| [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ✏️ borrador | Fuera: mensaje de regreso con beneficio (tramo siguiente), texto propio, alertas, editar textos, más de un recordatorio, mail, ROI y la reserva |
-| [User stories](M6-Definicion/04-user-stories.md) | ✏️ borrador | 5 historias de Dani: que salga solo, elegir el plazo, que salga de a poco, entender quién recibe y ver qué trajo cada mensaje. T1 es tarea |
-| [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✏️ borrador | Criterios de US1 a US5 con casos borde: volvió por otro servicio, reservó y canceló, varios servicios, plazo menor al mínimo, tope lleno, mes sin recordatorios |
-| [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ✏️ borrador | 0 duplicados · 0 mensajes a excluidos · un solo máximo diario para los dos mensajes · lista < 2 s · apagado corta el próximo envío · resultados viejos sin cambios · solo quien hoy entra a Campañas |
-| [Blueprint](M6-Definicion/07-blueprint.md) | ✏️ borrador | A) Dani ve a cuántos les toca → elige el plazo → prende · B) cada día: ¿volvió? → ¿excluido? → ¿hay lugar? → sale el recordatorio · C) resultados por mensaje |
-| [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✏️ borrador | Ninguna frena la construcción. Antes de prenderlo: Dani confirma el plazo; Juan mira el límite de antigüedad y la calidad del número |
+| [PRD: contexto](M6-Definicion/01-prd-contexto.md) | ✅ definido | 319 clientes recibieron el aviso, no volvieron y el sistema no los busca más; se suman unos 50–65 por mes. Usuario: Dani. KR1 0 → 30 recuperados, KR2 0 → 90 % |
+| [Alcance](M6-Definicion/02-alcance.md) | ✅ definido | El recordatorio completo: T1 + US1 a US5 (regla, ajuste, primera tanda, textos claros y resultados por mensaje) |
+| [Fuera de alcance](M6-Definicion/03-fuera-de-alcance.md) | ✅ definido | Fuera: mensaje de regreso con beneficio (tramo siguiente), texto propio, alertas, editar textos, más de un recordatorio, mail, ROI y la reserva |
+| [User stories](M6-Definicion/04-user-stories.md) | ✅ definido | 5 historias de Dani: que salga solo, elegir el plazo, que salga de a poco, entender quién recibe y ver qué trajo cada mensaje. T1 es tarea |
+| [Criterios Gherkin](M6-Definicion/05-criterios-gherkin.md) | ✅ definido | Criterios de US1 a US5 con casos borde: volvió por otro servicio, reservó y canceló, varios servicios, plazo menor al mínimo, tope lleno, mes sin recordatorios |
+| [Requisitos no funcionales](M6-Definicion/06-requisitos-no-funcionales.md) | ✅ definido | 0 duplicados · 0 mensajes a excluidos · un solo máximo diario para los dos mensajes · lista < 2 s · apagado corta el próximo envío · resultados viejos sin cambios · solo quien hoy entra a Campañas |
+| [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | A) Dani ve a cuántos les toca → elige el plazo → prende · B) cada día: ¿volvió? → ¿excluido? → ¿hay lugar? → sale el recordatorio · C) resultados por mensaje |
+| [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | Ninguna frena la construcción. Antes de prenderlo: Dani confirma el plazo; Juan mira el límite de antigüedad y la calidad del número |
 
 ### M7 · Métricas · 0 %
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso

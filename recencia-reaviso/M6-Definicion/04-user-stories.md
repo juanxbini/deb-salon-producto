@@ -1,7 +1,7 @@
 ---
 concepto: stories
 modulo: M6
-estado: borrador
+estado: ok
 resumen: "5 historias de Dani: que salga solo, elegir el plazo, que salga de a poco, entender quién recibe y ver qué trajo cada mensaje. T1 es tarea"
 actualizado: 2026-12-18
 ---
@@ -29,7 +29,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026, para el recordatorio. El mensaje de regreso tiene su [definición aparte](regreso/definicion.md).
 
 ## Evidencia
 

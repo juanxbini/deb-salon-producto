@@ -1,7 +1,7 @@
 ---
 concepto: contexto
 modulo: M6
-estado: borrador
+estado: ok
 resumen: "319 clientes recibieron el aviso, no volvieron y el sistema no los busca más; se suman unos 50–65 por mes. Usuario: Dani. KR1 0 → 30 recuperados, KR2 0 → 90 %"
 actualizado: 2026-12-18
 ---
@@ -29,7 +29,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026, para el recordatorio. El mensaje de regreso tiene su [definición aparte](regreso/definicion.md).
 
 ## Evidencia
 

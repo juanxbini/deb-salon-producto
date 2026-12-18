@@ -1,7 +1,7 @@
 ---
 concepto: nfr
 modulo: M6
-estado: borrador
+estado: ok
 resumen: "0 duplicados · 0 mensajes a excluidos · un solo máximo diario para los dos mensajes · lista < 2 s · apagado corta el próximo envío · resultados viejos sin cambios · solo quien hoy entra a Campañas"
 actualizado: 2026-12-18
 ---
@@ -27,7 +27,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026, para el recordatorio. El mensaje de regreso tiene su [definición aparte](regreso/definicion.md).
 
 ## Evidencia
 

@@ -1,7 +1,7 @@
 ---
 concepto: blueprint
 modulo: M6
-estado: borrador
+estado: ok
 resumen: "A) Dani ve a cuántos les toca → elige el plazo → prende · B) cada día: ¿volvió? → ¿excluido? → ¿hay lugar? → sale el recordatorio · C) resultados por mensaje"
 actualizado: 2026-12-18
 ---
@@ -38,7 +38,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026, para el recordatorio. El mensaje de regreso tiene su [definición aparte](regreso/definicion.md).
 
 ## Evidencia
 

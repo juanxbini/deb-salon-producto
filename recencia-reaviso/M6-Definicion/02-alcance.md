@@ -1,7 +1,7 @@
 ---
 concepto: alcance
 modulo: M6
-estado: borrador
+estado: ok
 resumen: "El recordatorio completo: T1 + US1 a US5 (regla, ajuste, primera tanda, textos claros y resultados por mensaje)"
 actualizado: 2026-12-18
 ---
@@ -26,7 +26,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026, para el recordatorio. El mensaje de regreso tiene su [definición aparte](regreso/definicion.md).
 
 ## Evidencia
 

@@ -1,7 +1,7 @@
 ---
 concepto: gherkin
 modulo: M6
-estado: borrador
+estado: ok
 resumen: "Criterios de US1 a US5 con casos borde: volvió por otro servicio, reservó y canceló, varios servicios, plazo menor al mínimo, tope lleno, mes sin recordatorios"
 actualizado: 2026-12-18
 ---
@@ -55,7 +55,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026, para el recordatorio. El mensaje de regreso tiene su [definición aparte](regreso/definicion.md).
 
 ## Evidencia
 
