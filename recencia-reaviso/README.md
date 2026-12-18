@@ -47,7 +47,7 @@ artifact_url: ""
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Outcome](M3-Validacion/01-outcome.md) | ✏️ borrador | Producto: Dani entiende y controla a quién se le vuelve a avisar · negocio, al lado: vuelven los que no respondieron al primer aviso |
+| [Outcome](M3-Validacion/01-outcome.md) | ✏️ borrador | Principal (negocio, provisorio): vuelven los clientes ya avisados que siguen sin volver · al lado: Dani entiende y controla a quién se le vuelve a escribir |
 | [Hipótesis de valor](M3-Validacion/02-hipotesis.md) | ⬜ falta |  |
 | [Supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) | ⬜ falta |  |
 | [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ⬜ falta |  |

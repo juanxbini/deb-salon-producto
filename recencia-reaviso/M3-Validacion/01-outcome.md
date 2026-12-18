@@ -2,7 +2,7 @@
 concepto: outcome
 modulo: M3
 estado: borrador
-resumen: "Producto: Dani entiende y controla a quién se le vuelve a avisar · negocio, al lado: vuelven los que no respondieron al primer aviso"
+resumen: "Principal (negocio, provisorio): vuelven los clientes ya avisados que siguen sin volver · al lado: Dani entiende y controla a quién se le vuelve a escribir"
 actualizado: 2026-12-18
 ---
 
@@ -31,8 +31,10 @@ actualizado: 2026-12-18
 
 | Nivel | Outcome | Cómo se mide |
 |---|---|---|
-| **Producto (principal)** | **Dani entiende y controla a quién se le vuelve a avisar, y la campaña hace lo que él configuró** | Dani predice bien quién sale y quién no (lo que espera coincide con lo que ve en la vista previa) · deja de reportar «gente trabada» · ajusta él mismo el reaviso, sin pedirnos cambios |
-| **Negocio (al lado)** | **Vuelven los clientes que no respondieron al primer aviso** | % de clientes ya avisados una vez, sin volver, que reservan dentro de la ventana de atribución después del segundo aviso · turnos recuperados por mes |
+| **Negocio (principal, provisorio)** | **Vuelven los clientes que no respondieron al primer aviso y siguen sin volver** | % de clientes ya avisados una vez, sin volver, que reservan dentro de la ventana de atribución después de un nuevo contacto (reaviso de recencia o win-back) · turnos recuperados por mes |
+| **Producto (al lado)** | **Dani entiende y controla a quién se le vuelve a escribir, y la campaña hace lo que él configuró** | Dani predice bien quién sale y quién no (lo que espera coincide con lo que ve en la vista previa) · deja de reportar «gente trabada» · ajusta él mismo el reaviso, sin pedirnos cambios |
+
+**Por qué el de negocio es el principal** (18 dic, provisorio): la hipótesis de Juan (ver Preguntas abiertas) es que el problema de fondo son clientes perdidos que ninguna campaña toca, no una pantalla confusa. Lo confirma Dani.
 
 **Por qué separarlos.**
 - El problema de Dani puede resolverse en buena parte con una pantalla que explique bien la regla y un control claro del tipo «volver a avisar a los X días, máximo N veces».
@@ -57,7 +59,7 @@ El nivel de producto no tiene un número de conversión. Se valida con Dani: que
 
 ## Decisión
 
-**18 dic 2026, Juan:** dos niveles. El principal es el de producto (Dani entiende y controla el reaviso); el de negocio (vuelven los que no respondieron) se mira al lado, con las guardias. Falta confirmar con Dani cuál de las dos lecturas pesa más: ver Preguntas abiertas.
+**18 dic 2026, Juan:** dos niveles. Primero quedó como principal el de producto (Dani entiende y controla el reaviso). Ese mismo día, con la hipótesis del hueco del win-back, Juan pasa a principal el de **negocio** (vuelven los ya avisados que siguen sin volver) y deja el de control al lado, con las guardias. Es **provisorio** hasta que Dani responda el «para qué». El outcome mide la vuelta, no el canal: sirve para comparar el reaviso de recencia con el win-back.
 
 ## Evidencia
 
