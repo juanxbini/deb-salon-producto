@@ -1,7 +1,7 @@
 ---
 concepto: exito
 modulo: M2
-estado: borrador
+estado: ok
 resumen: "Dani: cada mes ve en la pantalla clientes recuperados por el escalón siguiente (~5–6 turnos), sin tocar nada y sin quejas · semilla de la North Star: clientes recuperados por mes"
 actualizado: 2026-12-18
 ---
@@ -29,7 +29,7 @@ El criterio de éxito es **cómo sabría Dani, con un número, que esto le funci
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026. **El ROI queda fuera** de este producto. Los recuperados se miden como la pantalla de Campañas (reserva dentro de los 14 días del contacto), sin grupo de control: puede contar a algunos que iban a volver igual (decisión de Juan).
 
 ## Evidencia
 
@@ -39,4 +39,4 @@ Pendiente del OK de Juan.
 
 ## Preguntas abiertas
 
-- ¿Dani necesita ver los recuperados en plata (turnos cobrados) o le alcanza con la cantidad de clientes? Hoy el informe de ROI se hace a mano (`backend/docs/roi-campanias.sql`).
+- Ninguna.

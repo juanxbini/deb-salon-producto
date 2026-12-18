@@ -20,7 +20,7 @@ Cada riesgo se escribe como algo que se puede medir.
 | # | Tipo | Riesgo (medible) | Cómo se mide | Peso |
 |---|---|---|---|---|
 | **R1** | Valor | **Los trabados reservan menos del 10 % a 14 días**, porque ya ignoraron un aviso | % de reservas a 14 días de una tanda de prueba | **Principal** |
-| R2 | Valor | **Crédito falso:** el nuevo contacto se lleva vueltas que iban a pasar igual (el 31 % de los que no reservan vuelve solo entre los 15 y los 90 días) | Grupo de control: una parte de los trabados no recibe nada, y se compara la vuelta | Alto |
+| R2 | Valor | **Crédito falso:** el nuevo contacto se lleva vueltas que iban a pasar igual (el 31 % de los que no reservan vuelve solo entre los 15 y los 90 días) | Grupo de control: una parte de los trabados no recibe nada, y se compara la vuelta | Alto · **aceptado** (Juan, 18 dic): se mide por atribución, como la pantalla, sin grupo de control |
 | R3 | Reputación | Las bajas superan el 4,2 %, o los bloqueos y reportes bajan la calidad del número y afectan los avisos de turno | Bajas a 14 días · calidad del número en WhatsApp Manager | Alto |
 | R4 | Técnico | Meta no entrega por su límite de mensajes de marketing por persona (quedan como fallidos sin ser un error nuestro) | % de fallidos del nuevo contacto contra el primer aviso | Medio |
 | R5 | Negocio | Costo | ~USD 0,06 por mensaje de marketing (508 mensajes ≈ USD 31 al 26 oct): los 319 de hoy ≈ USD 20 una vez, y después ~USD 3–4 por mes por los nuevos. Se paga con 1 o 2 turnos | Bajo |
