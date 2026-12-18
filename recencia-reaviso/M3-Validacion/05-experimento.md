@@ -1,8 +1,8 @@
 ---
 concepto: experimento
 modulo: M3
-estado: borrador
-resumen: "Reemplazado: lanzamiento por etapas con el mismo umbral (Juan, 18 dic); antes se había elegido A, concierge con la plantilla aprobada de recencia a 100 trabados al azar; envío puntual, medición con SQL a los 14 días"
+estado: ok
+resumen: "Sin prueba (Juan, 18 dic): se valida con los datos que ya existen y se construye; las opciones A, B y C quedan como registro"
 actualizado: 2026-12-18
 ---
 
@@ -32,12 +32,9 @@ Experimento barato para probar S1 (quien vio el aviso y no volvió responde a un
 
 ## Decisión
 
-**18 dic 2026, Juan: se saltea el experimento A** porque Dani quiere la funcionalidad andando. **El lanzamiento por etapas es la validación:**
-1. Recordatorio (recencia) con valores prudentes: un solo segundo contacto, a ≥ 60 días del primero, tope diario bajo.
-2. Se prende primero para la primera camada (319) y se mide a los 14 días con el [umbral](04-umbral.md) aprobado: ≥ 10 % sigue · 5–10 % ajusta · < 5 % se apaga · bajas > 4,2 % se apaga ya.
-3. **En paralelo** se prepara el win-back con beneficio para los avisados hace más de 60 días (~173 de los trabados, causa b): plantilla nueva en Meta y beneficio de Dani, desde ya.
+**18 dic 2026, Juan: no se hace ninguna prueba.** Ni el experimento A ni un lanzamiento con regla para apagar: Dani quiere la funcionalidad andando. Se valida con los **datos que ya existen** (línea de base, trabados por grupo y calibración del tilde) y se construye. El recordatorio se prende y queda andando; el win-back con beneficio se prepara en paralelo.
 
-Riesgo aceptado: se construye antes de saber si el segundo contacto rinde (S1). Antes se había elegido la opción A: Concierge con la plantilla actual a 100 trabados al azar. Pendiente: armar la lista (SQL), el envío (n8n) y la fecha.
+Las opciones de arriba quedan como registro de lo que se evaluó.
 
 ## Evidencia
 

@@ -17,7 +17,7 @@ artifact_url: ""
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**34 % definido** · mapa: `mapa.html`
+**36 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -42,7 +42,7 @@ artifact_url: ""
 | [Alternativas](M2-Problema/06-alternativas.md) | ✅ definido | No hacer nada (31 % vuelve solo) · repetir el mismo aviso (pedido) · win-back con beneficio · Dani escribe a mano · otros salones que insisten |
 | [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ✅ definido | Para Dani: el sistema vuelve a buscar solo a quien no respondió el primer aviso, con otro momento o un motivo según el tiempo que pasó, con tope; a diferencia de no hacer nada o repetir lo mismo |
 
-### M3 · Validación · 75 % · **acá estamos**
+### M3 · Validación · 92 % · **acá estamos**
 ¿Es real? ¿Lo resolvemos? → entrega: Veredicto
 
 | Concepto | Estado | Resumen |
@@ -50,9 +50,9 @@ artifact_url: ""
 | [Outcome](M3-Validacion/01-outcome.md) | ✅ definido | Vuelven los ya avisados que siguen sin volver: ≥ 10 % de reservas a 14 días del nuevo contacto, con ≤ 4,2 % de bajas · al lado, el control de Dani |
 | [Hipótesis de valor](M3-Validacion/02-hipotesis.md) | ✅ definido | Creemos que los ya avisados que no volvieron siguen siendo recuperables; con un segundo contacto según el tiempo, ≥ 10 % reserva en 14 días con ≤ 4,2 % de bajas |
 | [Supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) | ✅ definido | Que quien ya ignoró un aviso responda a un segundo: no hay ningún dato del sistema que lo muestre (nunca se le escribió dos veces a la misma persona por la misma visita) |
-| [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ✅ definido | ≥ 10 % de reservas a 14 días → seguir · 5–10 % → ajustar momento o motivo y repetir · < 5 % → pivotar · bajas > 4,2 % → frenar siempre |
-| [Experimento o datos](M3-Validacion/05-experimento.md) | ✏️ borrador | Reemplazado: lanzamiento por etapas con el mismo umbral (Juan, 18 dic); antes se había elegido A, concierge con la plantilla aprobada de recencia a 100 trabados al azar; envío puntual, medición con SQL a los 14 días |
-| [Veredicto](M3-Validacion/06-veredicto.md) | ⬜ falta |  |
+| [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ✅ definido | Objetivo de seguimiento: 10 % de reservas a 14 días y 4,2 % de bajas como máximo · ya no es una regla para construir o apagar |
+| [Experimento o datos](M3-Validacion/05-experimento.md) | ✅ definido | Sin prueba (Juan, 18 dic): se valida con los datos que ya existen y se construye; las opciones A, B y C quedan como registro |
+| [Veredicto](M3-Validacion/06-veredicto.md) | ⚠️ riesgo aceptado | Seguir, sin prueba previa: el problema está confirmado con datos; que respondan a un segundo contacto queda como riesgo aceptado |
 
 ### M4 · Estrategia · 0 %
 ¿Adónde vamos y cómo medimos? → entrega: La vara para medir
