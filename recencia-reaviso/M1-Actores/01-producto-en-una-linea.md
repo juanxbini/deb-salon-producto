@@ -17,7 +17,8 @@ actualizado: 2026-12-18
 
 **Propuesta:** un nuevo contacto, con tope, a los clientes que recibieron «Ya te toca volver», no reservaron y siguen sin volver, para que **1 de cada 10 vuelva a reservar** sin cansar a nadie ni poner en riesgo el número del salón.
 
-- **Para quién cambia algo:** para el cliente inactivo, que hoy no recibe nada más después del primer aviso (319 al 18 dic), y para Dani, que deja de ver gente trabada sin poder hacer nada.
+- **Para quién cambia algo:** para el cliente inactivo, que hoy no recibe nada más después del primer aviso (319 al 18 dic, y unos 50–65 nuevos por mes), y para Dani, que deja de ver gente trabada sin poder hacer nada.
+- **Es automático y continuo, no una tanda única:** el nuevo contacto sale solo a cada cliente que cumple la condición, mes a mes. Los 319 de hoy son la primera camada; después entran los que van quedando trabados.
 - **A propósito no dice cómo:** puede ser un segundo aviso de recencia o un win-back con beneficio. Eso se decide en Alternativas y Estrategia.
 
 ## Decisión

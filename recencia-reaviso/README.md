@@ -25,7 +25,7 @@ artifact_url: ""
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ✏️ borrador | Un nuevo contacto, con tope, a los clientes que ignoraron el primer «Ya te toca volver» y siguen sin volver, para recuperar 1 de cada 10 sin cansar a nadie |
-| [Actores](M1-Actores/02-actores.md) | ✏️ borrador | Dani usa, decide y paga · los 319 trabados reciben · Meta puede bloquear (calidad del número, tope de marketing) · los clientes con turno dependen del mismo número · profesionales atienden · Juan construye |
+| [Actores](M1-Actores/02-actores.md) | ✏️ borrador | Dani usa, decide y paga · los trabados reciben (319 hoy + ~50–65 por mes) · Meta puede bloquear (calidad del número, tope de marketing) · los clientes con turno dependen del mismo número · profesionales atienden · Juan construye |
 | [Poder × interés](M1-Actores/03-poder-interes.md) | ✏️ borrador | Gestionar de cerca: Dani · mantener satisfecho: Meta · monitorear con guardias: trabados y clientes con turno · informados: profesionales · Juan opera |
 | [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✏️ borrador | Principal: R1, los trabados convierten menos del 10 % porque ya ignoraron un aviso · además: crédito falso (31 % vuelve solo), bajas y calidad del número, tope de Meta, costo (bajo: ~USD 20 por tanda) |
 

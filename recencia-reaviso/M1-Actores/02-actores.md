@@ -2,7 +2,7 @@
 concepto: actores
 modulo: M1
 estado: borrador
-resumen: "Dani usa, decide y paga · los 319 trabados reciben · Meta puede bloquear (calidad del número, tope de marketing) · los clientes con turno dependen del mismo número · profesionales atienden · Juan construye"
+resumen: "Dani usa, decide y paga · los trabados reciben (319 hoy + ~50–65 por mes) · Meta puede bloquear (calidad del número, tope de marketing) · los clientes con turno dependen del mismo número · profesionales atienden · Juan construye"
 actualizado: 2026-12-18
 ---
 
@@ -20,7 +20,7 @@ Modo funcionalidad: los actores ya se conocen por las campañas en producción. 
 | Actor | Rol | Qué le importa | Poder sobre el resultado |
 |---|---|---|---|
 | **Dani** (dueño) | Usa, decide y paga (Meta) | Recuperar clientes; entender por qué alguien no recibe; no gastar de más | **Alto**: prende, apaga y configura la campaña |
-| **Clientes trabados** (319, ya avisados sin volver) | Reciben | No sentirse perseguidos; un motivo para volver | **Medio**: con BAJA, bloqueos o reportes bajan la calidad del número |
+| **Clientes trabados** (ya avisados sin volver: 319 hoy, ~50–65 nuevos por mes) | Reciben | No sentirse perseguidos; un motivo para volver | **Medio**: con BAJA, bloqueos o reportes bajan la calidad del número |
 | **Clientes con turno** (todos) | Terceros afectados | Que les lleguen la confirmación y el recordatorio | **Bajo**, pero el daño sería alto: si cae la calidad del número, fallan sus avisos |
 | **Meta (WhatsApp)** | Tercero que puede bloquear | Calidad del número; límite de mensajes de marketing por persona | **Alto**: puede pausar la plantilla, bajar el límite o no entregar mensajes |
 | **Profesionales** | Atienden los turnos recuperados | Agenda llena | **Bajo** |

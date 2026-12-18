@@ -23,7 +23,7 @@ Cada riesgo se escribe como algo que se puede medir.
 | R2 | Valor | **Crédito falso:** el nuevo contacto se lleva vueltas que iban a pasar igual (el 31 % de los que no reservan vuelve solo entre los 15 y los 90 días) | Grupo de control: una parte de los trabados no recibe nada, y se compara la vuelta | Alto |
 | R3 | Reputación | Las bajas superan el 4,2 %, o los bloqueos y reportes bajan la calidad del número y afectan los avisos de turno | Bajas a 14 días · calidad del número en WhatsApp Manager | Alto |
 | R4 | Técnico | Meta no entrega por su límite de mensajes de marketing por persona (quedan como fallidos sin ser un error nuestro) | % de fallidos del nuevo contacto contra el primer aviso | Medio |
-| R5 | Negocio | Costo | ~USD 0,06 por mensaje de marketing (508 mensajes ≈ USD 31 al 26 oct): los 319 de hoy ≈ USD 20. Se paga con 1 o 2 turnos | Bajo |
+| R5 | Negocio | Costo | ~USD 0,06 por mensaje de marketing (508 mensajes ≈ USD 31 al 26 oct): los 319 de hoy ≈ USD 20 una vez, y después ~USD 3–4 por mes por los nuevos. Se paga con 1 o 2 turnos | Bajo |
 | R6 | Producto | Choca con el win-back cuando se haga (el roadmap dice «mismo eje, excluyentes») | Que la regla de quién recibe qué quede definida en la Estrategia | Medio |
 
 **Riesgo principal como hipótesis:** «Si a los clientes ya avisados que siguen sin volver les escribimos de nuevo, al menos el 10 % reserva dentro de los 14 días, con no más del 4,2 % de bajas.» Se valida con una tanda de prueba **antes** de prenderlo para todos.

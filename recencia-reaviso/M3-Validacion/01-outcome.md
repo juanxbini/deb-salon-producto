@@ -42,7 +42,7 @@ actualizado: 2026-12-18
 **El número del nivel de negocio.** La vara se fijó antes de mirar los datos (línea en la arena): el nuevo contacto vale la pena si convierte **al menos la mitad** que el primer aviso y no rompe ninguna guardia. Con la línea de base (18 dic, ver Evidencia), queda **aprobado por Juan**:
 - **Outcome:** el nuevo contacto a clientes ya avisados que siguen sin volver logra **≥ 10 % de reservas a 14 días** (la mitad de 19,3 %).
 - **Guardia de bajas:** **≤ 4,2 % de BAJA a 14 días** (el doble de 2,1 %).
-- **En turnos:** sobre los 319 trabados de hoy, 10 % son unos **30 turnos recuperados**. El pozo crece cada mes con los que no responden al primer aviso (en dos meses y medio se juntaron 319).
+- **En turnos:** es un flujo, no una tanda. Sobre los 319 trabados de hoy (la primera camada), 10 % son unos **30 turnos recuperados**; después, con los ~50–65 que quedan trabados por mes, unos **5 o 6 turnos por mes**. El pozo crece cada mes con los que no responden al primer aviso (en dos meses y medio se juntaron 319).
 
 El nivel de producto no tiene un número de conversión. Se valida con Dani: que mire la vista previa y diga quién espera que salga, y que coincida.
 
@@ -81,6 +81,8 @@ El nivel de producto no tiene un número de conversión. Se valida con Dani: que
 | … volvieron entre 61 y 90 días | 10 |
 | … todavía no volvieron | 347 |
 | **Trabados** (avisados, sin volver, sin baja) | **319**: 49 avisados hace 0–30 días · 64 hace 31–60 · 206 hace 61–90 |
+
+- **Flujo mensual estimado:** los 206 de 61–90 días son la tanda de la apertura (5 oct, se vació la base acumulada). En régimen entran **~50–65 trabados nuevos por mes** (64 en el mes 31–60 y 49 en el último, que todavía pueden volver). Es una estimación con dos meses de datos.
 
 - **Lectura:**
   - El primer aviso funciona: 1 de cada 5 reserva, casi todos en la primera semana, con pocas bajas.
