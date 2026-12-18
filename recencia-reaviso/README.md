@@ -39,7 +39,7 @@ artifact_url: ""
 | [Problema raíz](M2-Problema/03-problema-raiz.md) | ⚠️ riesgo aceptado | DEB Salón no tiene un recorrido de recuperación según el tiempo sin volver: cada campaña hace un intento aislado y quien no responde queda perdido · riesgo aceptado (sin confirmar con Dani) |
 | [JTBD](M2-Problema/04-jtbd.md) | ✅ definido | Dani: cuando ve clientes que dejaron de venir y ya fueron avisados, quiere que el sistema los vuelva a buscar solo, con algo que los haga volver, para recuperar turnos sin cansarlos ni tener que acordarse |
 | [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ✅ definido | Dani: cada mes ve en la pantalla clientes recuperados por el escalón siguiente (~5–6 turnos), sin tocar nada y sin quejas · semilla de la North Star: clientes recuperados por mes |
-| [Alternativas](M2-Problema/06-alternativas.md) | ✏️ borrador | No hacer nada (31 % vuelve solo) · repetir el mismo aviso (pedido) · win-back con beneficio · mail con beneficio · Dani escribe a mano · otros salones que insisten |
+| [Alternativas](M2-Problema/06-alternativas.md) | ✏️ borrador | No hacer nada (31 % vuelve solo) · repetir el mismo aviso (pedido) · win-back con beneficio · Dani escribe a mano · otros salones que insisten |
 | [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ⬜ falta |  |
 
 ### M3 · Validación · 17 %

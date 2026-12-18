@@ -20,3 +20,4 @@
 - **2026-12-18:** porqué 5 aprobado y cadena cerrada. Problema raíz como **riesgo aceptado** (Juan): no hay un recorrido de recuperación según el tiempo sin volver; confirmación con Dani en M8. Borrador del JTBD (Dani y cliente inactivo).
 - **2026-12-18:** JTBD aprobados. Borrador del criterio de éxito: ~5–6 clientes recuperados por mes, visibles en la pantalla, sin tocar nada y sin quejas; semilla de la North Star: clientes recuperados por mes.
 - **2026-12-18:** criterio de éxito aprobado; el ROI queda fuera (Juan): recuperados por atribución a 14 días, como la pantalla, sin grupo de control (R2 aceptado). Borrador de alternativas: la más fuerte es no hacer nada.
+- **2026-12-18:** alternativas: se descarta el mail (Juan: el mail es solo para la lista vieja).
