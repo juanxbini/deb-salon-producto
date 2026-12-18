@@ -39,9 +39,10 @@ actualizado: 2026-12-18
 - El problema de Dani puede resolverse en buena parte con una pantalla que explique bien la regla y un control claro del tipo «volver a avisar a los X días, máximo N veces».
 - Pero si los datos muestran que el segundo aviso casi no trae a nadie, el nivel de negocio dice que **no conviene prenderlo para todos**, aunque la opción exista. En ese caso Dani igual gana: entiende por qué y decide con números.
 
-**El número del nivel de negocio.** Todavía no se fija. Sale de la **línea de base del primer aviso**: qué % de los avisados reservó en la ventana. La vara se fija antes de mirar los datos (línea en la arena):
-- el segundo aviso vale la pena si convierte **al menos la mitad** de lo que convierte el primero;
-- y no rompe ninguna guardia.
+**El número del nivel de negocio.** La vara se fijó antes de mirar los datos (línea en la arena): el nuevo contacto vale la pena si convierte **al menos la mitad** que el primer aviso y no rompe ninguna guardia. Con la línea de base (18 dic, ver Evidencia), queda **propuesto**:
+- **Outcome:** el nuevo contacto a clientes ya avisados que siguen sin volver logra **≥ 10 % de reservas a 14 días** (la mitad de 19,3 %).
+- **Guardia de bajas:** **≤ 4,2 % de BAJA a 14 días** (el doble de 2,1 %).
+- **En turnos:** sobre los 319 trabados de hoy, 10 % son unos **30 turnos recuperados**. El pozo crece cada mes con los que no responden al primer aviso (en dos meses y medio se juntaron 319).
 
 El nivel de producto no tiene un número de conversión. Se valida con Dani: que mire la vista previa y diga quién espera que salga, y que coincida.
 
@@ -64,11 +65,34 @@ El nivel de producto no tiene un número de conversión. Se valida con Dani: que
 
 - Código: un aviso por visita, `ya_avisado` por turno de origen (verificado el 18 dic 2026).
 - Spec de campañas, §2.3: «ya_avisado» con el texto que ve Dani; riesgo de calidad del número en Meta.
-- Unos 300 clientes con ese motivo: lo dice Dani, que lo vio en la pantalla. **No está verificado con datos todavía.**
+- Unos 300 clientes con ese motivo: lo dijo Dani. **Verificado: 319** (parte C de la consulta).
+- **Línea de base del primer aviso** ([consulta](consultas/linea-base-primer-aviso.sql), corrida por Juan en prod el 18 dic 2026; avisos del 1 oct al 17 dic):
+
+| Indicador | Valor |
+|---|---|
+| Avisos enviados / clientes distintos | 636 / 542 |
+| Avisos con la ventana de 14 días cerrada | 621 |
+| Reservaron dentro de los 14 días | 120 (**19,3 %**) |
+| Mediana de días hasta reservar | 5,2 |
+| Bajas por WhatsApp dentro de los 14 días | 13 (**2,1 %**) |
+| No reservaron en 14 días | 501 |
+| … volvieron entre 15 y 30 días | 78 |
+| … volvieron entre 31 y 60 días | 66 |
+| … volvieron entre 61 y 90 días | 10 |
+| … todavía no volvieron | 347 |
+| **Trabados** (avisados, sin volver, sin baja) | **319**: 49 avisados hace 0–30 días · 64 hace 31–60 · 206 hace 61–90 |
+
+- **Lectura:**
+  - El primer aviso funciona: 1 de cada 5 reserva, casi todos en la primera semana, con pocas bajas.
+  - **Mucha gente vuelve tarde y sola:** 154 de los 501 (31 %) volvieron entre los 15 y los 90 días. A los 60 días del aviso ya había vuelto el 42 % (264 de 621). Un segundo contacto a los 30 días se llevaría el crédito de turnos que igual iban a llegar.
+  - Después de los 60 días la vuelta casi se corta (10 entre 61 y 90). Ojo: está censurado, porque solo los avisos de octubre tuvieron tiempo de llegar a esa franja.
+  - **Los 206 avisados hace 61–90 días** son el núcleo del pedido de Dani: la tanda grande de la apertura (5 oct).
+  - No hay grupo de control: no se sabe cuántos de los 120 hubieran vuelto igual sin aviso.
+- **Riesgo a validar** (va al Supuesto más riesgoso): los trabados ya ignoraron un aviso, así que es probable que conviertan bastante menos que el 19,3 %. Que lleguen al 10 % no está asegurado.
+- Las cifras son aproximadas: van por ficha y no por teléfono, y C no aplica todas las reglas de la campaña.
 
 ## Preguntas abiertas
 
-- **Línea de base del primer aviso:** conversión en la ventana y tasa de BAJA. Sale de una consulta de solo lectura en prod que corre Juan: [consultas/linea-base-primer-aviso.sql](consultas/linea-base-primer-aviso.sql) (armada el 18 dic, sin probar en local: la DB estaba apagada). Bloquea fijar el número del nivel de negocio.
-- **Los ~300:** cuántos son de verdad, y hace cuánto se les avisó. Misma consulta.
+- **Cuándo escribir de nuevo:** los datos sugieren no antes de los 60 días del primer aviso, cuando la vuelta espontánea se corta. Es una pista para Estrategia o el PRD, no una decisión.
 - **Texto de la pantalla:** que «Días mínimos entre dos avisos» diga lo que hace. Se puede arreglar aparte del segundo aviso. ¿Ahora o queda como pendiente?
 - **¿El segundo aviso es la misma plantilla** o necesita otra (otro tono, un beneficio)? Lo decide Dani; puede requerir aprobación de Meta.
