@@ -22,3 +22,4 @@
 - **2026-12-18:** criterio de éxito aprobado; el ROI queda fuera (Juan): recuperados por atribución a 14 días, como la pantalla, sin grupo de control (R2 aceptado). Borrador de alternativas: la más fuerte es no hacer nada.
 - **2026-12-18:** alternativas: se descarta el mail (Juan: el mail es solo para la lista vieja).
 - **2026-12-18:** alternativas aprobadas. Borrador de la propuesta de valor (último concepto del M2).
+- **2026-12-18:** M2 cerrado (propuesta de valor aprobada; problema raíz como riesgo aceptado). Arranca el M3: borradores de hipótesis de valor y supuesto más riesgoso (S1: quien ignoró un aviso responde a un segundo; sin datos → experimento).

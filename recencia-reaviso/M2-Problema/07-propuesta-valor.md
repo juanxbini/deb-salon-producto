@@ -1,7 +1,7 @@
 ---
 concepto: pvd
 modulo: M2
-estado: borrador
+estado: ok
 resumen: "Para Dani: el sistema vuelve a buscar solo a quien no respondió el primer aviso, con otro momento o un motivo según el tiempo que pasó, con tope; a diferencia de no hacer nada o repetir lo mismo"
 actualizado: 2026-12-18
 ---
@@ -33,7 +33,7 @@ No define todavía **cuándo** (cuántos días), **cuántos** escalones ni **qu�
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobada por Juan el 18 dic 2026.
 
 ## Evidencia
 
