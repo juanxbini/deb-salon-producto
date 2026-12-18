@@ -4,7 +4,7 @@ una_linea: "Que «Ya te toca volver» pueda volver a avisarle, con tope, a quien
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m8
-modulo_actual: m6
+modulo_actual: m7
 actualizado: 2026-12-18
 artifact_slug: "a0b9d841-d669-4736-9943-ae2810f99a55"
 artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
@@ -12,12 +12,12 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan aprueba la [definición del mensaje de regreso](M6-Definicion/regreso/definicion.md) (borrador). El recordatorio ya está definido. Después: flujos en FigJam y M7 (métricas). La estimación y el orden de construcción se ven al pasar al desarrollo. El PDF para Dani queda en **borrador**: no se manda hasta que Juan lo diga.
+**Próximo paso:** Juan aprueba el M7 (métricas). Después, M8 (propuesta a Dani), donde se retoma el PDF, que sigue en **borrador**: no se manda hasta que Juan lo diga. Pendiente: flujos en FigJam y la estimación de Juan.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**71 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
+**77 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -81,7 +81,7 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: el número de mensaje va antes que todo. Terceros: Meta aprueba la plantilla de regreso. Cliente: beneficio, días y tope. Datos: ver si el límite de antigüedad está cargado en prod |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✏️ borrador | Claude: Now 6,5 d · Next 8 · Later 2,5. Falta la de Juan; con la mitad, el Now daría unos 3,25 días |
 
-### M6 · Definición · 100 % · **acá estamos**
+### M6 · Definición · 100 %
 ¿Qué se construye exactamente? → entrega: La spec para construir
 
 | Concepto | Estado | Resumen |
@@ -95,16 +95,16 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 | [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | A) Dani ve a cuántos les toca → elige el plazo → prende · B) cada día: ¿volvió? → ¿excluido? → ¿hay lugar? → sale el recordatorio · C) resultados por mensaje |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | Ninguna frena la construcción. Antes de prenderlo: Dani confirma el plazo; Juan mira el límite de antigüedad y la calidad del número |
 
-### M7 · Métricas · 0 %
+### M7 · Métricas · 50 % · **acá estamos**
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [AARRR](M7-Metricas/01-aarrr.md) | ⬜ falta |  |
-| [Funnel del producto](M7-Metricas/02-funnel.md) | ⬜ falta |  |
-| [Evento por paso](M7-Metricas/03-eventos.md) | ⬜ falta |  |
-| [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ⬜ falta |  |
-| [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ⬜ falta |  |
+| [AARRR](M7-Metricas/01-aarrr.md) | ✏️ borrador | Es un producto de retención: traer de vuelta a quien ya era cliente. Adquisición y referidos no aplican |
+| [Funnel del producto](M7-Metricas/02-funnel.md) | ✏️ borrador | Le toca → enviado → le llegó → tocó el botón → reservó (14 días) → vino. Uno por mensaje. Referencia: el primer aviso, 120 de 621 (19,3 %) |
+| [Evento por paso](M7-Metricas/03-eventos.md) | ✏️ borrador | Casi todo ya se registra. Faltan tres: qué mensaje fue, a cuál corresponde cada baja, y los beneficios que salieron por WhatsApp |
+| [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✏️ borrador | Hipótesis: lo ven y no tocan el botón (~86 % de los trabados). La causa sería de valor: falta un motivo. Se confirma con el primer mes |
+| [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✏️ borrador | No aplica: no busca clientes nuevos. El ciclo propio es que quien vuelve arranca de cero y recibe el próximo aviso a tiempo |
 
 ### M8 · Comunicación · 0 %
 ¿Cómo lo hacemos pasar? → entrega: La propuesta y el sí

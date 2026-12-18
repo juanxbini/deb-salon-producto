@@ -1,8 +1,8 @@
 ---
 concepto: loops
 modulo: M7
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "No aplica: no busca clientes nuevos. El ciclo propio es que quien vuelve arranca de cero y recibe el próximo aviso a tiempo"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,18 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+**Adquisición: no aplica.** El producto no busca clientes nuevos.
+
+**El ciclo propio:** el cliente vuelve → se registra la visita → le toca el próximo aviso → vuelve. Cada recuperado entra otra vez al ciclo normal sin que nadie haga nada.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- Regla «vuelve y empieza de cero» (M6).
+
 ## Preguntas abiertas
+
+- Ninguna.

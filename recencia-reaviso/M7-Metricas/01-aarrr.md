@@ -1,8 +1,8 @@
 ---
 concepto: aarrr
 modulo: M7
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "Es un producto de retención: traer de vuelta a quien ya era cliente. Adquisición y referidos no aplican"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,22 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+| Etapa | Acá significa | Cómo se mide |
+|---|---|---|
+| Adquisición | No aplica: ya son clientes | — |
+| Activación | Dani prende el mensaje y ve al primer recuperado | Recordatorio prendido y primer recuperado |
+| **Retención** | **El cliente que no venía, vuelve** | **Clientes recuperados por mes (North Star)** |
+| Ingresos | Lo que se regala en beneficios | Beneficios usados. No se calcula ROI |
+| Referidos | No aplica | — |
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- North Star y boundaries (M4).
+
 ## Preguntas abiertas
+
+- Ninguna.

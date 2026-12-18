@@ -1,5 +1,5 @@
 ---
-estado: borrador
+estado: ok
 resumen: "Mensaje de regreso con beneficio: sale una vez, si el recordatorio no alcanzó"
 actualizado: 2026-12-18
 ---
@@ -62,7 +62,7 @@ Regreso sin beneficio, distintos beneficios según la persona, y un cuarto mensa
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobada por Juan el 18 dic 2026: texto y reglas. Los plazos y el beneficio los define Dani.
 
 ## Evidencia
 
