@@ -12,7 +12,7 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan manda el PDF a Dani (aprobado, **sin mandar**). Con su respuesta a A y D arranca el desarrollo del recordatorio: **una semana** hasta la primera tanda (estimación de Juan). La A confirma el problema raíz.
+**Próximo paso:** esperar la respuesta de Dani a **A** (¿es este el problema?) y **D** (plazos y tope). PDF **enviado por WhatsApp el 18 dic 2026**. Con eso arranca el desarrollo del recordatorio: una semana hasta la primera tanda. B y C se ven después.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 

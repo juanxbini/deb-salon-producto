@@ -40,3 +40,4 @@
 - **2026-12-18:** Juan corrige el pedido B: el beneficio y su vigencia los carga Dani en la pantalla y el mensaje se completa solo. A Dani solo se le pregunta cada cuánto puede repetirse. PDF actualizado, con la nota sobre el corte de WhatsApp.
 - **2026-12-18:** Juan decide **un beneficio por campaña** (hoy hay uno solo activo para todo). Se suma la pieza 18 y la historia R5 al tramo del regreso: +1,5 d de Claude, Next pasa de 8 a 9,5. La lista vieja sigue con el suyo.
 - **2026-12-18:** Juan estima **una semana** hasta lanzar la primera tanda de recordatorios, desde que Dani confirme A y D.
+- **2026-12-18:** Juan le manda el PDF a Dani por WhatsApp y le pide los puntos A y D. El PDF suma el plazo: una semana después de ese OK empiezan a salir los recordatorios.
