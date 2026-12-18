@@ -1,8 +1,8 @@
 ---
 concepto: backlog
 modulo: M5
-estado: borrador
-resumen: "Recordatorio: T1 + US1 a US5 (6,5 d de Claude). Regreso: plantilla + R1 a R5 (9,5 d, sin R4). Falta la estimación de Juan"
+estado: ok
+resumen: "Recordatorio: T1 + US1 a US5 (6,5 d de Claude). Regreso: plantilla + R1 a R5 (9,5 d, sin R4). Juan: una semana para el recordatorio"
 actualizado: 2026-12-18
 ---
 
@@ -29,7 +29,7 @@ actualizado: 2026-12-18
 | 4 | US2 · Elijo cuándo | 1 | | US1 |
 | 5 | US4 · Entiendo quién recibe | 0,5 | | US1 |
 | 6 | US5 · Veo qué trajo cada uno | 1,5 | | T1 |
-| | **Total** | **6,5** | | |
+| | **Total** | **6,5** | **1 semana** | |
 
 ### Después · El mensaje de regreso
 
@@ -45,11 +45,11 @@ actualizado: 2026-12-18
 | 12 | R4 · Veo cuántos volvieron y cuántos beneficios se usaron | a estimar | | US5 · R3 |
 | | **Total** | **9,5, sin R4** | | |
 
-**Qué falta para la DoR:** la estimación de Juan en todas. R1 es grande: se divide antes de construirla. R4 no estaba en las piezas del M5.
+**Estimación:** Juan estimó el recordatorio completo, no historia por historia. **Falta** la del regreso. R1 es grande: se divide antes de construirla. R4 no estaba en las piezas del M5.
 
 ## Decisión
 
-Pendiente de la estimación de Juan.
+Juan, 18 dic 2026: una semana para el recordatorio completo.
 
 ## Evidencia
 
@@ -57,4 +57,4 @@ Pendiente de la estimación de Juan.
 
 ## Preguntas abiertas
 
-- Estimación de Juan.
+- Estimación del mensaje de regreso.

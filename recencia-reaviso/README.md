@@ -12,12 +12,12 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan manda el PDF a Dani cuando quiera (aprobado, **sin mandar**) y estima las historias del [backlog](M5-Priorizacion/05-backlog.md). La respuesta A de Dani confirma el problema raíz. Después: CSV para Jira y desarrollo.
+**Próximo paso:** Juan manda el PDF a Dani (aprobado, **sin mandar**). Con su respuesta a A y D arranca el desarrollo del recordatorio: **una semana** hasta la primera tanda (estimación de Juan). La A confirma el problema raíz.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**96 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
+**98 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -68,7 +68,7 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 | [Key Results (KR)](M4-Estrategia/07-key-results.md) | ✅ definido | Q1 2027 · KR1: clientes recuperados, 0 → 30 · KR2: de los que cumplieron 2 meses sin volver, a cuántos se les volvió a escribir, 0 % → 90 % |
 | [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✅ definido | Bajas ≤ 4,2 % por mensaje · calidad del número en verde · máximo 3 mensajes por cliente · exclusiones intactas · costo dentro de USD 30–45 por mes |
 
-### M5 · Priorización · 86 %
+### M5 · Priorización · 100 %
 ¿Qué va primero? → entrega: Must y su orden
 
 | Concepto | Estado | Resumen |
@@ -77,9 +77,9 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | Must 6,5 d (35 % del alcance) · Should 9,5 · Could 2,5 · Won't 5,5 (estimación de Claude). El recordatorio es Must; el mensaje de regreso, Should |
 | [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | El recordatorio completo, con el plazo que elija Dani: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse |
 | [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: recordatorio (+ preparar plantilla y beneficio) → hito: primeros recuperados · Next: mensaje de regreso con beneficio y tope 3 · Later: regreso sin beneficio, texto propio, alerta |
-| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✏️ borrador | Recordatorio: T1 + US1 a US5 (6,5 d de Claude). Regreso: plantilla + R1 a R5 (9,5 d, sin R4). Falta la estimación de Juan |
+| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✅ definido | Recordatorio: T1 + US1 a US5 (6,5 d de Claude). Regreso: plantilla + R1 a R5 (9,5 d, sin R4). Juan: una semana para el recordatorio |
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: el número de mensaje va antes que todo. Terceros: Meta aprueba la plantilla de regreso. Cliente: beneficio, días y tope. Datos: ver si el límite de antigüedad está cargado en prod |
-| [Estimación](M5-Priorizacion/07-estimacion.md) | ✏️ borrador | Claude: Now 6,5 d · Next 9,5 · Later 2,5. Falta la de Juan; con la mitad, el Now daría unos 3,25 días |
+| [Estimación](M5-Priorizacion/07-estimacion.md) | ✅ definido | Juan: una semana hasta lanzar la primera tanda de recordatorios. El mensaje de regreso se estima después (Claude: 9,5 d) |
 
 ### M6 · Definición · 100 %
 ¿Qué se construye exactamente? → entrega: La spec para construir
