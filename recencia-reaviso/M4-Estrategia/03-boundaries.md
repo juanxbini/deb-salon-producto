@@ -1,8 +1,8 @@
 ---
 concepto: boundaries
 modulo: M4
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "No es para la lista vieja ni por mail · no son promos masivas · no es más de 3 mensajes · no arregla la reserva · no mide ROI"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,20 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+- **No es por mail ni para la lista vieja:** eso es el producto de mails.
+- **No son promociones masivas:** solo le escribe a quien recibió el aviso y no volvió.
+- **No insiste sin límite:** como máximo 3 mensajes cada vez que alguien deja de venir (propuesta).
+- **No arregla la reserva:** los 23 que tocaron el botón y no reservaron se miran aparte.
+- **No mide ROI:** cuenta clientes que vuelven, como la pantalla de Campañas.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- Decisiones de Juan del 18 dic 2026 (mail y ROI afuera).
+
 ## Preguntas abiertas
+
+- Ninguna.

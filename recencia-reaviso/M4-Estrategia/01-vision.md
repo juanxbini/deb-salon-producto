@@ -1,8 +1,8 @@
 ---
 concepto: vision
 modulo: M4
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "Que DEB Salón no pierda a ningún cliente sin haberlo vuelto a buscar, en el momento justo y con un motivo"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,16 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+> **Que DEB Salón no pierda a ningún cliente sin haberlo vuelto a buscar**, en el momento justo y con un motivo para volver, sin que Dani tenga que acordarse.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- Problema raíz (M2): no hay un recorrido según el tiempo sin volver.
+
 ## Preguntas abiertas
+
+- Ninguna.

@@ -1,8 +1,8 @@
 ---
 concepto: objetivo
 modulo: M4
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "Q1 2027: que nadie quede perdido después del primer aviso"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,16 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+**Primer trimestre de 2027:** que ningún cliente de DEB Salón quede perdido después del primer aviso.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- Visión y North Star.
+
 ## Preguntas abiertas
+
+- Ninguna.
