@@ -1,7 +1,7 @@
 ---
 concepto: propuesta
 modulo: M8
-estado: borrador
+estado: ok
 resumen: "Un recorrido de 3 mensajes: aviso (ya funciona), recordatorio a los 2 meses, regreso con beneficio 30 días después. Se prende y queda andando solo"
 actualizado: 2026-12-18
 ---
@@ -30,7 +30,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

@@ -1,7 +1,7 @@
 ---
 concepto: negociacion
 modulo: M8
-estado: borrador
+estado: ok
 resumen: "Qué puede objetar Dani y cómo responder: antes de 2 meses, sin tope, garantía de resultado, descuento más grande"
 actualizado: 2026-12-18
 ---
@@ -27,7 +27,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

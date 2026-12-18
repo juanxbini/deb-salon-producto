@@ -42,7 +42,8 @@ Aprobado por Juan el 18 dic 2026, para el recordatorio. El mensaje de regreso ti
 
 ## Evidencia
 
-- Criterios Gherkin. El tablero de FigJam se dibuja cuando Juan apruebe el texto.
+- Criterios Gherkin. 
+- FigJam: https://www.figma.com/board/wPOiQJjpdDjLv9HsNmsNpP (A: Dani prende un mensaje · B: qué pasa cada día; incluyen el mensaje de regreso).
 
 ## Preguntas abiertas
 

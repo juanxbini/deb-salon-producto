@@ -1,7 +1,7 @@
 ---
 concepto: pedido_cliente
 modulo: M8
-estado: borrador
+estado: ok
 resumen: "A) confirmar el problema · B) qué beneficio y cuánto vale · C) aprobar el texto · D) los plazos y el tope de 3"
 actualizado: 2026-12-18
 ---
@@ -26,7 +26,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

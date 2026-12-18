@@ -12,12 +12,12 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan revisa el PDF actualizado y aprueba el M8. Se manda a Dani **solo cuando Juan lo diga**; su respuesta A confirma el problema raíz. Pendiente para cerrar el backlog: estimación de Juan y flujos en FigJam.
+**Próximo paso:** Juan manda el PDF a Dani cuando quiera (aprobado, **sin mandar**) y estima las historias del [backlog](M5-Priorizacion/05-backlog.md). La respuesta A de Dani confirma el problema raíz. Después: CSV para Jira y desarrollo.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**89 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
+**96 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -68,7 +68,7 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 | [Key Results (KR)](M4-Estrategia/07-key-results.md) | ✅ definido | Q1 2027 · KR1: clientes recuperados, 0 → 30 · KR2: de los que cumplieron 2 meses sin volver, a cuántos se les volvió a escribir, 0 % → 90 % |
 | [KPI / guardias](M4-Estrategia/08-kpi-guardias.md) | ✅ definido | Bajas ≤ 4,2 % por mensaje · calidad del número en verde · máximo 3 mensajes por cliente · exclusiones intactas · costo dentro de USD 30–45 por mes |
 
-### M5 · Priorización · 79 %
+### M5 · Priorización · 86 %
 ¿Qué va primero? → entrega: Must y su orden
 
 | Concepto | Estado | Resumen |
@@ -77,7 +77,7 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | Must 6,5 d (38 % del alcance) · Should 8 · Could 2,5 · Won't 5,5 (estimación de Claude). El recordatorio es Must; el mensaje de regreso, Should |
 | [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | El recordatorio completo, con el plazo que elija Dani: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse |
 | [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: recordatorio (+ preparar plantilla y beneficio) → hito: primeros recuperados · Next: mensaje de regreso con beneficio y tope 3 · Later: regreso sin beneficio, texto propio, alerta |
-| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ⬜ falta |  |
+| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✏️ borrador | Recordatorio: T1 + US1 a US5 (6,5 d de Claude). Regreso: plantilla + R1 a R4 (8 d, sin R4). Falta la estimación de Juan |
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: el número de mensaje va antes que todo. Terceros: Meta aprueba la plantilla de regreso. Cliente: beneficio, días y tope. Datos: ver si el límite de antigüedad está cargado en prod |
 | [Estimación](M5-Priorizacion/07-estimacion.md) | ✏️ borrador | Claude: Now 6,5 d · Next 8 · Later 2,5. Falta la de Juan; con la mitad, el Now daría unos 3,25 días |
 
@@ -106,13 +106,13 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 | [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✅ definido | Hipótesis: lo ven y no tocan el botón (~86 % de los trabados). La causa sería de valor: falta un motivo. Se confirma con el primer mes |
 | [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | No aplica: no busca clientes nuevos. El ciclo propio es que quien vuelve arranca de cero y recibe el próximo aviso a tiempo |
 
-### M8 · Comunicación · 50 % · **acá estamos**
+### M8 · Comunicación · 100 % · **acá estamos**
 ¿Cómo lo hacemos pasar? → entrega: La propuesta y el sí
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Storytelling](M8-Comunicacion/01-storytelling.md) | ✏️ borrador | Tenías razón → el aviso funciona con 1 de cada 5 → 319 lo recibieron y no volvieron → casi todos lo vieron → hace falta insistir bien, no más |
-| [Propuesta](M8-Comunicacion/02-propuesta.md) | ✏️ borrador | Un recorrido de 3 mensajes: aviso (ya funciona), recordatorio a los 2 meses, regreso con beneficio 30 días después. Se prende y queda andando solo |
-| [Pedido al cliente](M8-Comunicacion/03-pedido-al-cliente.md) | ✏️ borrador | A) confirmar el problema · B) qué beneficio y cuánto vale · C) aprobar el texto · D) los plazos y el tope de 3 |
-| [Negociación y expectativas](M8-Comunicacion/04-negociacion.md) | ✏️ borrador | Qué puede objetar Dani y cómo responder: antes de 2 meses, sin tope, garantía de resultado, descuento más grande |
+| [Storytelling](M8-Comunicacion/01-storytelling.md) | ✅ definido | Tenías razón → el aviso funciona con 1 de cada 5 → 319 lo recibieron y no volvieron → casi todos lo vieron → hace falta insistir bien, no más |
+| [Propuesta](M8-Comunicacion/02-propuesta.md) | ✅ definido | Un recorrido de 3 mensajes: aviso (ya funciona), recordatorio a los 2 meses, regreso con beneficio 30 días después. Se prende y queda andando solo |
+| [Pedido al cliente](M8-Comunicacion/03-pedido-al-cliente.md) | ✅ definido | A) confirmar el problema · B) qué beneficio y cuánto vale · C) aprobar el texto · D) los plazos y el tope de 3 |
+| [Negociación y expectativas](M8-Comunicacion/04-negociacion.md) | ✅ definido | Qué puede objetar Dani y cómo responder: antes de 2 meses, sin tope, garantía de resultado, descuento más grande |
 <!-- indice:fin -->

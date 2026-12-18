@@ -1,7 +1,7 @@
 ---
 concepto: historia
 modulo: M8
-estado: borrador
+estado: ok
 resumen: "Tenías razón → el aviso funciona con 1 de cada 5 → 319 lo recibieron y no volvieron → casi todos lo vieron → hace falta insistir bien, no más"
 actualizado: 2026-12-18
 ---
@@ -23,7 +23,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 
