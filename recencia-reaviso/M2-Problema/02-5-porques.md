@@ -2,7 +2,7 @@
 concepto: porques
 modulo: M2
 estado: borrador
-resumen: "En curso: porqué 1 (no hay campaña para el que se fue) · porqué 2 por grupo: no lo leyó, clic sin reserva, posterga, se fue (falta la consulta)"
+resumen: "En curso: porqué 1 (no hay campaña para el que se fue) · porqué 2 con datos: 42 % no lo leyó, 50 % lo leyó y no volvió (105 hace 61–90 días), 7 % clic sin reserva"
 actualizado: 2026-12-18
 ---
 
@@ -30,6 +30,23 @@ Se hace como diálogo, un porqué por vez. Cada respuesta se marca: **hipótesis
 | **3b. Lo leyó y se fue** | (b) el mensaje no le da un motivo · (c) se fue a otro lado, precio, mudanza | Hipótesis de Juan · encaja con los 206 avisados hace 61–90 días | Un motivo para volver (win-back con beneficio), o nada |
 
 3a y 3b no se distinguen con datos del sistema: los separa el **tiempo desde el aviso** (como aproximación, hasta 60 días posterga, después se fue) o la respuesta a un nuevo contacto.
+
+**Resultado** (consulta corrida por Juan en prod el 18 dic 2026; 319 trabados, coincide con la línea de base):
+
+| Grupo | 0–30 días | 31–60 | 61–90 | Total | % |
+|---|---|---|---|---|---|
+| 1. No lo leyó | 25 | 27 | 83 | **135** | **42 %** |
+| 2. Clic sin reserva | 3 | 2 | 18 | **23** | **7 %** |
+| 3. Lo leyó, sin clic | 21 | 35 | 105 | **161** | **50 %** |
+| … 3a posterga (aviso ≤ 60 días) | 21 | 35 | | 56 | 18 % |
+| … 3b se fue (aviso 61–90 días) | | | 105 | 105 | 33 % |
+
+**Lectura contra la línea en la arena:**
+- **Grupo 1 (42 %) cruza el 40 %, por poco.** Es un techo: incluye a quien tiene apagadas las confirmaciones de lectura. Aun así, una buena parte de los trabados probablemente **nunca vio el aviso**: para ellos un segundo envío es su primer aviso real. *(Dato.)*
+- **Grupo 2 (7 %) queda debajo del 10 %.** La fricción en la reserva no es la causa principal. Se anota como aparte, no se sigue en esta cadena. *(Dato.)*
+- **Grupo 3 (50 %) leyó y no hizo nada.** Es la mitad, y dentro de él pesa más 3b (105, avisados hace 61–90 días) que 3a (56). La separación 3a/3b es por tiempo, no por un dato del cliente. *(Hipótesis de Juan, con el tiempo como aproximación.)*
+
+**Respuesta al porqué 2:** no volvieron por dos causas de peso parecido: **no vieron el aviso** (hasta 42 %) o **lo vieron y no les alcanzó para volver** (50 %, la mayoría avisados hace más de 60 días). La fricción en la reserva es menor (7 %).
 
 **Línea en la arena** (fijada antes de correr la consulta):
 - Si el grupo 1 es **40 % o más** de los trabados, el primer problema es que el aviso no se ve, y un segundo envío igual vale como «primer aviso real».
