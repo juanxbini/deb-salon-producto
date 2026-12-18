@@ -1,7 +1,7 @@
 ---
 concepto: hipotesis
 modulo: M3
-estado: borrador
+estado: ok
 resumen: "Creemos que los ya avisados que no volvieron siguen siendo recuperables; con un segundo contacto según el tiempo, ≥ 10 % reserva en 14 días con ≤ 4,2 % de bajas"
 actualizado: 2026-12-18
 ---
@@ -25,7 +25,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

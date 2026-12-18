@@ -1,7 +1,7 @@
 ---
 concepto: supuesto
 modulo: M3
-estado: borrador
+estado: ok
 resumen: "Que quien ya ignoró un aviso responda a un segundo: no hay ningún dato del sistema que lo muestre (nunca se le escribió dos veces a la misma persona por la misma visita)"
 actualizado: 2026-12-18
 ---
@@ -30,7 +30,7 @@ Los supuestos de la hipótesis, de más a menos riesgoso:
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

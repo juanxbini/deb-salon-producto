@@ -1,8 +1,8 @@
 ---
 concepto: experimento
 modulo: M3
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "Propuesto: concierge con la plantilla aprobada de recencia a 100 trabados al azar; envío puntual, medición con SQL a los 14 días"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,31 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+Experimento barato para probar S1 (quien vio el aviso y no volvió responde a un segundo contacto) **antes de construir**.
+
+| Opción | Qué es | A favor | En contra |
+|---|---|---|---|
+| **A. Concierge con la plantilla actual** | Se le manda el mismo «Ya te toca volver» (plantilla ya aprobada por Meta) a **100 trabados al azar**, por única vez, a mano desde n8n con una lista sacada por SQL | Rápido (sin aprobación de Meta ni código en el sistema); prueba S1 directo; mide por antigüedad (≤ 60 y 61–90 días) | Prueba el recordatorio, no el motivo: si los de 61–90 rinden poco, no sabemos si un beneficio los hubiera traído |
+| B. Dos brazos | Recordatorio a los que postergan (≤ 60 días) y win-back con beneficio a los que se fueron (61–90) | Prueba S1 y S2 a la vez | Más lento: plantilla nueva en Meta y beneficio definido por Dani |
+| C. Dani escribe a mano | Desde el teléfono del salón, a unos 30 | Lo más barato en sistema | Otro tono y otro canal: no se compara con el automático; trabajo para Dani |
+
+**Recomendada: A.** Responde la pregunta que más pesa (S1) en días y sin construir. Si los de 61–90 días quedan abajo del umbral y los de ≤ 60 arriba, el siguiente experimento es B solo para ese tramo.
+
+**Cómo se haría A** (detalle a cerrar si se aprueba):
+1. SQL de solo lectura: lista de 100 trabados al azar con teléfono, nombre y servicio (las mismas variables de la plantilla), respetando todas las exclusiones de hoy.
+2. Envío puntual por la salida «Enviar WhatsApp» de n8n. Los textos son la plantilla aprobada; n8n no arma nada.
+3. A los 14 días, SQL de solo lectura: reservas y bajas de esa lista desde la fecha del envío.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- 319 trabados, ~86 % vio el aviso (18 dic).
+- Plantilla de recencia aprobada en Meta y en uso desde el 5 oct.
+
 ## Preguntas abiertas
+
+- ¿Quién hace el envío y cuándo? Juan, en n8n. Fecha a definir (evitar fiestas de fin de año, que pueden bajar las reservas).
+- El envío puntual no queda en `campania_envios`: la pantalla de Campañas no lo va a mostrar. Se mide solo con la SQL.
