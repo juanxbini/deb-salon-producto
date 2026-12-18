@@ -2,7 +2,7 @@
 concepto: piezas
 modulo: M5
 estado: ok
-resumen: "17 piezas: recordatorio (1 a 6), mensaje de regreso (7 a 12) e ideas sueltas (13 a 17). Aparte: los 23 que tocaron el botón y no reservaron"
+resumen: "18 piezas: recordatorio (1 a 6), mensaje de regreso (7 a 12 y 18) e ideas sueltas (13 a 17). Aparte: los 23 que tocaron el botón y no reservaron"
 actualizado: 2026-12-18
 ---
 
@@ -34,6 +34,7 @@ actualizado: 2026-12-18
 | 15 | Que Dani edite los textos de WhatsApp | Ninguno | Meta tiene que aprobar cada cambio |
 | 16 | Grupo de control y ROI | Ninguno | Queda afuera por boundary |
 | 17 | Más de 3 mensajes o pasos a medida | Ninguno | Contradice el tope |
+| 18 | Un beneficio por campaña: Dani elige cuál usa cada una | KR1 | Cambiar el beneficio del regreso también cambia el de los mails |
 
 **Aparte:** los 23 que tocaron el botón y no reservaron. Es un problema de la reserva, no de los avisos.
 

@@ -24,7 +24,7 @@ actualizado: 2026-12-18
 | Cliente | Beneficio del regreso | Next (9) | Dani |
 | Terceros | Aprobación de la plantilla de regreso | Next (8 y 11) | Meta |
 
-**Un solo beneficio activo a la vez.** Hoy el sistema no admite dos. Si el regreso usa el mismo de la lista vieja, no hay que tocar nada; si Dani quiere otro, se suma trabajo.
+**Un beneficio por campaña (Juan, 18 dic).** Hoy hay uno solo activo para todo, y los mails de la lista vieja lo usan. El cambio toca esa campaña: al salir, tiene que seguir con el mismo beneficio que ya usa.
 
 ## Decisión
 

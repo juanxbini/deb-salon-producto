@@ -2,7 +2,7 @@
 concepto: backlog
 modulo: M5
 estado: borrador
-resumen: "Recordatorio: T1 + US1 a US5 (6,5 d de Claude). Regreso: plantilla + R1 a R4 (8 d, sin R4). Falta la estimación de Juan"
+resumen: "Recordatorio: T1 + US1 a US5 (6,5 d de Claude). Regreso: plantilla + R1 a R5 (9,5 d, sin R4). Falta la estimación de Juan"
 actualizado: 2026-12-18
 ---
 
@@ -40,9 +40,10 @@ actualizado: 2026-12-18
 | 7 | Plantilla en Meta (tarea) | 0,5 | | Texto aprobado por Dani |
 | 8 | R1 · Sale solo, con el tope de 3 y su envío | 5 | | US1 · plantilla |
 | 9 | R2 · Elijo cuándo | incluido en R1 | | R1 |
-| 10 | R3 · Reservo y veo el beneficio | 2,5 | | R1 |
-| 11 | R4 · Veo cuántos volvieron y cuántos beneficios se usaron | a estimar | | US5 · R3 |
-| | **Total** | **8, sin R4** | | |
+| 10 | R5 · Elijo el beneficio de cada campaña | 1,5 | | — |
+| 11 | R3 · Reservo y veo el beneficio | 2,5 | | R1 · R5 |
+| 12 | R4 · Veo cuántos volvieron y cuántos beneficios se usaron | a estimar | | US5 · R3 |
+| | **Total** | **9,5, sin R4** | | |
 
 **Qué falta para la DoR:** la estimación de Juan en todas. R1 es grande: se divide antes de construirla. R4 no estaba en las piezas del M5.
 

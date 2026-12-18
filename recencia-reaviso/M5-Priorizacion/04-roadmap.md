@@ -21,7 +21,7 @@ En paralelo, sin código: escribir la plantilla de regreso (7) y acordar el bene
 
 🏁 **Hito:** primeros clientes recuperados. Da la línea base de la North Star.
 
-### Next · El mensaje de regreso (piezas 8 a 11)
+### Next · El mensaje de regreso (piezas 8 a 11 y 18)
 
 🏁 **Hito:** la escalera completa, de 3 mensajes como máximo.
 
@@ -36,7 +36,7 @@ La 13 se adelanta si el recordatorio queda por debajo del 10 % de reservas.
                                 └→ 6 resultados ────┘
                                          │
 7 plantilla (Meta) ──────────────┐       ↓
-beneficio (Dani) ─→ 9 beneficio ─┼→ 8 regla → 10 tope → 11 n8n → 🏁 escalera completa
+18 uno por campaña → 9 beneficio ┼→ 8 regla → 10 tope → 11 n8n → 🏁 escalera completa
 ```
 
 ## Decisión

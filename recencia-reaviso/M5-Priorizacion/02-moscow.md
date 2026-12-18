@@ -2,7 +2,7 @@
 concepto: moscow
 modulo: M5
 estado: ok
-resumen: "Must 6,5 d (38 % del alcance) · Should 8 · Could 2,5 · Won't 5,5 (estimación de Claude). El recordatorio es Must; el mensaje de regreso, Should"
+resumen: "Must 6,5 d (35 % del alcance) · Should 9,5 · Could 2,5 · Won't 5,5 (estimación de Claude). El recordatorio es Must; el mensaje de regreso, Should"
 actualizado: 2026-12-18
 ---
 
@@ -34,8 +34,9 @@ actualizado: 2026-12-18
 | 15 | Que Dani edite los textos de WhatsApp | 2 | Won't |
 | 16 | Grupo de control y ROI | 1,5 | Won't |
 | 17 | Más de 3 mensajes o pasos a medida | 2 | Won't |
+| 18 | Un beneficio por campaña: Dani elige cuál usa cada una | 1,5 | Should |
 
-**Totales:** Must 6,5 · Should 8 · Could 2,5 · Won't 5,5. El Must es el 38 % del alcance (sin contar Won't), dentro del límite de 60 %.
+**Totales:** Must 6,5 · Should 9,5 · Could 2,5 · Won't 5,5. El Must es el 35 % del alcance (sin contar Won't), dentro del límite de 60 %.
 
 **Por qué el regreso es Should y no Must:** nadie lo necesita hasta un tiempo después del recordatorio. Construirlo segundo no le saca nada a ningún cliente, y destraba primero a los 319. Sigue comprometido: su preparación (texto, Meta y beneficio) arranca ya, en paralelo.
 

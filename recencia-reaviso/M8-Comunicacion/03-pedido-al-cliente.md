@@ -18,7 +18,7 @@ actualizado: 2026-12-18
 | | Qué necesito de Dani | Propuesta | Frena |
 |---|---|---|---|
 | **A** | Confirmar que esto es lo que le preocupa | — | Arrancar |
-| **B** | Cada cuánto puede repetirse un beneficio. Qué beneficio es y cuántos días vale **no se pregunta**: lo carga y lo activa en Beneficios | No repetir antes de 6 meses | Prender el regreso, si no hay uno activo |
+| **B** | Cada cuánto puede repetirse un beneficio. Qué beneficio es y cuántos días vale **no se pregunta**: lo carga en Beneficios y elige cuál usa cada campaña | No repetir antes de 6 meses | Prender el regreso, si no eligió uno |
 | **C** | Aprobar el texto del mensaje de regreso | El que va en el PDF | Mandarlo a WhatsApp |
 | **D** | Los plazos y el tope | 2 meses, después 30 días, 3 mensajes como máximo | Prender el recordatorio |
 

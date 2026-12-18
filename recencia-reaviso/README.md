@@ -73,13 +73,13 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ✅ definido | 17 piezas: recordatorio (1 a 6), mensaje de regreso (7 a 12) e ideas sueltas (13 a 17). Aparte: los 23 que tocaron el botón y no reservaron |
-| [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | Must 6,5 d (38 % del alcance) · Should 8 · Could 2,5 · Won't 5,5 (estimación de Claude). El recordatorio es Must; el mensaje de regreso, Should |
+| [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ✅ definido | 18 piezas: recordatorio (1 a 6), mensaje de regreso (7 a 12 y 18) e ideas sueltas (13 a 17). Aparte: los 23 que tocaron el botón y no reservaron |
+| [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✅ definido | Must 6,5 d (35 % del alcance) · Should 9,5 · Could 2,5 · Won't 5,5 (estimación de Claude). El recordatorio es Must; el mensaje de regreso, Should |
 | [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✅ definido | El recordatorio completo, con el plazo que elija Dani: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse |
 | [Roadmap](M5-Priorizacion/04-roadmap.md) | ✅ definido | Now: recordatorio (+ preparar plantilla y beneficio) → hito: primeros recuperados · Next: mensaje de regreso con beneficio y tope 3 · Later: regreso sin beneficio, texto propio, alerta |
-| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✏️ borrador | Recordatorio: T1 + US1 a US5 (6,5 d de Claude). Regreso: plantilla + R1 a R4 (8 d, sin R4). Falta la estimación de Juan |
+| [Backlog refinado](M5-Priorizacion/05-backlog.md) | ✏️ borrador | Recordatorio: T1 + US1 a US5 (6,5 d de Claude). Regreso: plantilla + R1 a R5 (9,5 d, sin R4). Falta la estimación de Juan |
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✅ definido | Código: el número de mensaje va antes que todo. Terceros: Meta aprueba la plantilla de regreso. Cliente: beneficio, días y tope. Datos: ver si el límite de antigüedad está cargado en prod |
-| [Estimación](M5-Priorizacion/07-estimacion.md) | ✏️ borrador | Claude: Now 6,5 d · Next 8 · Later 2,5. Falta la de Juan; con la mitad, el Now daría unos 3,25 días |
+| [Estimación](M5-Priorizacion/07-estimacion.md) | ✏️ borrador | Claude: Now 6,5 d · Next 9,5 · Later 2,5. Falta la de Juan; con la mitad, el Now daría unos 3,25 días |
 
 ### M6 · Definición · 100 %
 ¿Qué se construye exactamente? → entrega: La spec para construir
