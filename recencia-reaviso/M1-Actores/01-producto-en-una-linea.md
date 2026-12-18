@@ -1,8 +1,8 @@
 ---
 concepto: linea
 modulo: M1
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "Un nuevo contacto, con tope, a los clientes que ignoraron el primer «Ya te toca volver» y siguen sin volver, para recuperar 1 de cada 10 sin cansar a nadie"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,21 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+**Propuesta:** un nuevo contacto, con tope, a los clientes que recibieron «Ya te toca volver», no reservaron y siguen sin volver, para que **1 de cada 10 vuelva a reservar** sin cansar a nadie ni poner en riesgo el número del salón.
+
+- **Para quién cambia algo:** para el cliente inactivo, que hoy no recibe nada más después del primer aviso (319 al 18 dic), y para Dani, que deja de ver gente trabada sin poder hacer nada.
+- **A propósito no dice cómo:** puede ser un segundo aviso de recencia o un win-back con beneficio. Eso se decide en Alternativas y Estrategia.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- Outcome aprobado (M3-Validacion/01-outcome.md): ≥ 10 % de reservas a 14 días, ≤ 4,2 % de bajas.
+- 319 trabados (consulta de la línea de base, 18 dic).
+
 ## Preguntas abiertas
+
+- Ninguna.
+

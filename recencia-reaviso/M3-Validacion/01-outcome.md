@@ -1,8 +1,8 @@
 ---
 concepto: outcome
 modulo: M3
-estado: borrador
-resumen: "Principal (negocio): vuelven los clientes ya avisados que siguen sin volver · al lado: Dani entiende y controla a quién se le vuelve a escribir"
+estado: ok
+resumen: "Vuelven los ya avisados que siguen sin volver: ≥ 10 % de reservas a 14 días del nuevo contacto, con ≤ 4,2 % de bajas · al lado, el control de Dani"
 actualizado: 2026-12-18
 ---
 
@@ -39,7 +39,7 @@ actualizado: 2026-12-18
 - El problema de Dani puede resolverse en buena parte con una pantalla que explique bien la regla y un control claro del tipo «volver a avisar a los X días, máximo N veces».
 - Pero si los datos muestran que el segundo aviso casi no trae a nadie, el nivel de negocio dice que **no conviene prenderlo para todos**, aunque la opción exista. En ese caso Dani igual gana: entiende por qué y decide con números.
 
-**El número del nivel de negocio.** La vara se fijó antes de mirar los datos (línea en la arena): el nuevo contacto vale la pena si convierte **al menos la mitad** que el primer aviso y no rompe ninguna guardia. Con la línea de base (18 dic, ver Evidencia), queda **propuesto**:
+**El número del nivel de negocio.** La vara se fijó antes de mirar los datos (línea en la arena): el nuevo contacto vale la pena si convierte **al menos la mitad** que el primer aviso y no rompe ninguna guardia. Con la línea de base (18 dic, ver Evidencia), queda **aprobado por Juan**:
 - **Outcome:** el nuevo contacto a clientes ya avisados que siguen sin volver logra **≥ 10 % de reservas a 14 días** (la mitad de 19,3 %).
 - **Guardia de bajas:** **≤ 4,2 % de BAJA a 14 días** (el doble de 2,1 %).
 - **En turnos:** sobre los 319 trabados de hoy, 10 % son unos **30 turnos recuperados**. El pozo crece cada mes con los que no responden al primer aviso (en dos meses y medio se juntaron 319).
@@ -59,7 +59,7 @@ El nivel de producto no tiene un número de conversión. Se valida con Dani: que
 
 ## Decisión
 
-**18 dic 2026, Juan:** el outcome es que **vuelvan clientes**: los ya avisados que siguen sin volver. El control de Dani se mira al lado, con las guardias. No se le pregunta a Dani el «para qué». El outcome mide la vuelta, no el canal: sirve para comparar el reaviso de recencia con el win-back. Falta el número.
+**18 dic 2026, Juan:** el outcome es que **vuelvan clientes**: los ya avisados que siguen sin volver. El control de Dani se mira al lado, con las guardias. No se le pregunta a Dani el «para qué». El outcome mide la vuelta, no el canal: sirve para comparar el reaviso de recencia con el win-back. **Número aprobado por Juan (18 dic):** ≥ 10 % de reservas a 14 días del nuevo contacto, con ≤ 4,2 % de bajas. Gate del outcome cerrado.
 
 ## Evidencia
 

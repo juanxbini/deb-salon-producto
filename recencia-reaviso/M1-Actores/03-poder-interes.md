@@ -1,8 +1,8 @@
 ---
 concepto: mendelow
 modulo: M1
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "Gestionar de cerca: Dani · mantener satisfecho: Meta · monitorear con guardias: trabados y clientes con turno · informados: profesionales · Juan opera"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,24 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+| Cuadrante | Actor | Qué se hace |
+|---|---|---|
+| **Gestionar de cerca** (poder alto, interés alto) | Dani | Decide el tope y el momento; ve los números del nuevo contacto en la pantalla |
+| **Mantener satisfecho** (poder alto, interés bajo) | Meta | No disparar bajas ni reportes: tope por persona, tandas chicas, mirar la calidad del número |
+| **Monitorear** (poder medio o bajo) | Clientes trabados · clientes con turno | Las guardias del outcome: ≤ 4,2 % de bajas y calidad del número en verde |
+| **Mantener informado** (interés medio, poder bajo) | Profesionales | Nada especial: los turnos entran como siempre |
+
+Juan no entra en la matriz: es quien construye y opera.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- Sale de la tabla de [Actores](02-actores.md).
+
 ## Preguntas abiertas
+
+- Ninguna.
+

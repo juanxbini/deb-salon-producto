@@ -4,7 +4,7 @@ una_linea: "Que «Ya te toca volver» pueda volver a avisarle, con tope, a quien
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m8
-modulo_actual: m3
+modulo_actual: m1
 actualizado: 2026-12-18
 artifact_slug: ""
 artifact_url: ""
@@ -12,22 +12,22 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan corre en prod [la consulta de la línea de base](M3-Validacion/consultas/linea-base-primer-aviso.sql) (solo lectura) para la línea de base del primer aviso (conversión, bajas y cuántos son los ~300) → fijar el número del nivel de negocio y cerrar el gate del outcome. Después, el M1 (actores). 
+**Próximo paso:** Juan aprueba el M1 (actores y riesgos). Después, M2 (problema y oportunidad).
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**1 % definido** · mapa: `mapa.html`
+**8 % definido** · mapa: `mapa.html`
 
-### M1 · Actores · 0 %
+### M1 · Actores · 50 % · **acá estamos**
 ¿Quiénes están en juego? → entrega: Actores y riesgos
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ⬜ falta |  |
-| [Actores](M1-Actores/02-actores.md) | ⬜ falta |  |
-| [Poder × interés](M1-Actores/03-poder-interes.md) | ⬜ falta |  |
-| [Riesgos de entrada](M1-Actores/04-riesgos.md) | ⬜ falta |  |
+| [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ✏️ borrador | Un nuevo contacto, con tope, a los clientes que ignoraron el primer «Ya te toca volver» y siguen sin volver, para recuperar 1 de cada 10 sin cansar a nadie |
+| [Actores](M1-Actores/02-actores.md) | ✏️ borrador | Dani usa, decide y paga · los 319 trabados reciben · Meta puede bloquear (calidad del número, tope de marketing) · los clientes con turno dependen del mismo número · profesionales atienden · Juan construye |
+| [Poder × interés](M1-Actores/03-poder-interes.md) | ✏️ borrador | Gestionar de cerca: Dani · mantener satisfecho: Meta · monitorear con guardias: trabados y clientes con turno · informados: profesionales · Juan opera |
+| [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✏️ borrador | Principal: R1, los trabados convierten menos del 10 % porque ya ignoraron un aviso · además: crédito falso (31 % vuelve solo), bajas y calidad del número, tope de Meta, costo (bajo: ~USD 20 por tanda) |
 
 ### M2 · Problema · 0 %
 ¿Qué problema vale resolver? → entrega: Problema raíz
@@ -42,12 +42,12 @@ artifact_url: ""
 | [Alternativas](M2-Problema/06-alternativas.md) | ⬜ falta |  |
 | [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ⬜ falta |  |
 
-### M3 · Validación · 8 % · **acá estamos**
+### M3 · Validación · 17 %
 ¿Es real? ¿Lo resolvemos? → entrega: Veredicto
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Outcome](M3-Validacion/01-outcome.md) | ✏️ borrador | Principal (negocio): vuelven los clientes ya avisados que siguen sin volver · al lado: Dani entiende y controla a quién se le vuelve a escribir |
+| [Outcome](M3-Validacion/01-outcome.md) | ✅ definido | Vuelven los ya avisados que siguen sin volver: ≥ 10 % de reservas a 14 días del nuevo contacto, con ≤ 4,2 % de bajas · al lado, el control de Dani |
 | [Hipótesis de valor](M3-Validacion/02-hipotesis.md) | ⬜ falta |  |
 | [Supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) | ⬜ falta |  |
 | [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ⬜ falta |  |
