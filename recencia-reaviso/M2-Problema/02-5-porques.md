@@ -2,7 +2,7 @@
 concepto: porques
 modulo: M2
 estado: borrador
-resumen: "En curso: porqué 1 respondido (hipótesis de Juan: no hay campaña para el que se fue hace meses)"
+resumen: "En curso: porqué 1 (no hay campaña para el que se fue) · porqué 2 por grupo: no lo leyó, clic sin reserva, posterga, se fue (falta la consulta)"
 actualizado: 2026-12-18
 ---
 
@@ -20,7 +20,20 @@ Se hace como diálogo, un porqué por vez. Cada respuesta se marca: **hipótesis
 **Pedido:** que los ya avisados vuelvan a ser elegibles para «Ya te toca volver».
 
 1. **¿Por qué lo pide Dani?** Porque el freno de un solo aviso por visita deja afuera a clientes que hace meses no vuelven, y ninguna campaña los toca: el win-back, que era para ellos, nunca se hizo. *(Hipótesis de Juan, 18 dic · respaldada por el dato: 319 trabados, 206 avisados hace 61–90 días.)*
-2. **¿Por qué esos clientes no volvieron después del primer aviso?** *(pendiente)*
+2. **¿Por qué esos clientes no volvieron después del primer aviso?** No hay una sola causa: se trabaja **por grupo** (Juan, 18 dic). Cada rama sigue sus propios porqués.
+
+| Grupo | Causa posible | Estado | Qué implicaría |
+|---|---|---|---|
+| **1. No lo leyó** | (d) No vio el mensaje | **Se mide** con [trabados-por-grupo.sql](../M3-Validacion/consultas/trabados-por-grupo.sql) | Repetir el mismo aviso tiene sentido: nunca lo recibió de verdad |
+| **2. Clic sin reserva** | Quiso volver y algo lo frenó (horario, profesional, el paso de reserva) | **Se mide** con la misma consulta | No es un problema de mensaje sino de reserva: va a otra rama |
+| **3a. Lo leyó y posterga** | (a) Mal momento, se olvidó | Hipótesis de Juan · la apoya el dato de que el 31 % vuelve solo más tarde | Un recordatorio más, sin beneficio |
+| **3b. Lo leyó y se fue** | (b) el mensaje no le da un motivo · (c) se fue a otro lado, precio, mudanza | Hipótesis de Juan · encaja con los 206 avisados hace 61–90 días | Un motivo para volver (win-back con beneficio), o nada |
+
+3a y 3b no se distinguen con datos del sistema: los separa el **tiempo desde el aviso** (como aproximación, hasta 60 días posterga, después se fue) o la respuesta a un nuevo contacto.
+
+**Línea en la arena** (fijada antes de correr la consulta):
+- Si el grupo 1 es **40 % o más** de los trabados, el primer problema es que el aviso no se ve, y un segundo envío igual vale como «primer aviso real».
+- Si el grupo 2 es **10 % o más**, hay una fricción en la reserva que se mira aparte.
 
 ## Decisión
 

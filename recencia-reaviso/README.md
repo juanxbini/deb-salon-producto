@@ -12,7 +12,7 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** M2, 5 porqués: porqué 2 (¿por qué no volvieron después del primer aviso?).
+**Próximo paso:** Juan corre [trabados-por-grupo.sql](M3-Validacion/consultas/trabados-por-grupo.sql) en prod (solo lectura) → cerrar el porqué 2 por grupo y seguir con el porqué 3.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
@@ -35,7 +35,7 @@ artifact_url: ""
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [Pedido = solución](M2-Problema/01-pedido-solucion.md) | ✅ definido | «Que vuelvan a ser elegibles, con un máximo de recordatorios» es una solución; el problema es que los que no responden al primer aviso quedan perdidos para la campaña |
-| [5 porqués](M2-Problema/02-5-porques.md) | ✏️ borrador | En curso: porqué 1 respondido (hipótesis de Juan: no hay campaña para el que se fue hace meses) |
+| [5 porqués](M2-Problema/02-5-porques.md) | ✏️ borrador | En curso: porqué 1 (no hay campaña para el que se fue) · porqué 2 por grupo: no lo leyó, clic sin reserva, posterga, se fue (falta la consulta) |
 | [Problema raíz](M2-Problema/03-problema-raiz.md) | ⬜ falta |  |
 | [JTBD](M2-Problema/04-jtbd.md) | ⬜ falta |  |
 | [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ⬜ falta |  |

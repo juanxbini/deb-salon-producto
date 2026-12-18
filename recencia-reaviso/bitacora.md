@@ -11,3 +11,4 @@
 - **2026-12-18:** outcome aprobado por Juan (≥ 10 % de reservas a 14 días, ≤ 4,2 % de bajas). Borrador del M1: producto en una línea, actores, poder × interés y riesgos; principal R1 (los trabados convierten menos del 10 %).
 - **2026-12-18:** aclaración de Juan: el producto es automático y continuo, no solo para los 319. Se suma el flujo estimado (~50–65 trabados nuevos por mes, ~5–6 turnos por mes al 10 %) en el outcome y el M1.
 - **2026-12-18:** M1 aprobado por Juan. Arranca el M2: pedido = solución escrito; 5 porqués en curso (porqué 1 con la hipótesis de Juan).
+- **2026-12-18:** porqué 2 por grupo (pedido de Juan): 1 no lo leyó y 2 clic sin reserva se miden con `trabados-por-grupo.sql`; 3a posterga y 3b se fue quedan como hipótesis. Umbrales fijados antes: grupo 1 ≥ 40 %, grupo 2 ≥ 10 %.
