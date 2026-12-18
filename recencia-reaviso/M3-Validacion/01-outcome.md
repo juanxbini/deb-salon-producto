@@ -68,7 +68,7 @@ El nivel de producto no tiene un número de conversión. Se valida con Dani: que
 
 ## Preguntas abiertas
 
-- **Línea de base del primer aviso:** conversión en la ventana y tasa de BAJA. Sale de una consulta de solo lectura en prod que corre Juan. Bloquea fijar el número del nivel de negocio.
+- **Línea de base del primer aviso:** conversión en la ventana y tasa de BAJA. Sale de una consulta de solo lectura en prod que corre Juan: [consultas/linea-base-primer-aviso.sql](consultas/linea-base-primer-aviso.sql) (armada el 18 dic, sin probar en local: la DB estaba apagada). Bloquea fijar el número del nivel de negocio.
 - **Los ~300:** cuántos son de verdad, y hace cuánto se les avisó. Misma consulta.
 - **Texto de la pantalla:** que «Días mínimos entre dos avisos» diga lo que hace. Se puede arreglar aparte del segundo aviso. ¿Ahora o queda como pendiente?
 - **¿El segundo aviso es la misma plantilla** o necesita otra (otro tono, un beneficio)? Lo decide Dani; puede requerir aprobación de Meta.

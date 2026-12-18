@@ -12,7 +12,7 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** consulta de solo lectura en prod para la línea de base del primer aviso (conversión, bajas y cuántos son los ~300) → fijar el número del nivel de negocio y cerrar el gate del outcome. Después, el M1 (actores). 
+**Próximo paso:** Juan corre en prod [la consulta de la línea de base](M3-Validacion/consultas/linea-base-primer-aviso.sql) (solo lectura) para la línea de base del primer aviso (conversión, bajas y cuántos son los ~300) → fijar el número del nivel de negocio y cerrar el gate del outcome. Después, el M1 (actores). 
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
