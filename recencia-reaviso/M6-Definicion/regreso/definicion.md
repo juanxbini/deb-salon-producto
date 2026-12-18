@@ -24,11 +24,12 @@ Recordar no alcanzó: hace falta **un motivo para volver**. Suma a la misma Nort
 
 ## Texto propuesto para WhatsApp
 
-> Hola {{1}}, ¿cómo andás? Hace un tiempo que no venís a DEB Salón y nos gustaría volver a verte. Reservá antes del {{2}} y tenés {{3}}. Elegí tu horario desde el botón 👇
+> Hola {{1}}, te extrañamos en DEB Salón. Reservá antes del {{2}} y tenés {{3}}. Elegí tu horario desde el botón 👇
 
 - {{1}} nombre · {{2}} último día para reservar · {{3}} el beneficio.
 - Pie: «Escribí BAJA para no recibir más mensajes». Botón: «Reservar turno».
-- Ejemplo: «Hola Ana, ¿cómo andás? Hace un tiempo que no venís a DEB Salón y nos gustaría volver a verte. Reservá antes del 15/02 y tenés 20 % en tu próximo servicio. Elegí tu horario desde el botón 👇»
+- Ejemplo: «Hola Ana, te extrañamos en DEB Salón. Reservá antes del 15/02 y tenés 20 % en tu próximo servicio. Elegí tu horario desde el botón 👇»
+- **Largo:** WhatsApp corta los mensajes de marketing a partir de unas 5 líneas («Leer más»). Este ocupa unas 4 y el beneficio queda antes del corte. El nombre del beneficio tiene que ser corto. Antes de prenderlo, se mira en un celular.
 
 ## Historias
 
@@ -62,7 +63,7 @@ Regreso sin beneficio, distintos beneficios según la persona, y un cuarto mensa
 
 ## Decisión
 
-Aprobada por Juan el 18 dic 2026: texto y reglas. Los plazos y el beneficio los define Dani.
+Aprobada por Juan el 18 dic 2026: texto y reglas. El texto se acortó el mismo día por el corte de WhatsApp. Los plazos y el beneficio los define Dani.
 
 ## Evidencia
 

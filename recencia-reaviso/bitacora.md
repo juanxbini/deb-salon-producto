@@ -36,3 +36,4 @@
 - **2026-12-18:** Juan aprueba el texto y las reglas del **mensaje de regreso** (M6 completo). Borrador del M7: un embudo por mensaje, sin «leído» porque no es confiable. Faltan registrar tres cosas: qué mensaje fue, a cuál corresponde cada baja y el beneficio por WhatsApp.
 - **2026-12-18:** Juan aprueba el **M7**. Borrador del M8 y PDF actualizado con lo definido: texto del mensaje de regreso, 30 días después del recordatorio y 6 meses entre beneficios. Sigue sin mandarse.
 - **2026-12-18:** Juan aprueba el **M8** y el PDF, que queda listo y sin mandar. Flujos dibujados en FigJam (https://www.figma.com/board/wPOiQJjpdDjLv9HsNmsNpP) y backlog ordenado. Faltan la estimación de Juan y la respuesta de Dani.
+- **2026-12-18:** Juan avisa que WhatsApp corta los mensajes largos. El texto del regreso pasa de 188 a 132 caracteres, con el beneficio antes del corte. Cambiado también en el PDF (sin mandar).
