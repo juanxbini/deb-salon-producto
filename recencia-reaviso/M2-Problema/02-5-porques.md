@@ -1,8 +1,8 @@
 ---
 concepto: porques
 modulo: M2
-estado: borrador
-resumen: "Porqués 1–4: no hay campaña para el que se fue · ~86 % vio el aviso y no volvió · postergan o no tienen motivo · el sistema da un solo intento, siempre igual · falta el 5"
+estado: ok
+resumen: "Elegible otra vez (pedido) ← nadie toca al que se fue ← 86 % vio el aviso y no volvió ← postergan o no tienen motivo ← un solo intento, siempre igual ← nunca se pensó el recorrido según el tiempo sin volver"
 actualizado: 2026-12-18
 ---
 
@@ -75,10 +75,15 @@ Se hace como diálogo, un porqué por vez. Cada respuesta se marca: **hipótesis
 4. **¿Por qué el sistema no les da otro momento ni un motivo?** Porque **le da a cada cliente un solo intento, siempre igual, sin importar cuánto tiempo pasó**. *(Dato: código y roadmap; aprobado por Juan, 18 dic.)*
    - Para (a): la regla es un aviso por visita, decidida en la spec original para cuidar el número de WhatsApp. No hay segundo intento.
    - Para (b): «Ya te toca volver» se diseñó como recordatorio, sin beneficio. La campaña con motivo para el cliente perdido era el win-back, postergada el 10 oct. Los beneficios existen (C3), pero solo los usa el mail a la lista vieja.
-5. **¿Por qué no hay un escalón siguiente?** *(pendiente)*
+5. **¿Por qué no hay un escalón siguiente?** Porque **nunca se pensó el recorrido completo del cliente a medida que pasa el tiempo sin volver**. *(Aprobado por Juan, 18 dic.)*
+   - Las campañas se diseñaron una por una, cada una con su regla de un solo intento. *(Dato: specs y roadmap.)*
+   - Cómo convive el win-back con recencia quedó como pregunta abierta en el roadmap. *(Dato.)*
+   - El escalón del tramo largo (win-back) quedó atado a la base vieja y se postergó el 10 oct; mientras, la base actual fue generando clientes perdidos. *(Dato.)*
+
+**Problema raíz:** ver [Problema raíz](03-problema-raiz.md).
 ## Decisión
 
-En curso.
+Cadena cerrada por Juan el 18 dic 2026. Porqués 2, 4 y 5 son datos; 1 y 3 son hipótesis de Juan. Nada está confirmado por Dani: el problema raíz queda como riesgo aceptado.
 
 ## Evidencia
 
