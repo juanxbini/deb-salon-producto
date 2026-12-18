@@ -1,7 +1,7 @@
 ---
 concepto: loops
 modulo: M7
-estado: borrador
+estado: ok
 resumen: "No aplica: no busca clientes nuevos. El ciclo propio es que quien vuelve arranca de cero y recibe el próximo aviso a tiempo"
 actualizado: 2026-12-18
 ---
@@ -21,7 +21,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

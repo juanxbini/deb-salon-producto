@@ -1,7 +1,7 @@
 ---
 concepto: eventos
 modulo: M7
-estado: borrador
+estado: ok
 resumen: "Casi todo ya se registra. Faltan tres: qué mensaje fue, a cuál corresponde cada baja, y los beneficios que salieron por WhatsApp"
 actualizado: 2026-12-18
 ---
@@ -34,7 +34,7 @@ Las dos primeras faltantes tienen que estar **antes de prender** el recordatorio
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

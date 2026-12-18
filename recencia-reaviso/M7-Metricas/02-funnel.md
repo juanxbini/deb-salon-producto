@@ -1,7 +1,7 @@
 ---
 concepto: funnel
 modulo: M7
-estado: borrador
+estado: ok
 resumen: "Le toca → enviado → le llegó → tocó el botón → reservó (14 días) → vino. Uno por mensaje. Referencia: el primer aviso, 120 de 621 (19,3 %)"
 actualizado: 2026-12-18
 ---
@@ -31,7 +31,7 @@ Un embudo por mensaje (aviso, recordatorio y regreso), cada paso comparado con e
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

@@ -1,8 +1,8 @@
 ---
 concepto: negociacion
 modulo: M8
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "Qué puede objetar Dani y cómo responder: antes de 2 meses, sin tope, garantía de resultado, descuento más grande"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,24 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+| Si Dani dice | Respuesta |
+|---|---|
+| «2 meses es mucho» | «Al mes es pronto: casi 2 de cada 10 vuelven solos después. El plazo lo elegís vos, con 30 días como mínimo.» |
+| «Que les llegue todos los meses» | «Es el mismo número que confirma los turnos. Si la gente lo bloquea, perdemos también eso. Por eso, 3 como máximo.» |
+| «¿Cuántos van a volver seguro?» | «Espero 1 de cada 10, pero no te lo puedo asegurar: nunca mandamos un segundo mensaje. Lo vas a ver en la pantalla.» |
+| «¿Y si doy el beneficio desde el principio?» | «Se lo estarías regalando a gente que vuelve sin descuento.» |
+| «Mandales a todos ya» | «Salen de a poco, con el máximo por día, para cuidar el número.» |
+
+**Se puede ceder:** los plazos, el beneficio y el texto. **No se cede:** el tope, las bajas y el resto de las exclusiones.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- Línea de base (M3) y guardias (M4).
+
 ## Preguntas abiertas
+
+- Ninguna.

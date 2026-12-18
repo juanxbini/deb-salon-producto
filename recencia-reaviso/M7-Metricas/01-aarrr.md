@@ -1,7 +1,7 @@
 ---
 concepto: aarrr
 modulo: M7
-estado: borrador
+estado: ok
 resumen: "Es un producto de retención: traer de vuelta a quien ya era cliente. Adquisición y referidos no aplican"
 actualizado: 2026-12-18
 ---
@@ -25,7 +25,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

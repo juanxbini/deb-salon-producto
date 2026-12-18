@@ -4,7 +4,7 @@ una_linea: "Que «Ya te toca volver» pueda volver a avisarle, con tope, a quien
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m8
-modulo_actual: m7
+modulo_actual: m8
 actualizado: 2026-12-18
 artifact_slug: "a0b9d841-d669-4736-9943-ae2810f99a55"
 artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
@@ -12,12 +12,12 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan aprueba el M7 (métricas). Después, M8 (propuesta a Dani), donde se retoma el PDF, que sigue en **borrador**: no se manda hasta que Juan lo diga. Pendiente: flujos en FigJam y la estimación de Juan.
+**Próximo paso:** Juan revisa el PDF actualizado y aprueba el M8. Se manda a Dani **solo cuando Juan lo diga**; su respuesta A confirma el problema raíz. Pendiente para cerrar el backlog: estimación de Juan y flujos en FigJam.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**77 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
+**89 % definido** · mapa: https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -95,24 +95,24 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 | [Blueprint](M6-Definicion/07-blueprint.md) | ✅ definido | A) Dani ve a cuántos les toca → elige el plazo → prende · B) cada día: ¿volvió? → ¿excluido? → ¿hay lugar? → sale el recordatorio · C) resultados por mensaje |
 | [Preguntas abiertas](M6-Definicion/08-preguntas-abiertas.md) | ✅ definido | Ninguna frena la construcción. Antes de prenderlo: Dani confirma el plazo; Juan mira el límite de antigüedad y la calidad del número |
 
-### M7 · Métricas · 50 % · **acá estamos**
+### M7 · Métricas · 100 %
 ¿Funciona? ¿Dónde se pierde la gente? → entrega: Qué evento mide cada paso
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [AARRR](M7-Metricas/01-aarrr.md) | ✏️ borrador | Es un producto de retención: traer de vuelta a quien ya era cliente. Adquisición y referidos no aplican |
-| [Funnel del producto](M7-Metricas/02-funnel.md) | ✏️ borrador | Le toca → enviado → le llegó → tocó el botón → reservó (14 días) → vino. Uno por mensaje. Referencia: el primer aviso, 120 de 621 (19,3 %) |
-| [Evento por paso](M7-Metricas/03-eventos.md) | ✏️ borrador | Casi todo ya se registra. Faltan tres: qué mensaje fue, a cuál corresponde cada baja, y los beneficios que salieron por WhatsApp |
-| [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✏️ borrador | Hipótesis: lo ven y no tocan el botón (~86 % de los trabados). La causa sería de valor: falta un motivo. Se confirma con el primer mes |
-| [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✏️ borrador | No aplica: no busca clientes nuevos. El ciclo propio es que quien vuelve arranca de cero y recibe el próximo aviso a tiempo |
+| [AARRR](M7-Metricas/01-aarrr.md) | ✅ definido | Es un producto de retención: traer de vuelta a quien ya era cliente. Adquisición y referidos no aplican |
+| [Funnel del producto](M7-Metricas/02-funnel.md) | ✅ definido | Le toca → enviado → le llegó → tocó el botón → reservó (14 días) → vino. Uno por mensaje. Referencia: el primer aviso, 120 de 621 (19,3 %) |
+| [Evento por paso](M7-Metricas/03-eventos.md) | ✅ definido | Casi todo ya se registra. Faltan tres: qué mensaje fue, a cuál corresponde cada baja, y los beneficios que salieron por WhatsApp |
+| [Cuello de botella](M7-Metricas/04-cuello-de-botella.md) | ✅ definido | Hipótesis: lo ven y no tocan el botón (~86 % de los trabados). La causa sería de valor: falta un motivo. Se confirma con el primer mes |
+| [Loops / adquisición](M7-Metricas/05-loops-adquisicion.md) | ✅ definido | No aplica: no busca clientes nuevos. El ciclo propio es que quien vuelve arranca de cero y recibe el próximo aviso a tiempo |
 
-### M8 · Comunicación · 0 %
+### M8 · Comunicación · 50 % · **acá estamos**
 ¿Cómo lo hacemos pasar? → entrega: La propuesta y el sí
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Storytelling](M8-Comunicacion/01-storytelling.md) | ⬜ falta |  |
-| [Propuesta](M8-Comunicacion/02-propuesta.md) | ⬜ falta |  |
-| [Pedido al cliente](M8-Comunicacion/03-pedido-al-cliente.md) | ⬜ falta |  |
-| [Negociación y expectativas](M8-Comunicacion/04-negociacion.md) | ⬜ falta |  |
+| [Storytelling](M8-Comunicacion/01-storytelling.md) | ✏️ borrador | Tenías razón → el aviso funciona con 1 de cada 5 → 319 lo recibieron y no volvieron → casi todos lo vieron → hace falta insistir bien, no más |
+| [Propuesta](M8-Comunicacion/02-propuesta.md) | ✏️ borrador | Un recorrido de 3 mensajes: aviso (ya funciona), recordatorio a los 2 meses, regreso con beneficio 30 días después. Se prende y queda andando solo |
+| [Pedido al cliente](M8-Comunicacion/03-pedido-al-cliente.md) | ✏️ borrador | A) confirmar el problema · B) qué beneficio y cuánto vale · C) aprobar el texto · D) los plazos y el tope de 3 |
+| [Negociación y expectativas](M8-Comunicacion/04-negociacion.md) | ✏️ borrador | Qué puede objetar Dani y cómo responder: antes de 2 meses, sin tope, garantía de resultado, descuento más grande |
 <!-- indice:fin -->

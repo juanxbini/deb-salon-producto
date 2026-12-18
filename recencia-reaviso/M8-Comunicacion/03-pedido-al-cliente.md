@@ -1,8 +1,8 @@
 ---
 concepto: pedido_cliente
 modulo: M8
-estado: falta
-resumen: ""
+estado: borrador
+resumen: "A) confirmar el problema · B) qué beneficio y cuánto vale · C) aprobar el texto · D) los plazos y el tope de 3"
 actualizado: 2026-12-18
 ---
 
@@ -15,8 +15,23 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
+| | Qué necesito de Dani | Propuesta | Frena |
+|---|---|---|---|
+| **A** | Confirmar que esto es lo que le preocupa | — | Arrancar |
+| **B** | Beneficio, cuántos días vale y cada cuánto se puede repetir | El que tenga cargado; no repetir antes de 6 meses | Prender el regreso |
+| **C** | Aprobar el texto del mensaje de regreso | El que va en el PDF | Mandarlo a WhatsApp |
+| **D** | Los plazos y el tope | 2 meses, después 30 días, 3 mensajes como máximo | Prender el recordatorio |
+
+**Si tiene poco tiempo:** A y D alcanzan para avanzar con el recordatorio.
+
 ## Decisión
+
+Pendiente del OK de Juan.
 
 ## Evidencia
 
+- [PDF de la propuesta](../../../doc/informes-reunion/2026-12-ya-te-toca-volver-segundo-aviso.pdf), página 7.
+
 ## Preguntas abiertas
+
+- Ninguna.

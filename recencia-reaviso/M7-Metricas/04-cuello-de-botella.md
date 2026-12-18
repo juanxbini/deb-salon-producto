@@ -1,7 +1,7 @@
 ---
 concepto: friccion
 modulo: M7
-estado: borrador
+estado: ok
 resumen: "Hipótesis: lo ven y no tocan el botón (~86 % de los trabados). La causa sería de valor: falta un motivo. Se confirma con el primer mes"
 actualizado: 2026-12-18
 ---
@@ -32,7 +32,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 
