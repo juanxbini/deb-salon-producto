@@ -42,11 +42,11 @@ Se hace como diálogo, un porqué por vez. Cada respuesta se marca: **hipótesis
 | … 3b se fue (aviso 61–90 días) | | | 105 | 105 | 33 % |
 
 **Lectura contra la línea en la arena:**
-- **Grupo 1 (42 %) cruza el 40 %, por poco.** Es un techo: incluye a quien tiene apagadas las confirmaciones de lectura. Aun así, una buena parte de los trabados probablemente **nunca vio el aviso**: para ellos un segundo envío es su primer aviso real. *(Dato.)*
+- **Grupo 1 (42 %) es relativo** (Juan, 18 dic): Meta cuenta como «no leído» a quien tiene apagado el tilde de leído, aunque lo haya visto. Así como está, el 42 % **no sirve para decidir**. Se calibra con [tilde-leido.sql](../M3-Validacion/consultas/tilde-leido.sql): entre los que seguro lo vieron (reservaron en 14 días o tocaron el botón), qué % figura sin «leído»; y en el grupo 1, cuántos ni siquiera lo recibieron (solo «enviado»). *(Dato pendiente de calibrar.)*
 - **Grupo 2 (7 %) queda debajo del 10 %.** La fricción en la reserva no es la causa principal. Se anota como aparte, no se sigue en esta cadena. *(Dato.)*
 - **Grupo 3 (50 %) leyó y no hizo nada.** Es la mitad, y dentro de él pesa más 3b (105, avisados hace 61–90 días) que 3a (56). La separación 3a/3b es por tiempo, no por un dato del cliente. *(Hipótesis de Juan, con el tiempo como aproximación.)*
 
-**Respuesta al porqué 2:** no volvieron por dos causas de peso parecido: **no vieron el aviso** (hasta 42 %) o **lo vieron y no les alcanzó para volver** (50 %, la mayoría avisados hace más de 60 días). La fricción en la reserva es menor (7 %).
+**Respuesta al porqué 2:** no volvieron porque **no vieron el aviso** (hasta 42 %, a calibrar) o porque **lo vieron y no les alcanzó para volver** (50 %, la mayoría avisados hace más de 60 días). La fricción en la reserva es menor (7 %).
 
 **Línea en la arena** (fijada antes de correr la consulta):
 - Si el grupo 1 es **40 % o más** de los trabados, el primer problema es que el aviso no se ve, y un segundo envío igual vale como «primer aviso real».

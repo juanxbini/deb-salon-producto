@@ -13,3 +13,4 @@
 - **2026-12-18:** M1 aprobado por Juan. Arranca el M2: pedido = solución escrito; 5 porqués en curso (porqué 1 con la hipótesis de Juan).
 - **2026-12-18:** porqué 2 por grupo (pedido de Juan): 1 no lo leyó y 2 clic sin reserva se miden con `trabados-por-grupo.sql`; 3a posterga y 3b se fue quedan como hipótesis. Umbrales fijados antes: grupo 1 ≥ 40 %, grupo 2 ≥ 10 %.
 - **2026-12-18:** trabados por grupo (prod): 135 no lo leyeron (42 %, techo), 23 clic sin reserva (7 %), 161 lo leyeron sin clic (50 %: 56 ≤ 60 días, 105 de 61–90). Grupo 1 cruza el 40 % por poco; grupo 2 queda debajo del 10 %. Porqué 2 contestado con datos.
+- **2026-12-18:** Juan marca que «no lo leyó» es relativo (tilde de leído apagado). Consulta de calibración `tilde-leido.sql`: % sin «leído» entre los que seguro lo vieron, y cuántos del grupo 1 ni siquiera lo recibieron.

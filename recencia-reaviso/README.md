@@ -12,7 +12,7 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** M2, 5 porqués: porqué 3 por grupo (empezar por el grupo 1, no lo leyó, o el 3b, lo leyó y se fue).
+**Próximo paso:** Juan corre [tilde-leido.sql](M3-Validacion/consultas/tilde-leido.sql) en prod → calibrar el grupo 1 y seguir con el porqué 3.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
