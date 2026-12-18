@@ -4,7 +4,7 @@ una_linea: "Que «Ya te toca volver» pueda volver a avisarle, con tope, a quien
 cliente: DEB Salón
 modo: funcionalidad
 cursado_hasta: m8
-modulo_actual: m1
+modulo_actual: m2
 actualizado: 2026-12-18
 artifact_slug: ""
 artifact_url: ""
@@ -12,30 +12,30 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan aprueba el M1 (actores y riesgos). Después, M2 (problema y oportunidad).
+**Próximo paso:** M2, 5 porqués: porqué 2 (¿por qué no volvieron después del primer aviso?).
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**8 % definido** · mapa: `mapa.html`
+**17 % definido** · mapa: `mapa.html`
 
-### M1 · Actores · 50 % · **acá estamos**
+### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ✏️ borrador | Un nuevo contacto, con tope, a los clientes que ignoraron el primer «Ya te toca volver» y siguen sin volver, para recuperar 1 de cada 10 sin cansar a nadie |
-| [Actores](M1-Actores/02-actores.md) | ✏️ borrador | Dani usa, decide y paga · los trabados reciben (319 hoy + ~50–65 por mes) · Meta puede bloquear (calidad del número, tope de marketing) · los clientes con turno dependen del mismo número · profesionales atienden · Juan construye |
-| [Poder × interés](M1-Actores/03-poder-interes.md) | ✏️ borrador | Gestionar de cerca: Dani · mantener satisfecho: Meta · monitorear con guardias: trabados y clientes con turno · informados: profesionales · Juan opera |
-| [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✏️ borrador | Principal: R1, los trabados convierten menos del 10 % porque ya ignoraron un aviso · además: crédito falso (31 % vuelve solo), bajas y calidad del número, tope de Meta, costo (bajo: ~USD 20 por tanda) |
+| [Producto en una línea](M1-Actores/01-producto-en-una-linea.md) | ✅ definido | Un nuevo contacto, con tope, a los clientes que ignoraron el primer «Ya te toca volver» y siguen sin volver, para recuperar 1 de cada 10 sin cansar a nadie |
+| [Actores](M1-Actores/02-actores.md) | ✅ definido | Dani usa, decide y paga · los trabados reciben (319 hoy + ~50–65 por mes) · Meta puede bloquear (calidad del número, tope de marketing) · los clientes con turno dependen del mismo número · profesionales atienden · Juan construye |
+| [Poder × interés](M1-Actores/03-poder-interes.md) | ✅ definido | Gestionar de cerca: Dani · mantener satisfecho: Meta · monitorear con guardias: trabados y clientes con turno · informados: profesionales · Juan opera |
+| [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✅ definido | Principal: R1, los trabados convierten menos del 10 % porque ya ignoraron un aviso · además: crédito falso (31 % vuelve solo), bajas y calidad del número, tope de Meta, costo (bajo: ~USD 20 por tanda) |
 
-### M2 · Problema · 0 %
+### M2 · Problema · 21 % · **acá estamos**
 ¿Qué problema vale resolver? → entrega: Problema raíz
 
 | Concepto | Estado | Resumen |
 |---|---|---|
-| [Pedido = solución](M2-Problema/01-pedido-solucion.md) | ⬜ falta |  |
-| [5 porqués](M2-Problema/02-5-porques.md) | ⬜ falta |  |
+| [Pedido = solución](M2-Problema/01-pedido-solucion.md) | ✅ definido | «Que vuelvan a ser elegibles, con un máximo de recordatorios» es una solución; el problema es que los que no responden al primer aviso quedan perdidos para la campaña |
+| [5 porqués](M2-Problema/02-5-porques.md) | ✏️ borrador | En curso: porqué 1 respondido (hipótesis de Juan: no hay campaña para el que se fue hace meses) |
 | [Problema raíz](M2-Problema/03-problema-raiz.md) | ⬜ falta |  |
 | [JTBD](M2-Problema/04-jtbd.md) | ⬜ falta |  |
 | [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ⬜ falta |  |

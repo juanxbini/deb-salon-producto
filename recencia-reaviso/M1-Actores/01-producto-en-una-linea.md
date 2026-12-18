@@ -1,7 +1,7 @@
 ---
 concepto: linea
 modulo: M1
-estado: borrador
+estado: ok
 resumen: "Un nuevo contacto, con tope, a los clientes que ignoraron el primer «Ya te toca volver» y siguen sin volver, para recuperar 1 de cada 10 sin cansar a nadie"
 actualizado: 2026-12-18
 ---
@@ -23,7 +23,7 @@ actualizado: 2026-12-18
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

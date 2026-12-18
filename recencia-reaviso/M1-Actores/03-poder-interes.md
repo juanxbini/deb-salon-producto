@@ -1,7 +1,7 @@
 ---
 concepto: mendelow
 modulo: M1
-estado: borrador
+estado: ok
 resumen: "Gestionar de cerca: Dani · mantener satisfecho: Meta · monitorear con guardias: trabados y clientes con turno · informados: profesionales · Juan opera"
 actualizado: 2026-12-18
 ---
@@ -26,7 +26,7 @@ Juan no entra en la matriz: es quien construye y opera.
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

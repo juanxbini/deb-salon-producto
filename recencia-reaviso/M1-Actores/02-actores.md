@@ -1,7 +1,7 @@
 ---
 concepto: actores
 modulo: M1
-estado: borrador
+estado: ok
 resumen: "Dani usa, decide y paga · los trabados reciben (319 hoy + ~50–65 por mes) · Meta puede bloquear (calidad del número, tope de marketing) · los clientes con turno dependen del mismo número · profesionales atienden · Juan construye"
 actualizado: 2026-12-18
 ---
@@ -30,7 +30,7 @@ n8n no es un actor: es la herramienta que hace el envío.
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

@@ -1,7 +1,7 @@
 ---
 concepto: riesgos
 modulo: M1
-estado: borrador
+estado: ok
 resumen: "Principal: R1, los trabados convierten menos del 10 % porque ya ignoraron un aviso · además: crédito falso (31 % vuelve solo), bajas y calidad del número, tope de Meta, costo (bajo: ~USD 20 por tanda)"
 actualizado: 2026-12-18
 ---
@@ -30,7 +30,7 @@ Cada riesgo se escribe como algo que se puede medir.
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobado por Juan el 18 dic 2026.
 
 ## Evidencia
 

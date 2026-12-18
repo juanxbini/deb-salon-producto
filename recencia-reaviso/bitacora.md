@@ -10,3 +10,4 @@
 - **2026-12-18:** línea de base corrida en prod por Juan: primer aviso 19,3 % de reservas a 14 días y 2,1 % de bajas; 31 % de los que no reservaron volvieron solos entre 15 y 90 días; **319 trabados** (206 avisados hace 61–90 días). Número propuesto: ≥ 10 % de reservas a 14 días con ≤ 4,2 % de bajas. Espera el OK de Juan.
 - **2026-12-18:** outcome aprobado por Juan (≥ 10 % de reservas a 14 días, ≤ 4,2 % de bajas). Borrador del M1: producto en una línea, actores, poder × interés y riesgos; principal R1 (los trabados convierten menos del 10 %).
 - **2026-12-18:** aclaración de Juan: el producto es automático y continuo, no solo para los 319. Se suma el flujo estimado (~50–65 trabados nuevos por mes, ~5–6 turnos por mes al 10 %) en el outcome y el M1.
+- **2026-12-18:** M1 aprobado por Juan. Arranca el M2: pedido = solución escrito; 5 porqués en curso (porqué 1 con la hipótesis de Juan).
