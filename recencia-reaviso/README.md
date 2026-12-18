@@ -12,7 +12,7 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** M4 (estrategia, versión corta): recordatorio primero + win-back en paralelo. **En paralelo, desde ya:** texto de la plantilla de win-back para Meta y pedido del beneficio a Dani. **Hito:** confirmar el problema raíz con Dani en la propuesta (M8).
+**Próximo paso:** Juan manda el PDF a Dani y espera A–D (A = confirmación del problema raíz). Mientras: M4 (estrategia, versión corta) y el texto del mensaje de regreso para Meta (prometido para la semana que viene).
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
