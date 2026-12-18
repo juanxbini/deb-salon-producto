@@ -12,7 +12,7 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** preparar el experimento A: SQL de la lista (100 trabados al azar con exclusiones) y el envío puntual por n8n; envío la primera semana hábil de enero, medición a los 14 días. **Hito:** confirmar el problema raíz con Dani en la propuesta (M8).
+**Próximo paso:** M4 (estrategia, versión corta): recordatorio primero + win-back en paralelo. **En paralelo, desde ya:** texto de la plantilla de win-back para Meta y pedido del beneficio a Dani. **Hito:** confirmar el problema raíz con Dani en la propuesta (M8).
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
@@ -51,7 +51,7 @@ artifact_url: ""
 | [Hipótesis de valor](M3-Validacion/02-hipotesis.md) | ✅ definido | Creemos que los ya avisados que no volvieron siguen siendo recuperables; con un segundo contacto según el tiempo, ≥ 10 % reserva en 14 días con ≤ 4,2 % de bajas |
 | [Supuesto más riesgoso](M3-Validacion/03-supuesto-riesgoso.md) | ✅ definido | Que quien ya ignoró un aviso responda a un segundo: no hay ningún dato del sistema que lo muestre (nunca se le escribió dos veces a la misma persona por la misma visita) |
 | [Umbral (antes de mirar)](M3-Validacion/04-umbral.md) | ✅ definido | ≥ 10 % de reservas a 14 días → seguir · 5–10 % → ajustar momento o motivo y repetir · < 5 % → pivotar · bajas > 4,2 % → frenar siempre |
-| [Experimento o datos](M3-Validacion/05-experimento.md) | ✏️ borrador | Elegido A: concierge con la plantilla aprobada de recencia a 100 trabados al azar; envío puntual, medición con SQL a los 14 días |
+| [Experimento o datos](M3-Validacion/05-experimento.md) | ✏️ borrador | Reemplazado: lanzamiento por etapas con el mismo umbral (Juan, 18 dic); antes se había elegido A, concierge con la plantilla aprobada de recencia a 100 trabados al azar; envío puntual, medición con SQL a los 14 días |
 | [Veredicto](M3-Validacion/06-veredicto.md) | ⬜ falta |  |
 
 ### M4 · Estrategia · 0 %

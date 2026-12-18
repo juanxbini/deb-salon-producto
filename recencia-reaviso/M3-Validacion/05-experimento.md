@@ -2,7 +2,7 @@
 concepto: experimento
 modulo: M3
 estado: borrador
-resumen: "Elegido A: concierge con la plantilla aprobada de recencia a 100 trabados al azar; envío puntual, medición con SQL a los 14 días"
+resumen: "Reemplazado: lanzamiento por etapas con el mismo umbral (Juan, 18 dic); antes se había elegido A, concierge con la plantilla aprobada de recencia a 100 trabados al azar; envío puntual, medición con SQL a los 14 días"
 actualizado: 2026-12-18
 ---
 
@@ -32,7 +32,12 @@ Experimento barato para probar S1 (quien vio el aviso y no volvió responde a un
 
 ## Decisión
 
-**18 dic 2026, Juan: opción A.** Concierge con la plantilla actual a 100 trabados al azar. Pendiente: armar la lista (SQL), el envío (n8n) y la fecha.
+**18 dic 2026, Juan: se saltea el experimento A** porque Dani quiere la funcionalidad andando. **El lanzamiento por etapas es la validación:**
+1. Recordatorio (recencia) con valores prudentes: un solo segundo contacto, a ≥ 60 días del primero, tope diario bajo.
+2. Se prende primero para la primera camada (319) y se mide a los 14 días con el [umbral](04-umbral.md) aprobado: ≥ 10 % sigue · 5–10 % ajusta · < 5 % se apaga · bajas > 4,2 % se apaga ya.
+3. **En paralelo** se prepara el win-back con beneficio para los avisados hace más de 60 días (~173 de los trabados, causa b): plantilla nueva en Meta y beneficio de Dani, desde ya.
+
+Riesgo aceptado: se construye antes de saber si el segundo contacto rinde (S1). Antes se había elegido la opción A: Concierge con la plantilla actual a 100 trabados al azar. Pendiente: armar la lista (SQL), el envío (n8n) y la fecha.
 
 ## Evidencia
 
