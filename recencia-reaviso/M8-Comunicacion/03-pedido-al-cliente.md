@@ -2,7 +2,7 @@
 concepto: pedido_cliente
 modulo: M8
 estado: ok
-resumen: "A) confirmar el problema · B) qué beneficio y cuánto vale · C) aprobar el texto · D) los plazos y el tope de 3"
+resumen: "A) confirmar el problema · B) cada cuánto se repite el beneficio (lo carga él en la pantalla) · C) aprobar el texto · D) los plazos y el tope de 3"
 actualizado: 2026-12-18
 ---
 
@@ -18,7 +18,7 @@ actualizado: 2026-12-18
 | | Qué necesito de Dani | Propuesta | Frena |
 |---|---|---|---|
 | **A** | Confirmar que esto es lo que le preocupa | — | Arrancar |
-| **B** | Beneficio, cuántos días vale y cada cuánto se puede repetir | El que tenga cargado; no repetir antes de 6 meses | Prender el regreso |
+| **B** | Cada cuánto puede repetirse un beneficio. Qué beneficio es y cuántos días vale **no se pregunta**: lo carga y lo activa en Beneficios | No repetir antes de 6 meses | Prender el regreso, si no hay uno activo |
 | **C** | Aprobar el texto del mensaje de regreso | El que va en el PDF | Mandarlo a WhatsApp |
 | **D** | Los plazos y el tope | 2 meses, después 30 días, 3 mensajes como máximo | Prender el recordatorio |
 

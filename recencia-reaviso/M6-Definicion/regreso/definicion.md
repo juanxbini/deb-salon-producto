@@ -19,7 +19,7 @@ Recordar no alcanzó: hace falta **un motivo para volver**. Suma a la misma Nort
 2. **Es el último.** Después no se le escribe más por esta campaña hasta que vuelva. Con este se completa el tope de 3.
 3. **El beneficio es personal.** Se obtiene reservando desde el botón de su mensaje, dentro del plazo. Si reserva por otro lado, el salón se lo puede aplicar a mano.
 4. **Sin regalar de más.** Si la persona usó un beneficio en los últimos 6 meses, no recibe este mensaje (propuesta).
-5. **Sin beneficio cargado, no sale.** La pantalla lo avisa.
+5. **El beneficio lo maneja Dani.** Lo carga en Beneficios y activa el que quiere usar; el mensaje toma de ahí el nombre y la fecha límite. Si no hay ninguno activo, no sale y la pantalla lo avisa.
 6. **Las mismas exclusiones de siempre:** baja, sin permiso, con turno, problemas de envío.
 
 ## Texto propuesto para WhatsApp
@@ -56,7 +56,7 @@ Regreso sin beneficio, distintos beneficios según la persona, y un cuarto mensa
 
 | Pregunta | Quién | ¿Frena? |
 |---|---|---|
-| ¿Qué beneficio y cuántos días vale? Hoy el sistema admite **uno solo activo** para todo | Dani | Frena prenderlo |
+| ¿Hay un beneficio activo? Lo carga Dani en la pantalla. Hoy el sistema admite **uno solo activo** para todo | Dani | Frena prenderlo |
 | ¿A los cuántos días del recordatorio? (propuesta: 30) | Dani | Frena prenderlo |
 | ¿Cada cuánto puede alguien usar otro beneficio? (propuesta: 6 meses) | Dani | No |
 | ¿Aprueba Meta el texto? | Meta | Frena prenderlo |

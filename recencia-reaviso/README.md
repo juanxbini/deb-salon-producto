@@ -113,6 +113,6 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 |---|---|---|
 | [Storytelling](M8-Comunicacion/01-storytelling.md) | ✅ definido | Tenías razón → el aviso funciona con 1 de cada 5 → 319 lo recibieron y no volvieron → casi todos lo vieron → hace falta insistir bien, no más |
 | [Propuesta](M8-Comunicacion/02-propuesta.md) | ✅ definido | Un recorrido de 3 mensajes: aviso (ya funciona), recordatorio a los 2 meses, regreso con beneficio 30 días después. Se prende y queda andando solo |
-| [Pedido al cliente](M8-Comunicacion/03-pedido-al-cliente.md) | ✅ definido | A) confirmar el problema · B) qué beneficio y cuánto vale · C) aprobar el texto · D) los plazos y el tope de 3 |
+| [Pedido al cliente](M8-Comunicacion/03-pedido-al-cliente.md) | ✅ definido | A) confirmar el problema · B) cada cuánto se repite el beneficio (lo carga él en la pantalla) · C) aprobar el texto · D) los plazos y el tope de 3 |
 | [Negociación y expectativas](M8-Comunicacion/04-negociacion.md) | ✅ definido | Qué puede objetar Dani y cómo responder: antes de 2 meses, sin tope, garantía de resultado, descuento más grande |
 <!-- indice:fin -->

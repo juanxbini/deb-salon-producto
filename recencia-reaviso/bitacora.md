@@ -37,3 +37,4 @@
 - **2026-12-18:** Juan aprueba el **M7**. Borrador del M8 y PDF actualizado con lo definido: texto del mensaje de regreso, 30 días después del recordatorio y 6 meses entre beneficios. Sigue sin mandarse.
 - **2026-12-18:** Juan aprueba el **M8** y el PDF, que queda listo y sin mandar. Flujos dibujados en FigJam (https://www.figma.com/board/wPOiQJjpdDjLv9HsNmsNpP) y backlog ordenado. Faltan la estimación de Juan y la respuesta de Dani.
 - **2026-12-18:** Juan avisa que WhatsApp corta los mensajes largos. El texto del regreso pasa de 188 a 132 caracteres, con el beneficio antes del corte. Cambiado también en el PDF (sin mandar).
+- **2026-12-18:** Juan corrige el pedido B: el beneficio y su vigencia los carga Dani en la pantalla y el mensaje se completa solo. A Dani solo se le pregunta cada cuánto puede repetirse. PDF actualizado, con la nota sobre el corte de WhatsApp.
