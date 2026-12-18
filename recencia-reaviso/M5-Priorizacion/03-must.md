@@ -2,7 +2,7 @@
 concepto: must
 modulo: M5
 estado: borrador
-resumen: "El recordatorio de los 2 meses, completo: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse"
+resumen: "El recordatorio completo, con el plazo que elija Dani: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse"
 actualizado: 2026-12-18
 ---
 
@@ -15,10 +15,10 @@ actualizado: 2026-12-18
 
 ## Desarrollo
 
-**El MVP es el recordatorio de los 2 meses, funcionando solo.**
+**El MVP es el recordatorio, funcionando solo, con el plazo que elija Dani.**
 
 1. Guardar qué número de mensaje es cada envío (migración).
-2. Regla del recordatorio: a los 2 meses del aviso, uno solo, con las exclusiones de hoy.
+2. Regla del recordatorio: a los días que elija Dani (propuesta: 60 desde el aviso), uno solo, con las exclusiones de hoy.
 3. Repartir la primera tanda con el tope diario, sin frenar los avisos nuevos.
 4. Ajuste en la pantalla: prender el recordatorio y a los cuántos días.
 5. Textos claros: por qué alguien no recibe y qué es «Días mínimos entre dos avisos».

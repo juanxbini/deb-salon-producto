@@ -2,7 +2,7 @@
 concepto: roadmap
 modulo: M5
 estado: borrador
-resumen: "Now: recordatorio de los 2 meses (+ preparar plantilla y beneficio) → hito: primeros recuperados · Next: mensaje de regreso con beneficio y tope 3 · Later: regreso sin beneficio, texto propio, alerta"
+resumen: "Now: recordatorio (+ preparar plantilla y beneficio) → hito: primeros recuperados · Next: mensaje de regreso con beneficio y tope 3 · Later: regreso sin beneficio, texto propio, alerta"
 actualizado: 2026-12-18
 ---
 
@@ -39,15 +39,13 @@ La 13 se adelanta si el recordatorio queda por debajo del 10 % de reservas.
 beneficio (Dani) ─→ 9 beneficio ─┼→ 8 regla → 10 tope → 11 n8n → 🏁 escalera completa
 ```
 
-**Convive con los mails de la lista vieja.** Propuesta: el Now de este producto va antes del Sprint 1 de mails, porque es más corto y ese sprint espera la respuesta de Dani.
-
 ## Decisión
 
 Pendiente del OK de Juan.
 
 ## Evidencia
 
-- README de `mails-lista-vieja-v2`: Sprint 1 a la espera del OK de Dani.
+- Piezas y dependencias de este módulo.
 
 ## Preguntas abiertas
 

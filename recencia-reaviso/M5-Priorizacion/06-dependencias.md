@@ -20,7 +20,7 @@ actualizado: 2026-12-18
 | Código | Guardar el número de mensaje (1) | Todo el recordatorio | Juan |
 | Producción | Migración nueva, probada antes en local y con backup | Salida del Now | Juan |
 | Datos | Si «No escribirle a quien no viene hace más de…» tiene un valor, puede dejar afuera a los trabados | Cuántos reciben el recordatorio | Juan lo mira en la pantalla |
-| Cliente | Confirmar los 2 meses y el tope de 3 | Prender el Now (no construirlo) | Dani |
+| Cliente | Elegir cada cuánto se insiste (propuesta: 2 meses desde el aviso) y el tope (propuesta: 3) | Prender el Now (no construirlo) | Dani |
 | Cliente | Beneficio del regreso | Next (9) | Dani |
 | Terceros | Aprobación de la plantilla de regreso | Next (8 y 11) | Meta |
 

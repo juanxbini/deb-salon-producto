@@ -12,7 +12,7 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan aprueba el orden del M5 (primero el recordatorio, después el mensaje de regreso). Después, M6 (PRD y user stories); el backlog refinado se completa con las historias. El PDF para Dani queda en **borrador**: no se manda hasta que Juan lo diga.
+**Próximo paso:** Juan aprueba el orden del M5 (primero el recordatorio, después el mensaje de regreso). El plazo del recordatorio lo elige Dani (propuesta: 2 meses). Después, M6 (PRD y user stories). El PDF para Dani queda en **borrador**: no se manda hasta que Juan lo diga.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
@@ -75,11 +75,11 @@ artifact_url: "https://claude.ai/artifact/Lr8jW1wzEnsrmfhe6LEsHN"
 |---|---|---|
 | [Piezas candidatas](M5-Priorizacion/01-piezas.md) | ✏️ borrador | 17 piezas: recordatorio (1 a 6), mensaje de regreso (7 a 12) e ideas sueltas (13 a 17). Aparte: los 23 que tocaron el botón y no reservaron |
 | [MoSCoW / RICE](M5-Priorizacion/02-moscow.md) | ✏️ borrador | Must 6,5 d (38 % del alcance) · Should 8 · Could 2,5 · Won't 5,5 (estimación de Claude). El recordatorio es Must; el mensaje de regreso, Should |
-| [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✏️ borrador | El recordatorio de los 2 meses, completo: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse |
-| [Roadmap](M5-Priorizacion/04-roadmap.md) | ✏️ borrador | Now: recordatorio de los 2 meses (+ preparar plantilla y beneficio) → hito: primeros recuperados · Next: mensaje de regreso con beneficio y tope 3 · Later: regreso sin beneficio, texto propio, alerta |
+| [Must (≤ 60 %)](M5-Priorizacion/03-must.md) | ✏️ borrador | El recordatorio completo, con el plazo que elija Dani: 6 piezas, 6,5 d. Usa la plantilla que Meta ya aprobó y no depende de Dani para construirse |
+| [Roadmap](M5-Priorizacion/04-roadmap.md) | ✏️ borrador | Now: recordatorio (+ preparar plantilla y beneficio) → hito: primeros recuperados · Next: mensaje de regreso con beneficio y tope 3 · Later: regreso sin beneficio, texto propio, alerta |
 | [Backlog refinado](M5-Priorizacion/05-backlog.md) | ⬜ falta |  |
 | [Dependencias](M5-Priorizacion/06-dependencias.md) | ✏️ borrador | Código: el número de mensaje va antes que todo. Terceros: Meta aprueba la plantilla de regreso. Cliente: beneficio, días y tope. Datos: ver si el límite de antigüedad está cargado en prod |
-| [Estimación](M5-Priorizacion/07-estimacion.md) | ✏️ borrador | Claude: Now 6,5 d · Next 8 · Later 2,5. Falta la de Juan; con la mitad, como en mails, el Now daría unos 3,25 días |
+| [Estimación](M5-Priorizacion/07-estimacion.md) | ✏️ borrador | Claude: Now 6,5 d · Next 8 · Later 2,5. Falta la de Juan; con la mitad, el Now daría unos 3,25 días |
 
 ### M6 · Definición · 0 %
 ¿Qué se construye exactamente? → entrega: La spec para construir

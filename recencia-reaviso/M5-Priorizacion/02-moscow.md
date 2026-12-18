@@ -18,7 +18,7 @@ actualizado: 2026-12-18
 | # | Pieza | Días | MoSCoW |
 |---|---|---|---|
 | 1 | Guardar qué número de mensaje es cada envío (migración) | 1 | Must |
-| 2 | Regla del recordatorio: a los 2 meses del aviso, uno solo, con las exclusiones de hoy | 2 | Must |
+| 2 | Regla del recordatorio: a los días que elija Dani (propuesta: 60 desde el aviso), uno solo, con las exclusiones de hoy | 2 | Must |
 | 3 | Repartir la primera tanda con el tope diario, sin frenar los avisos nuevos | 0,5 | Must |
 | 4 | Ajuste en la pantalla: prender el recordatorio y a los cuántos días | 1 | Must |
 | 5 | Textos claros: por qué alguien no recibe y qué es «Días mínimos entre dos avisos» | 0,5 | Must |

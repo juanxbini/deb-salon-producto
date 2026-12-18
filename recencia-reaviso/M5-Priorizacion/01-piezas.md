@@ -18,7 +18,7 @@ actualizado: 2026-12-18
 | # | Pieza | Cuelga de | Si no la hacemos |
 |---|---|---|---|
 | 1 | Guardar qué número de mensaje es cada envío (migración) | KR1 y KR2 | La base rechaza el segundo mensaje por la misma visita |
-| 2 | Regla del recordatorio: a los 2 meses del aviso, uno solo, con las exclusiones de hoy | KR1 y KR2 | Los 319 siguen trabados |
+| 2 | Regla del recordatorio: a los días que elija Dani (propuesta: 60 desde el aviso), uno solo, con las exclusiones de hoy | KR1 y KR2 | Los 319 siguen trabados |
 | 3 | Repartir la primera tanda con el tope diario, sin frenar los avisos nuevos | KR2 y guardia de calidad | Salen unos 200 de golpe, o tapan a los avisos del día |
 | 4 | Ajuste en la pantalla: prender el recordatorio y a los cuántos días | KR2 | Cada cambio pasa por Juan |
 | 5 | Textos claros: por qué alguien no recibe y qué es «Días mínimos entre dos avisos» | Problema (M2) | Dani vuelve a creer que ese ajuste repite avisos |

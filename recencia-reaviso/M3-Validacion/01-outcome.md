@@ -87,7 +87,8 @@ El nivel de producto no tiene un número de conversión. Se valida con Dani: que
 - **Lectura:**
   - El primer aviso funciona: 1 de cada 5 reserva, casi todos en la primera semana, con pocas bajas.
   - **Mucha gente vuelve tarde y sola:** 154 de los 501 (31 %) volvieron entre los 15 y los 90 días. A los 60 días del aviso ya había vuelto el 42 % (264 de 621). Un segundo contacto a los 30 días se llevaría el crédito de turnos que igual iban a llegar.
-  - Después de los 60 días la vuelta casi se corta (10 entre 61 y 90). Ojo: está censurado, porque solo los avisos de octubre tuvieron tiempo de llegar a esa franja.
+  - **Después de los 60 días la vuelta parece frenarse, pero todavía no se puede afirmar** (corregido el 18 dic: antes decía «casi se corta»). Volvieron 10 de los 216 que llegaron al día 60, cerca del 5 %, pero la apertura fue el 5 oct: se los pudo mirar solo unos 14 días más. En el tramo 31–60 volvieron 66. Llevado al mismo plazo, el ritmo sería más o menos la mitad, no cero.
+  - **Lo que sí se sostiene:** a los 30 días es temprano. De los 423 que no habían vuelto al mes, al menos 76 (18 %) volvieron después sin otro mensaje.
   - **Los 206 avisados hace 61–90 días** son el núcleo del pedido de Dani: la tanda grande de la apertura (5 oct).
   - No hay grupo de control: no se sabe cuántos de los 120 hubieran vuelto igual sin aviso.
 - **Riesgo a validar** (va al Supuesto más riesgoso): los trabados ya ignoraron un aviso, así que es probable que conviertan bastante menos que el 19,3 %. Que lleguen al 10 % no está asegurado.
@@ -95,6 +96,6 @@ El nivel de producto no tiene un número de conversión. Se valida con Dani: que
 
 ## Preguntas abiertas
 
-- **Cuándo escribir de nuevo:** los datos sugieren no antes de los 60 días del primer aviso, cuando la vuelta espontánea se corta. Es una pista para Estrategia o el PRD, no una decisión.
+- **Cuándo escribir de nuevo:** propuesta de 60 días desde el primer aviso. Es un criterio razonable, no un número que salga exacto de los datos. **El plazo lo elige Dani** y queda ajustable en la pantalla.
 - **Texto de la pantalla:** que «Días mínimos entre dos avisos» diga lo que hace. Se puede arreglar aparte del segundo aviso. ¿Ahora o queda como pendiente?
 - **¿El segundo aviso es la misma plantilla** o necesita otra (otro tono, un beneficio)? Lo decide Dani; puede requerir aprobación de Meta.

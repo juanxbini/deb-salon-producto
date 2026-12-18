@@ -34,4 +34,4 @@ Aprobado por Juan el 18 dic 2026.
 
 ## Preguntas abiertas
 
-- Fecha de salida: se define en el roadmap (M5). El desarrollo de los mails compite por el mismo trimestre.
+- Fecha de salida: se define en el roadmap (M5). «2 meses» es la propuesta: si Dani elige otro plazo, el KR2 usa ese.
