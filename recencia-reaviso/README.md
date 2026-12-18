@@ -12,7 +12,7 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan aprueba las alternativas (M2). Después: y propuesta de valor. **Hito:** confirmar el problema raíz con Dani en la propuesta (M8).
+**Próximo paso:** Juan aprueba las alternativas (M2). Después: propuesta de valor. **Hito:** confirmar el problema raíz con Dani en la propuesta (M8).
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
