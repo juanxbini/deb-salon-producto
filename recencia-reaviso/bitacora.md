@@ -16,3 +16,4 @@
 - **2026-12-18:** Juan marca que «no lo leyó» es relativo (tilde de leído apagado). Consulta de calibración `tilde-leido.sql`: % sin «leído» entre los que seguro lo vieron, y cuántos del grupo 1 ni siquiera lo recibieron.
 - **2026-12-18:** calibración del tilde: 41 % de los que seguro vieron el aviso figuran sin «leído»; solo 3 del grupo 1 no recibieron. Estimado: ~86 % de los trabados vio el aviso y no volvió (~100 ≤ 60 días, ~173 de 61–90), ~7 % no lo vio. Porqué 2 cerrado con dato: repetir el mismo mensaje tiene poco sentido.
 - **2026-12-18:** porqué 3 (hipótesis de Juan): no les alcanzó porque postergan (a, ~100 recientes) o el mensaje no da un motivo (b, ~173 de hace más de 60 días); (c) se alejaron, descartada como principal.
+- **2026-12-18:** porqué 4 (dato, aprobado): el sistema da un solo intento por cliente, siempre igual, sin importar el tiempo; recencia es recordatorio sin beneficio y el win-back quedó postergado.

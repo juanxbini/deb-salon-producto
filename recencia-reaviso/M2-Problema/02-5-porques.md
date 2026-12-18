@@ -2,7 +2,7 @@
 concepto: porques
 modulo: M2
 estado: borrador
-resumen: "Porqués 1–3: no hay campaña para el que se fue · ~86 % vio el aviso y no volvió · porque postergan (a) o no tienen un motivo (b) · falta 4 y 5"
+resumen: "Porqués 1–4: no hay campaña para el que se fue · ~86 % vio el aviso y no volvió · postergan o no tienen motivo · el sistema da un solo intento, siempre igual · falta el 5"
 actualizado: 2026-12-18
 ---
 
@@ -72,7 +72,10 @@ Se hace como diálogo, un porqué por vez. Cada respuesta se marca: **hipótesis
    - **(a) No era el momento: postergan.** Sobre todo los ~100 avisados hace 60 días o menos. Lo apoya el dato de que el 31 % de los que no reservan vuelve solo más tarde.
    - **(b) El mensaje no les da un motivo: solo recuerda.** Sobre todo los ~173 avisados hace 61–90 días, para quienes recordar no alcanzó.
    - Descartada como principal: **(c) algo los alejó** (precio, experiencia, otro salón). No se puede medir con el sistema; si pesa, lo va a mostrar un nuevo contacto que no convierte.
-4. **¿Por qué el sistema no les da otro momento ni un motivo?** *(pendiente)*
+4. **¿Por qué el sistema no les da otro momento ni un motivo?** Porque **le da a cada cliente un solo intento, siempre igual, sin importar cuánto tiempo pasó**. *(Dato: código y roadmap; aprobado por Juan, 18 dic.)*
+   - Para (a): la regla es un aviso por visita, decidida en la spec original para cuidar el número de WhatsApp. No hay segundo intento.
+   - Para (b): «Ya te toca volver» se diseñó como recordatorio, sin beneficio. La campaña con motivo para el cliente perdido era el win-back, postergada el 10 oct. Los beneficios existen (C3), pero solo los usa el mail a la lista vieja.
+5. **¿Por qué no hay un escalón siguiente?** *(pendiente)*
 ## Decisión
 
 En curso.

@@ -12,7 +12,7 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** M2, porqué 4: ¿por qué el sistema no les da otro momento ni un motivo?
+**Próximo paso:** M2, porqué 5: ¿por qué no hay un escalón siguiente? Después, el problema raíz.
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
@@ -35,7 +35,7 @@ artifact_url: ""
 | Concepto | Estado | Resumen |
 |---|---|---|
 | [Pedido = solución](M2-Problema/01-pedido-solucion.md) | ✅ definido | «Que vuelvan a ser elegibles, con un máximo de recordatorios» es una solución; el problema es que los que no responden al primer aviso quedan perdidos para la campaña |
-| [5 porqués](M2-Problema/02-5-porques.md) | ✏️ borrador | Porqués 1–3: no hay campaña para el que se fue · ~86 % vio el aviso y no volvió · porque postergan (a) o no tienen un motivo (b) · falta 4 y 5 |
+| [5 porqués](M2-Problema/02-5-porques.md) | ✏️ borrador | Porqués 1–4: no hay campaña para el que se fue · ~86 % vio el aviso y no volvió · postergan o no tienen motivo · el sistema da un solo intento, siempre igual · falta el 5 |
 | [Problema raíz](M2-Problema/03-problema-raiz.md) | ⬜ falta |  |
 | [JTBD](M2-Problema/04-jtbd.md) | ⬜ falta |  |
 | [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ⬜ falta |  |
