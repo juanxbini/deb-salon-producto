@@ -12,12 +12,12 @@ artifact_url: ""
 
 # Ya te toca volver: segundo aviso
 
-**Próximo paso:** Juan aprueba el JTBD (M2). Después: criterio de éxito, alternativas y propuesta de valor. **Hito:** confirmar el problema raíz con Dani en la propuesta (M8).
+**Próximo paso:** Juan aprueba el criterio de éxito (M2). Después: alternativas y propuesta de valor. **Hito:** confirmar el problema raíz con Dani en la propuesta (M8).
 
 **Origen:** pedido de Dani del 18 dic 2026 (texto armado con ChatGPT leyendo la pantalla de Campañas).
 
 <!-- indice:inicio -->
-**20 % definido** · mapa: `mapa.html`
+**22 % definido** · mapa: `mapa.html`
 
 ### M1 · Actores · 100 %
 ¿Quiénes están en juego? → entrega: Actores y riesgos
@@ -29,7 +29,7 @@ artifact_url: ""
 | [Poder × interés](M1-Actores/03-poder-interes.md) | ✅ definido | Gestionar de cerca: Dani · mantener satisfecho: Meta · monitorear con guardias: trabados y clientes con turno · informados: profesionales · Juan opera |
 | [Riesgos de entrada](M1-Actores/04-riesgos.md) | ✅ definido | Principal: R1, los trabados convierten menos del 10 % porque ya ignoraron un aviso · además: crédito falso (31 % vuelve solo), bajas y calidad del número, tope de Meta, costo (bajo: ~USD 20 por tanda) |
 
-### M2 · Problema · 43 % · **acá estamos**
+### M2 · Problema · 57 % · **acá estamos**
 ¿Qué problema vale resolver? → entrega: Problema raíz
 
 | Concepto | Estado | Resumen |
@@ -37,8 +37,8 @@ artifact_url: ""
 | [Pedido = solución](M2-Problema/01-pedido-solucion.md) | ✅ definido | «Que vuelvan a ser elegibles, con un máximo de recordatorios» es una solución; el problema es que los que no responden al primer aviso quedan perdidos para la campaña |
 | [5 porqués](M2-Problema/02-5-porques.md) | ✅ definido | Elegible otra vez (pedido) ← nadie toca al que se fue ← 86 % vio el aviso y no volvió ← postergan o no tienen motivo ← un solo intento, siempre igual ← nunca se pensó el recorrido según el tiempo sin volver |
 | [Problema raíz](M2-Problema/03-problema-raiz.md) | ⚠️ riesgo aceptado | DEB Salón no tiene un recorrido de recuperación según el tiempo sin volver: cada campaña hace un intento aislado y quien no responde queda perdido · riesgo aceptado (sin confirmar con Dani) |
-| [JTBD](M2-Problema/04-jtbd.md) | ✏️ borrador | Dani: cuando ve clientes que dejaron de venir y ya fueron avisados, quiere que el sistema los vuelva a buscar solo, con algo que los haga volver, para recuperar turnos sin cansarlos ni tener que acordarse |
-| [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ⬜ falta |  |
+| [JTBD](M2-Problema/04-jtbd.md) | ✅ definido | Dani: cuando ve clientes que dejaron de venir y ya fueron avisados, quiere que el sistema los vuelva a buscar solo, con algo que los haga volver, para recuperar turnos sin cansarlos ni tener que acordarse |
+| [Criterio de éxito](M2-Problema/05-criterio-exito.md) | ✏️ borrador | Dani: cada mes ve en la pantalla clientes recuperados por el escalón siguiente (~5–6 turnos), sin tocar nada y sin quejas · semilla de la North Star: clientes recuperados por mes |
 | [Alternativas](M2-Problema/06-alternativas.md) | ⬜ falta |  |
 | [Propuesta de valor](M2-Problema/07-propuesta-valor.md) | ⬜ falta |  |
 

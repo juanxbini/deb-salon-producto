@@ -1,7 +1,7 @@
 ---
 concepto: jtbd
 modulo: M2
-estado: borrador
+estado: ok
 resumen: "Dani: cuando ve clientes que dejaron de venir y ya fueron avisados, quiere que el sistema los vuelva a buscar solo, con algo que los haga volver, para recuperar turnos sin cansarlos ni tener que acordarse"
 actualizado: 2026-12-18
 ---
@@ -39,7 +39,7 @@ Dos JTBD, uno por nivel del outcome.
 
 ## Decisión
 
-Pendiente del OK de Juan.
+Aprobados por Juan el 18 dic 2026.
 
 ## Evidencia
 
